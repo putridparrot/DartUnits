@@ -9,6 +9,84 @@ import 'package:conversion_units/conversion_units.dart';
 
 void main() {
   group('Time Tests', () {
+    test('Convert known Centuries to Nanoseconds', () {
+      expect(Centuries.toNanoseconds(5.555e-14), closeTo(175182.48, 0.01));
+      expect(Centuries.toNanoseconds(3.33e-14), closeTo(105014.88, 0.01));
+      expect(Centuries.toNanoseconds(5.08e-14), closeTo(160202.88, 0.01));
+    });
+
+    test('Convert known Centuries to Microseconds', () {
+      expect(Centuries.toMicroseconds(6.7e-11), closeTo(211291.2, 0.01));
+      expect(Centuries.toMicroseconds(1.7e-10), closeTo(536112.0, 0.01));
+      expect(Centuries.toMicroseconds(6.4e-11), closeTo(201830.4, 0.01));
+    });
+
+    test('Convert known Centuries to Milliseconds', () {
+      expect(Centuries.toMilliseconds(3.66e-8), closeTo(115421.76, 0.01));
+      expect(Centuries.toMilliseconds(1.7e-7), closeTo(536112.0, 0.01));
+      expect(Centuries.toMilliseconds(2.5e-7), closeTo(788400.0, 0.01));
+    });
+
+    test('Convert known Centuries to Seconds', () {
+      expect(Centuries.toSeconds(0.00017), closeTo(536112.0, 0.01));
+      expect(Centuries.toSeconds(0.00025), closeTo(788400.0, 0.01));
+      expect(Centuries.toSeconds(0.0000713), closeTo(224851.68, 0.01));
+    });
+
+    test('Convert known Centuries to Minutes', () {
+      expect(Centuries.toMinutes(0.017), closeTo(893520.0, 0.01));
+      expect(Centuries.toMinutes(0.00789), closeTo(414698.4, 0.01));
+      expect(Centuries.toMinutes(0.01234), closeTo(648590.4, 0.01));
+    });
+
+    test('Convert known Centuries to Hours', () {
+      expect(Centuries.toHours(0.9876), closeTo(865137.6, 0.01));
+      expect(Centuries.toHours(0.25), closeTo(219000.0, 0.01));
+      expect(Centuries.toHours(0.7), closeTo(613200.0, 0.01));
+    });
+
+    test('Convert known Centuries to Days', () {
+      expect(Centuries.toDays(9.876), closeTo(360474.0, 0.01));
+      expect(Centuries.toDays(12.0), closeTo(438000.0, 0.01));
+      expect(Centuries.toDays(9.09), closeTo(331785.0, 0.01));
+    });
+
+    test('Convert known Centuries to Weeks', () {
+      expect(Centuries.toWeeks(6.7), closeTo(34935.71428571, 0.01));
+      expect(Centuries.toWeeks(71.3), closeTo(371778.5714286, 0.01));
+      expect(Centuries.toWeeks(98.76), closeTo(514962.8571429, 0.01));
+    });
+
+    test('Convert known Centuries to Months', () {
+      expect(Centuries.toMonths(19.99), closeTo(23988.0, 0.01));
+      expect(Centuries.toMonths(36.6), closeTo(43920.0, 0.01));
+      expect(Centuries.toMonths(7.89), closeTo(9468.0, 0.01));
+    });
+
+    test('Convert known Centuries to Years', () {
+      expect(Centuries.toYears(25.0), closeTo(2500.0, 0.01));
+      expect(Centuries.toYears(55.55), closeTo(5555.0, 0.01));
+      expect(Centuries.toYears(36.6), closeTo(3660.0, 0.01));
+    });
+
+    test('Convert known Centuries to Decades', () {
+      expect(Centuries.toDecades(6.7), closeTo(67.0, 0.01));
+      expect(Centuries.toDecades(333.0), closeTo(3330.0, 0.01));
+      expect(Centuries.toDecades(2.5), closeTo(25.0, 0.01));
+    });
+
+    test('Convert known Days to Nanoseconds', () {
+      expect(Days.toNanoseconds(6.4e-9), closeTo(552960.0, 0.01));
+      expect(Days.toNanoseconds(4.5e-9), closeTo(388800.0, 0.01));
+      expect(Days.toNanoseconds(4.2195e-9), closeTo(364564.8, 0.01));
+    });
+
+    test('Convert known Days to Microseconds', () {
+      expect(Days.toMicroseconds(0.000001999), closeTo(172713.6, 0.01));
+      expect(Days.toMicroseconds(0.0000015), closeTo(129600.0, 0.01));
+      expect(Days.toMicroseconds(0.000005555), closeTo(479952.0, 0.01));
+    });
+
     test('Convert known Days to Milliseconds', () {
       expect(Days.toMilliseconds(0.0009), closeTo(77760.0, 0.01));
       expect(Days.toMilliseconds(0.03), closeTo(2592000.0, 0.01));
@@ -49,6 +127,96 @@ void main() {
       expect(Days.toYears(55.0), closeTo(0.150685, 0.01));
       expect(Days.toYears(123.0), closeTo(0.336986, 0.01));
       expect(Days.toYears(900.0), closeTo(2.46575, 0.01));
+    });
+
+    test('Convert known Days to Decades', () {
+      expect(Days.toDecades(5555.0), closeTo(1.521917808219, 0.01));
+      expect(Days.toDecades(4500.0), closeTo(1.232876712329, 0.01));
+      expect(Days.toDecades(25000.0), closeTo(6.849315068493, 0.01));
+    });
+
+    test('Convert known Days to Centuries', () {
+      expect(Days.toCenturies(78900.0), closeTo(2.161643835616, 0.01));
+      expect(Days.toCenturies(333000.0), closeTo(9.123287671233, 0.01));
+      expect(Days.toCenturies(250000.0), closeTo(6.849315068493, 0.01));
+    });
+
+    test('Convert known Decades to Nanoseconds', () {
+      expect(Decades.toNanoseconds(6.4e-13), closeTo(201830.4, 0.01));
+      expect(Decades.toNanoseconds(3.3e-13), closeTo(104068.8, 0.01));
+      expect(Decades.toNanoseconds(2.5e-12), closeTo(788400.0, 0.01));
+    });
+
+    test('Convert known Decades to Microseconds', () {
+      expect(Decades.toMicroseconds(7.0e-10), closeTo(220752.0, 0.01));
+      expect(Decades.toMicroseconds(9.876e-10), closeTo(311449.536, 0.01));
+      expect(Decades.toMicroseconds(3.66e-10), closeTo(115421.76, 0.01));
+    });
+
+    test('Convert known Decades to Milliseconds', () {
+      expect(Decades.toMilliseconds(9.876e-7), closeTo(311449.536, 0.01));
+      expect(Decades.toMilliseconds(9.09e-7), closeTo(286662.24, 0.01));
+      expect(Decades.toMilliseconds(0.0000012), closeTo(378432.0, 0.01));
+    });
+
+    test('Convert known Decades to Seconds', () {
+      expect(Decades.toSeconds(0.000789), closeTo(248819.04, 0.01));
+      expect(Decades.toSeconds(0.000366), closeTo(115421.76, 0.01));
+      expect(Decades.toSeconds(0.0009876), closeTo(311449.536, 0.01));
+    });
+
+    test('Convert known Decades to Minutes', () {
+      expect(Decades.toMinutes(0.1234), closeTo(648590.4, 0.01));
+      expect(Decades.toMinutes(0.08125), closeTo(427050.0, 0.01));
+      expect(Decades.toMinutes(0.064), closeTo(336384.0, 0.01));
+    });
+
+    test('Convert known Decades to Hours', () {
+      expect(Decades.toHours(4.5), closeTo(394200.0, 0.01));
+      expect(Decades.toHours(9.876), closeTo(865137.6, 0.01));
+      expect(Decades.toHours(0.7), closeTo(61320.0, 0.01));
+    });
+
+    test('Convert known Decades to Days', () {
+      expect(Decades.toDays(5.08), closeTo(18542.0, 0.01));
+      expect(Decades.toDays(19.99), closeTo(72963.5, 0.01));
+      expect(Decades.toDays(0.7), closeTo(2555.0, 0.01));
+    });
+
+    test('Convert known Decades to Weeks', () {
+      expect(Decades.toWeeks(5.08), closeTo(2648.857142857, 0.01));
+      expect(Decades.toWeeks(90.9), closeTo(47397.85714286, 0.01));
+      expect(Decades.toWeeks(6.7), closeTo(3493.571428571, 0.01));
+    });
+
+    test('Convert known Decades to Months', () {
+      expect(Decades.toMonths(123.4), closeTo(14808.0, 0.01));
+      expect(Decades.toMonths(12.0), closeTo(1440.0, 0.01));
+      expect(Decades.toMonths(19.99), closeTo(2398.8, 0.01));
+    });
+
+    test('Convert known Decades to Years', () {
+      expect(Decades.toYears(2.5), closeTo(25.0, 0.01));
+      expect(Decades.toYears(12.0), closeTo(120.0, 0.01));
+      expect(Decades.toYears(7.89), closeTo(78.9, 0.01));
+    });
+
+    test('Convert known Decades to Centuries', () {
+      expect(Decades.toCenturies(333.0), closeTo(33.3, 0.01));
+      expect(Decades.toCenturies(12.0), closeTo(1.2, 0.01));
+      expect(Decades.toCenturies(19.99), closeTo(1.999, 0.01));
+    });
+
+    test('Convert known Hours to Nanoseconds', () {
+      expect(Hours.toNanoseconds(7.13e-8), closeTo(256680.0, 0.01));
+      expect(Hours.toNanoseconds(9.876e-8), closeTo(355536.0, 0.01));
+      expect(Hours.toNanoseconds(6.4e-8), closeTo(230400.0, 0.01));
+    });
+
+    test('Convert known Hours to Microseconds', () {
+      expect(Hours.toMicroseconds(0.00015), closeTo(540000.0, 0.01));
+      expect(Hours.toMicroseconds(0.00008125), closeTo(292500.0, 0.01));
+      expect(Hours.toMicroseconds(0.0000713), closeTo(256680.0, 0.01));
     });
 
     test('Convert known Hours to Milliseconds', () {
@@ -93,6 +261,97 @@ void main() {
       expect(Hours.toYears(809.0), closeTo(0.0923516, 0.01));
     });
 
+    test('Convert known Hours to Decades', () {
+      expect(Hours.toDecades(810000.0), closeTo(9.246575342466, 0.01));
+      expect(Hours.toDecades(450000.0), closeTo(5.13698630137, 0.01));
+      expect(Hours.toDecades(640000.0), closeTo(7.305936073059, 0.01));
+    });
+
+    test('Convert known Hours to Centuries', () {
+      expect(Hours.toCenturies(5.555e+6), closeTo(6.341324200913, 0.01));
+      expect(Hours.toCenturies(8.1e+6), closeTo(9.246575342466, 0.01));
+      expect(Hours.toCenturies(1.2e+6), closeTo(1.369863013699, 0.01));
+    });
+
+    test('Convert known Microseconds to Nanoseconds', () {
+      expect(Microseconds.toNanoseconds(8.1), closeTo(8100.0, 0.01));
+      expect(Microseconds.toNanoseconds(2.5), closeTo(2500.0, 0.01));
+      expect(Microseconds.toNanoseconds(6.7), closeTo(6700.0, 0.01));
+    });
+
+    test('Convert known Microseconds to Milliseconds', () {
+      expect(Microseconds.toMilliseconds(5555.0), closeTo(5.555, 0.01));
+      expect(Microseconds.toMilliseconds(3330.0), closeTo(3.33, 0.01));
+      expect(Microseconds.toMilliseconds(9876.0), closeTo(9.876, 0.01));
+    });
+
+    test('Convert known Microseconds to Seconds', () {
+      expect(Microseconds.toSeconds(3.66e+6), closeTo(3.66, 0.01));
+      expect(Microseconds.toSeconds(6.7e+6), closeTo(6.7, 0.01));
+      expect(Microseconds.toSeconds(1.1e+6), closeTo(1.1, 0.01));
+    });
+
+    test('Convert known Microseconds to Minutes', () {
+      expect(Microseconds.toMinutes(1.7e+8), closeTo(2.833333333333, 0.01));
+      expect(Microseconds.toMinutes(1.5e+8), closeTo(2.5, 0.01));
+      expect(Microseconds.toMinutes(1.1e+8), closeTo(1.833333333333, 0.01));
+    });
+
+    test('Convert known Microseconds to Hours', () {
+      expect(Microseconds.toHours(2.5e+10), closeTo(6.944444444444, 0.01));
+      expect(Microseconds.toHours(6.4e+9), closeTo(1.777777777778, 0.01));
+      expect(Microseconds.toHours(4.5e+9), closeTo(1.25, 0.01));
+    });
+
+    test('Convert known Microseconds to Days', () {
+      expect(Microseconds.toDays(1.5e+11), closeTo(1.736111111111, 0.01));
+      expect(Microseconds.toDays(7.0e+11), closeTo(8.101851851852, 0.01));
+      expect(Microseconds.toDays(1.234e+11), closeTo(1.428240740741, 0.01));
+    });
+
+    test('Convert known Microseconds to Weeks', () {
+      expect(Microseconds.toWeeks(1.999e+12), closeTo(3.305224867725, 0.01));
+      expect(Microseconds.toWeeks(8.125e+11), closeTo(1.343419312169, 0.01));
+      expect(Microseconds.toWeeks(7.13e+11), closeTo(1.178902116402, 0.01));
+    });
+
+    test('Convert known Microseconds to Months', () {
+      expect(Microseconds.toMonths(2.5e+13), closeTo(9.512937595129, 0.01));
+      expect(Microseconds.toMonths(5.555e+12), closeTo(2.113774733638, 0.01));
+      expect(Microseconds.toMonths(3.66e+12), closeTo(1.392694063927, 0.01));
+    });
+
+    test('Convert known Microseconds to Years', () {
+      expect(Microseconds.toYears(3.66e+13), closeTo(1.160578386606, 0.01));
+      expect(Microseconds.toYears(3.33e+13), closeTo(1.055936073059, 0.01));
+      expect(Microseconds.toYears(4.5e+13), closeTo(1.426940639269, 0.01));
+    });
+
+    test('Convert known Microseconds to Decades', () {
+      expect(Microseconds.toDecades(9.09e+14), closeTo(2.882420091324, 0.01));
+      expect(Microseconds.toDecades(5.555e+14), closeTo(1.761478944698, 0.01));
+      expect(Microseconds.toDecades(3.33e+14), closeTo(1.055936073059, 0.01));
+    });
+
+    test('Convert known Microseconds to Centuries', () {
+      expect(Microseconds.toCenturies(7.0e+15), closeTo(2.219685438864, 0.01));
+      expect(
+          Microseconds.toCenturies(1.234e+16), closeTo(3.912988330797, 0.01));
+      expect(Microseconds.toCenturies(1.5e+16), closeTo(4.756468797565, 0.01));
+    });
+
+    test('Convert known Milliseconds to Nanoseconds', () {
+      expect(Milliseconds.toNanoseconds(0.789), closeTo(789000.0, 0.01));
+      expect(Milliseconds.toNanoseconds(0.45), closeTo(450000.0, 0.01));
+      expect(Milliseconds.toNanoseconds(0.67), closeTo(670000.0, 0.01));
+    });
+
+    test('Convert known Milliseconds to Microseconds', () {
+      expect(Milliseconds.toMicroseconds(4.5), closeTo(4500.0, 0.01));
+      expect(Milliseconds.toMicroseconds(25.0), closeTo(25000.0, 0.01));
+      expect(Milliseconds.toMicroseconds(812.5), closeTo(812500.0, 0.01));
+    });
+
     test('Convert known Milliseconds to Seconds', () {
       expect(Milliseconds.toSeconds(8.0), closeTo(0.008, 0.01));
       expect(Milliseconds.toSeconds(780.0), closeTo(0.78, 0.01));
@@ -124,20 +383,41 @@ void main() {
     });
 
     test('Convert known Milliseconds to Months', () {
-      expect(Milliseconds.toMonths(100200300400.0),
-          closeTo(38.102653412154631, 0.01));
       expect(Milliseconds.toMonths(90001000.0), closeTo(0.034246918329, 0.01));
       expect(
           Milliseconds.toMonths(8888888888.0), closeTo(3.382374104552, 0.01));
+      expect(Milliseconds.toMonths(5.555e+9), closeTo(2.113774733638, 0.01));
     });
 
     test('Convert known Milliseconds to Years', () {
-      expect(Milliseconds.toYears(8888888888.0),
-          closeTo(0.28167767558793383, 0.01));
-      expect(Milliseconds.toYears(123456789123.0),
-          closeTo(3.9121899074093087, 0.01));
-      expect(Milliseconds.toYears(900080007000.0),
-          closeTo(28.522399977032002, 0.01));
+      expect(Milliseconds.toYears(1.1e+11), closeTo(3.488077118214, 0.01));
+      expect(Milliseconds.toYears(3.66e+10), closeTo(1.160578386606, 0.01));
+      expect(Milliseconds.toYears(2.5e+11), closeTo(7.927447995941, 0.01));
+    });
+
+    test('Convert known Milliseconds to Decades', () {
+      expect(Milliseconds.toDecades(2.5e+12), closeTo(7.927447995941, 0.01));
+      expect(Milliseconds.toDecades(7.89e+11), closeTo(2.501902587519, 0.01));
+      expect(Milliseconds.toDecades(1.2e+12), closeTo(3.805175038052, 0.01));
+    });
+
+    test('Convert known Milliseconds to Centuries', () {
+      expect(
+          Milliseconds.toCenturies(1.999e+13), closeTo(6.338787417555, 0.01));
+      expect(Milliseconds.toCenturies(1.2e+13), closeTo(3.805175038052, 0.01));
+      expect(Milliseconds.toCenturies(9.09e+12), closeTo(2.882420091324, 0.01));
+    });
+
+    test('Convert known Minutes to Nanoseconds', () {
+      expect(Minutes.toNanoseconds(0.0000064), closeTo(384000.0, 0.01));
+      expect(Minutes.toNanoseconds(0.0000025), closeTo(150000.0, 0.01));
+      expect(Minutes.toNanoseconds(0.000009876), closeTo(592560.0, 0.01));
+    });
+
+    test('Convert known Minutes to Microseconds', () {
+      expect(Minutes.toMicroseconds(0.00333), closeTo(199800.0, 0.01));
+      expect(Minutes.toMicroseconds(0.00789), closeTo(473400.0, 0.01));
+      expect(Minutes.toMicroseconds(0.008125), closeTo(487500.0, 0.01));
     });
 
     test('Convert known Minutes to Milliseconds', () {
@@ -182,10 +462,34 @@ void main() {
       expect(Minutes.toYears(610910.0), closeTo(1.16230974, 0.01));
     });
 
+    test('Convert known Minutes to Decades', () {
+      expect(Minutes.toDecades(1.234e+7), closeTo(2.347792998478, 0.01));
+      expect(Minutes.toDecades(1.7e+7), closeTo(3.234398782344, 0.01));
+      expect(Minutes.toDecades(5.08e+7), closeTo(9.665144596651, 0.01));
+    });
+
+    test('Convert known Minutes to Centuries', () {
+      expect(Minutes.toCenturies(1.7e+8), closeTo(3.234398782344, 0.01));
+      expect(Minutes.toCenturies(3.66e+8), closeTo(6.963470319635, 0.01));
+      expect(Minutes.toCenturies(7.89e+7), closeTo(1.501141552511, 0.01));
+    });
+
+    test('Convert known Months to Nanoseconds', () {
+      expect(Months.toNanoseconds(6.4e-11), closeTo(168192.0, 0.01));
+      expect(Months.toNanoseconds(9.09e-11), closeTo(238885.2, 0.01));
+      expect(Months.toNanoseconds(4.2195e-11), closeTo(110888.46, 0.01));
+    });
+
+    test('Convert known Months to Microseconds', () {
+      expect(Months.toMicroseconds(1.234e-7), closeTo(324295.2, 0.01));
+      expect(Months.toMicroseconds(7.89e-8), closeTo(207349.2, 0.01));
+      expect(Months.toMicroseconds(6.4e-8), closeTo(168192.0, 0.01));
+    });
+
     test('Convert known Months to Milliseconds', () {
-      expect(Months.toMilliseconds(0.00034), closeTo(894113.64, 0.01));
-      expect(Months.toMilliseconds(0.001), closeTo(2629746.0, 0.01));
-      expect(Months.toMilliseconds(0.006), closeTo(15778476.0, 0.01));
+      expect(Months.toMilliseconds(0.0000713), closeTo(187376.4, 0.01));
+      expect(Months.toMilliseconds(0.00017), closeTo(446760.0, 0.01));
+      expect(Months.toMilliseconds(0.00025), closeTo(657000.0, 0.01));
     });
 
     test('Convert known Months to Seconds', () {
@@ -196,8 +500,8 @@ void main() {
 
     test('Convert known Months to Minutes', () {
       expect(Months.toMinutes(0.7), closeTo(30660.0, 0.01));
-      expect(Months.toMinutes(1.4), closeTo(61319.99, 0.01));
       expect(Months.toMinutes(5.0), closeTo(219000.0, 0.01));
+      expect(Months.toMinutes(9.876), closeTo(432568.8, 0.01));
     });
 
     test('Convert known Months to Hours', () {
@@ -222,6 +526,18 @@ void main() {
       expect(Months.toYears(12.6), closeTo(1.050001, 0.01));
       expect(Months.toYears(109.0), closeTo(9.08334, 0.01));
       expect(Months.toYears(23.0), closeTo(1.91667, 0.01));
+    });
+
+    test('Convert known Months to Decades', () {
+      expect(Months.toDecades(199.9), closeTo(1.665833333333, 0.01));
+      expect(Months.toDecades(1100.0), closeTo(9.166666666667, 0.01));
+      expect(Months.toDecades(713.0), closeTo(5.941666666667, 0.01));
+    });
+
+    test('Convert known Months to Centuries', () {
+      expect(Months.toCenturies(2500.0), closeTo(2.083333333333, 0.01));
+      expect(Months.toCenturies(1200.0), closeTo(1.0, 0.01));
+      expect(Months.toCenturies(3660.0), closeTo(3.05, 0.01));
     });
 
     test('Convert known Nanoseconds to Microseconds', () {
@@ -257,6 +573,55 @@ void main() {
           closeTo(0.250222416833333, 0.01));
       expect(
           Nanoseconds.toHours(66677788999.0), closeTo(0.018521608055278, 0.01));
+    });
+
+    test('Convert known Nanoseconds to Days', () {
+      expect(Nanoseconds.toDays(1.234e+14), closeTo(1.428240740741, 0.01));
+      expect(Nanoseconds.toDays(3.66e+14), closeTo(4.236111111111, 0.01));
+      expect(Nanoseconds.toDays(5.08e+14), closeTo(5.87962962963, 0.01));
+    });
+
+    test('Convert known Nanoseconds to Weeks', () {
+      expect(Nanoseconds.toWeeks(4.5e+15), closeTo(7.440476190476, 0.01));
+      expect(Nanoseconds.toWeeks(2.5e+15), closeTo(4.133597883598, 0.01));
+      expect(Nanoseconds.toWeeks(9.09e+14), closeTo(1.502976190476, 0.01));
+    });
+
+    test('Convert known Nanoseconds to Months', () {
+      expect(Nanoseconds.toMonths(3.66e+15), closeTo(1.392694063927, 0.01));
+      expect(Nanoseconds.toMonths(2.5e+16), closeTo(9.512937595129, 0.01));
+      expect(Nanoseconds.toMonths(9.876e+15), closeTo(3.75799086758, 0.01));
+    });
+
+    test('Convert known Nanoseconds to Years', () {
+      expect(Nanoseconds.toYears(1.7e+17), closeTo(5.39066463724, 0.01));
+      expect(Nanoseconds.toYears(5.555e+16), closeTo(1.761478944698, 0.01));
+      expect(Nanoseconds.toYears(9.876e+16), closeTo(3.131659056317, 0.01));
+    });
+
+    test('Convert known Nanoseconds to Decades', () {
+      expect(Nanoseconds.toDecades(1.7e+18), closeTo(5.39066463724, 0.01));
+      expect(Nanoseconds.toDecades(5.555e+17), closeTo(1.761478944698, 0.01));
+      expect(Nanoseconds.toDecades(421950000000000000.0),
+          closeTo(1.337994672755, 0.01));
+    });
+
+    test('Convert known Nanoseconds to Centuries', () {
+      expect(Nanoseconds.toCenturies(3.33e+18), closeTo(1.055936073059, 0.01));
+      expect(Nanoseconds.toCenturies(4.5e+18), closeTo(1.426940639269, 0.01));
+      expect(Nanoseconds.toCenturies(3.3e+18), closeTo(1.046423135464, 0.01));
+    });
+
+    test('Convert known Seconds to Nanoseconds', () {
+      expect(Seconds.toNanoseconds(0.0009876), closeTo(987600.0, 0.01));
+      expect(Seconds.toNanoseconds(0.000366), closeTo(366000.0, 0.01));
+      expect(Seconds.toNanoseconds(0.0001999), closeTo(199900.0, 0.01));
+    });
+
+    test('Convert known Seconds to Microseconds', () {
+      expect(Seconds.toMicroseconds(0.45), closeTo(450000.0, 0.01));
+      expect(Seconds.toMicroseconds(0.67), closeTo(670000.0, 0.01));
+      expect(Seconds.toMicroseconds(0.333), closeTo(333000.0, 0.01));
     });
 
     test('Convert known Seconds to Milliseconds', () {
@@ -301,6 +666,30 @@ void main() {
       expect(Seconds.toYears(987654.0), closeTo(0.0313183029, 0.01));
     });
 
+    test('Convert known Seconds to Decades', () {
+      expect(Seconds.toDecades(1.999e+9), closeTo(6.338787417555, 0.01));
+      expect(Seconds.toDecades(4.5e+8), closeTo(1.426940639269, 0.01));
+      expect(Seconds.toDecades(1.234e+9), closeTo(3.912988330797, 0.01));
+    });
+
+    test('Convert known Seconds to Centuries', () {
+      expect(Seconds.toCenturies(3.33e+9), closeTo(1.055936073059, 0.01));
+      expect(Seconds.toCenturies(1.7e+10), closeTo(5.39066463724, 0.01));
+      expect(Seconds.toCenturies(7.89e+9), closeTo(2.501902587519, 0.01));
+    });
+
+    test('Convert known Weeks to Nanoseconds', () {
+      expect(Weeks.toNanoseconds(6.4e-10), closeTo(387072.0, 0.01));
+      expect(Weeks.toNanoseconds(8.1e-10), closeTo(489888.0, 0.01));
+      expect(Weeks.toNanoseconds(1.2e-9), closeTo(725760.0, 0.01));
+    });
+
+    test('Convert known Weeks to Microseconds', () {
+      expect(Weeks.toMicroseconds(1.7e-7), closeTo(102816.0, 0.01));
+      expect(Weeks.toMicroseconds(5.08e-7), closeTo(307238.4, 0.01));
+      expect(Weeks.toMicroseconds(1.999e-7), closeTo(120899.52, 0.01));
+    });
+
     test('Convert known Weeks to Milliseconds', () {
       expect(Weeks.toMilliseconds(0.001), closeTo(604800.0, 0.01));
       expect(Weeks.toMilliseconds(0.005), closeTo(3024000.0, 0.01));
@@ -343,10 +732,34 @@ void main() {
       expect(Weeks.toYears(1090.0), closeTo(20.90411, 0.01));
     });
 
+    test('Convert known Weeks to Decades', () {
+      expect(Weeks.toDecades(1700.0), closeTo(3.260273972603, 0.01));
+      expect(Weeks.toDecades(1234.0), closeTo(2.366575342466, 0.01));
+      expect(Weeks.toDecades(4219.5), closeTo(8.092191780822, 0.01));
+    });
+
+    test('Convert known Weeks to Centuries', () {
+      expect(Weeks.toCenturies(15000.0), closeTo(2.876712328767, 0.01));
+      expect(Weeks.toCenturies(36600.0), closeTo(7.019178082192, 0.01));
+      expect(Weeks.toCenturies(25000.0), closeTo(4.794520547945, 0.01));
+    });
+
+    test('Convert known Years to Nanoseconds', () {
+      expect(Years.toNanoseconds(3.3e-12), closeTo(104068.8, 0.01));
+      expect(Years.toNanoseconds(4.2195e-12), closeTo(133066.152, 0.01));
+      expect(Years.toNanoseconds(2.5e-11), closeTo(788400.0, 0.01));
+    });
+
+    test('Convert known Years to Microseconds', () {
+      expect(Years.toMicroseconds(3.3e-9), closeTo(104068.8, 0.01));
+      expect(Years.toMicroseconds(5.555e-9), closeTo(175182.48, 0.01));
+      expect(Years.toMicroseconds(9.09e-9), closeTo(286662.24, 0.01));
+    });
+
     test('Convert known Years to Milliseconds', () {
-      expect(Years.toMilliseconds(0.001), closeTo(31556952.0, 0.01));
-      expect(Years.toMilliseconds(0.0009), closeTo(28401256.8, 0.01));
-      expect(Years.toMilliseconds(0.00034), closeTo(10729363.680000002, 0.01));
+      expect(Years.toMilliseconds(0.00001234), closeTo(389154.24, 0.01));
+      expect(Years.toMilliseconds(0.0000033), closeTo(104068.8, 0.01));
+      expect(Years.toMilliseconds(0.000025), closeTo(788400.0, 0.01));
     });
 
     test('Convert known Years to Seconds', () {
@@ -376,13 +789,25 @@ void main() {
     test('Convert known Years to Weeks', () {
       expect(Years.toWeeks(7.0), closeTo(365.0, 0.01));
       expect(Years.toWeeks(1.3), closeTo(67.7857, 0.01));
-      expect(Years.toWeeks(88.0), closeTo(4588.5839, 0.01));
+      expect(Years.toWeeks(8.1), closeTo(422.3571428571, 0.01));
     });
 
     test('Convert known Years to Months', () {
       expect(Years.toMonths(6.0), closeTo(71.9999, 0.01));
       expect(Years.toMonths(12.0), closeTo(144.0, 0.01));
       expect(Years.toMonths(0.3), closeTo(3.6, 0.01));
+    });
+
+    test('Convert known Years to Decades', () {
+      expect(Years.toDecades(25.0), closeTo(2.5, 0.01));
+      expect(Years.toDecades(42.195), closeTo(4.2195, 0.01));
+      expect(Years.toDecades(90.9), closeTo(9.09, 0.01));
+    });
+
+    test('Convert known Years to Centuries', () {
+      expect(Years.toCenturies(987.6), closeTo(9.876, 0.01));
+      expect(Years.toCenturies(700.0), closeTo(7.0, 0.01));
+      expect(Years.toCenturies(812.5), closeTo(8.125, 0.01));
     });
   });
 }

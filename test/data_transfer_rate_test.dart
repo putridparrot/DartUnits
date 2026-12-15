@@ -40,6 +40,13 @@ void main() {
           closeTo(999.888777666555029, 0.01));
     });
 
+    test('Convert known Bits Per Second to PetaBits Per Second', () {
+      expect(BitsPerSecond.toPetaBitsPerSecond(1.2e+15), closeTo(1.2, 0.01));
+      expect(BitsPerSecond.toPetaBitsPerSecond(7.13e+15), closeTo(7.13, 0.01));
+      expect(
+          BitsPerSecond.toPetaBitsPerSecond(1.999e+15), closeTo(1.999, 0.01));
+    });
+
     test('Convert known Bits Per Second to KiloBytes Per Second', () {
       expect(BitsPerSecond.toKiloBytesPerSecond(900.0), closeTo(0.1125, 0.01));
       expect(
@@ -74,6 +81,14 @@ void main() {
           closeTo(13.9999028610416243, 0.01));
     });
 
+    test('Convert known Bits Per Second to PetaBytes Per Second', () {
+      expect(
+          BitsPerSecond.toPetaBytesPerSecond(3.66e+16), closeTo(4.575, 0.01));
+      expect(
+          BitsPerSecond.toPetaBytesPerSecond(9.09e+15), closeTo(1.13625, 0.01));
+      expect(BitsPerSecond.toPetaBytesPerSecond(1.5e+16), closeTo(1.875, 0.01));
+    });
+
     test('Convert known Bits Per Second to Kibibits Per Second', () {
       expect(
           BitsPerSecond.toKibibitsPerSecond(1800.0), closeTo(1.757813, 0.01));
@@ -89,6 +104,435 @@ void main() {
           closeTo(1.17737484, 0.01));
       expect(BitsPerSecond.toMebibitsPerSecond(900800.0),
           closeTo(0.859069824, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Gibibits Per Second', () {
+      expect(BitsPerSecond.toGibibitsPerSecond(7.13e+9),
+          closeTo(6.640329957008, 0.01));
+      expect(BitsPerSecond.toGibibitsPerSecond(3.66e+9),
+          closeTo(3.408640623093, 0.01));
+      expect(BitsPerSecond.toGibibitsPerSecond(3.33e+9),
+          closeTo(3.10130417347, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Tebibits Per Second', () {
+      expect(BitsPerSecond.toTebibitsPerSecond(2.5e+12),
+          closeTo(2.273736754432, 0.01));
+      expect(BitsPerSecond.toTebibitsPerSecond(3.66e+12),
+          closeTo(3.328750608489, 0.01));
+      expect(BitsPerSecond.toTebibitsPerSecond(1.1e+12),
+          closeTo(1.00044417195, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Pebibits Per Second', () {
+      expect(BitsPerSecond.toPebibitsPerSecond(7.0e+15),
+          closeTo(6.217248937901, 0.01));
+      expect(BitsPerSecond.toPebibitsPerSecond(2.5e+15),
+          closeTo(2.22044604925, 0.01));
+      expect(BitsPerSecond.toPebibitsPerSecond(8.125e+15),
+          closeTo(7.216449660064, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Kibibytes Per Second', () {
+      expect(BitsPerSecond.toKibibytesPerSecond(19990.0),
+          closeTo(2.440185546875, 0.01));
+      expect(BitsPerSecond.toKibibytesPerSecond(70000.0),
+          closeTo(8.544921875, 0.01));
+      expect(BitsPerSecond.toKibibytesPerSecond(67000.0),
+          closeTo(8.1787109375, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Mebibytes Per Second', () {
+      expect(BitsPerSecond.toMebibytesPerSecond(4.5e+7),
+          closeTo(5.364418029785, 0.01));
+      expect(BitsPerSecond.toMebibytesPerSecond(8.1e+7),
+          closeTo(9.655952453613, 0.01));
+      expect(BitsPerSecond.toMebibytesPerSecond(7.0e+7),
+          closeTo(8.344650268555, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Gibibytes Per Second', () {
+      expect(BitsPerSecond.toGibibytesPerSecond(1.2e+10),
+          closeTo(1.396983861923, 0.01));
+      expect(BitsPerSecond.toGibibytesPerSecond(2.5e+10),
+          closeTo(2.910383045673, 0.01));
+      expect(BitsPerSecond.toGibibytesPerSecond(8.125e+10),
+          closeTo(9.458744898438, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Tebibytes Per Second', () {
+      expect(BitsPerSecond.toTebibytesPerSecond(42195000000000.0),
+          closeTo(4.797016117664, 0.01));
+      expect(BitsPerSecond.toTebibytesPerSecond(5.08e+13),
+          closeTo(5.775291356258, 0.01));
+      expect(BitsPerSecond.toTebibytesPerSecond(3.33e+13),
+          closeTo(3.78577169613, 0.01));
+    });
+
+    test('Convert known Bits Per Second to Pebibytes Per Second', () {
+      expect(BitsPerSecond.toPebibytesPerSecond(1.5e+16),
+          closeTo(1.665334536938, 0.01));
+      expect(BitsPerSecond.toPebibytesPerSecond(2.5e+16),
+          closeTo(2.775557561563, 0.01));
+      expect(BitsPerSecond.toPebibytesPerSecond(7.13e+16),
+          closeTo(7.915890165577, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Bits Per Second', () {
+      expect(GibibitsPerSecond.toBitsPerSecond(0.00012),
+          closeTo(128849.01888, 0.01));
+      expect(GibibitsPerSecond.toBitsPerSecond(0.000366),
+          closeTo(392989.507584, 0.01));
+      expect(GibibitsPerSecond.toBitsPerSecond(0.000508),
+          closeTo(545460.846592, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to KiloBits Per Second', () {
+      expect(GibibitsPerSecond.toKiloBitsPerSecond(0.42195),
+          closeTo(453065.3626368, 0.01));
+      expect(GibibitsPerSecond.toKiloBitsPerSecond(0.8125),
+          closeTo(872415.232, 0.01));
+      expect(GibibitsPerSecond.toKiloBitsPerSecond(0.25),
+          closeTo(268435.456, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to MegaBits Per Second', () {
+      expect(GibibitsPerSecond.toMegaBitsPerSecond(3.3),
+          closeTo(3543.3480192, 0.01));
+      expect(GibibitsPerSecond.toMegaBitsPerSecond(36.6),
+          closeTo(39298.9507584, 0.01));
+      expect(GibibitsPerSecond.toMegaBitsPerSecond(12.0),
+          closeTo(12884.901888, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to GigaBits Per Second', () {
+      expect(GibibitsPerSecond.toGigaBitsPerSecond(25.0),
+          closeTo(26.8435456, 0.01));
+      expect(GibibitsPerSecond.toGigaBitsPerSecond(8.1),
+          closeTo(8.6973087744, 0.01));
+      expect(GibibitsPerSecond.toGigaBitsPerSecond(7.89),
+          closeTo(8.47182299136, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to TeraBits Per Second', () {
+      expect(GibibitsPerSecond.toTeraBitsPerSecond(3660.0),
+          closeTo(3.92989507584, 0.01));
+      expect(GibibitsPerSecond.toTeraBitsPerSecond(5555.0),
+          closeTo(5.96463583232, 0.01));
+      expect(GibibitsPerSecond.toTeraBitsPerSecond(3300.0),
+          closeTo(3.5433480192, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to PetaBits Per Second', () {
+      expect(GibibitsPerSecond.toPetaBitsPerSecond(6.7e+6),
+          closeTo(7.1940702208, 0.01));
+      expect(GibibitsPerSecond.toPetaBitsPerSecond(7.13e+6),
+          closeTo(7.65577920512, 0.01));
+      expect(GibibitsPerSecond.toPetaBitsPerSecond(6.4e+6),
+          closeTo(6.8719476736, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to KiloBytes Per Second', () {
+      expect(GibibitsPerSecond.toKiloBytesPerSecond(2.5),
+          closeTo(335544.32, 0.01));
+      expect(GibibitsPerSecond.toKiloBytesPerSecond(3.33),
+          closeTo(446945.03424, 0.01));
+      expect(GibibitsPerSecond.toKiloBytesPerSecond(6.4),
+          closeTo(858993.4592, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to MegaBytes Per Second', () {
+      expect(GibibitsPerSecond.toMegaBytesPerSecond(0.7),
+          closeTo(93.9524096, 0.01));
+      expect(GibibitsPerSecond.toMegaBytesPerSecond(6.7),
+          closeTo(899.2587776, 0.01));
+      expect(GibibitsPerSecond.toMegaBytesPerSecond(8.1),
+          closeTo(1087.1635968, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to GigaBytes Per Second', () {
+      expect(GibibitsPerSecond.toGigaBytesPerSecond(71.3),
+          closeTo(9.5697240064, 0.01));
+      expect(GibibitsPerSecond.toGigaBytesPerSecond(50.8),
+          closeTo(6.8182605824, 0.01));
+      expect(GibibitsPerSecond.toGigaBytesPerSecond(55.55),
+          closeTo(7.4557947904, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to TeraBytes Per Second', () {
+      expect(GibibitsPerSecond.toTeraBytesPerSecond(9876.0),
+          closeTo(1.325534281728, 0.01));
+      expect(GibibitsPerSecond.toTeraBytesPerSecond(17000.0),
+          closeTo(2.281701376, 0.01));
+      expect(GibibitsPerSecond.toTeraBytesPerSecond(67000.0),
+          closeTo(8.992587776, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to PetaBytes Per Second', () {
+      expect(GibibitsPerSecond.toPetaBytesPerSecond(5.08e+7),
+          closeTo(6.8182605824, 0.01));
+      expect(GibibitsPerSecond.toPetaBytesPerSecond(1.5e+7),
+          closeTo(2.01326592, 0.01));
+      expect(GibibitsPerSecond.toPetaBytesPerSecond(6.4e+7),
+          closeTo(8.589934592, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Kibibits Per Second', () {
+      expect(GibibitsPerSecond.toKibibitsPerSecond(0.11),
+          closeTo(115343.36, 0.01));
+      expect(GibibitsPerSecond.toKibibitsPerSecond(0.09876),
+          closeTo(103557.36576, 0.01));
+      expect(GibibitsPerSecond.toKibibitsPerSecond(0.909),
+          closeTo(953155.584, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Mebibits Per Second', () {
+      expect(
+          GibibitsPerSecond.toMebibitsPerSecond(64.0), closeTo(65536.0, 0.01));
+      expect(
+          GibibitsPerSecond.toMebibitsPerSecond(7.89), closeTo(8079.36, 0.01));
+      expect(
+          GibibitsPerSecond.toMebibitsPerSecond(90.9), closeTo(93081.6, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Tebibits Per Second', () {
+      expect(GibibitsPerSecond.toTebibitsPerSecond(5080.0),
+          closeTo(4.9609375, 0.01));
+      expect(GibibitsPerSecond.toTebibitsPerSecond(7130.0),
+          closeTo(6.962890625, 0.01));
+      expect(GibibitsPerSecond.toTebibitsPerSecond(1200.0),
+          closeTo(1.171875, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Pebibits Per Second', () {
+      expect(GibibitsPerSecond.toPebibitsPerSecond(1.999e+6),
+          closeTo(1.906394958496, 0.01));
+      expect(GibibitsPerSecond.toPebibitsPerSecond(3.33e+6),
+          closeTo(3.175735473633, 0.01));
+      expect(GibibitsPerSecond.toPebibitsPerSecond(3.3e+6),
+          closeTo(3.147125244141, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Kibibytes Per Second', () {
+      expect(
+          GibibitsPerSecond.toKibibytesPerSecond(6.7), closeTo(878182.4, 0.01));
+      expect(GibibitsPerSecond.toKibibytesPerSecond(3.33),
+          closeTo(436469.76, 0.01));
+      expect(GibibitsPerSecond.toKibibytesPerSecond(0.789),
+          closeTo(103415.808, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Mebibytes Per Second', () {
+      expect(
+          GibibitsPerSecond.toMebibytesPerSecond(5.08), closeTo(650.24, 0.01));
+      expect(GibibitsPerSecond.toMebibytesPerSecond(0.7), closeTo(89.6, 0.01));
+      expect(GibibitsPerSecond.toMebibytesPerSecond(812.5),
+          closeTo(104000.0, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Gibibytes Per Second', () {
+      expect(
+          GibibitsPerSecond.toGibibytesPerSecond(36.6), closeTo(4.575, 0.01));
+      expect(GibibitsPerSecond.toGibibytesPerSecond(42.195),
+          closeTo(5.274375, 0.01));
+      expect(
+          GibibitsPerSecond.toGibibytesPerSecond(25.0), closeTo(3.125, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Tebibytes Per Second', () {
+      expect(GibibitsPerSecond.toTebibytesPerSecond(71300.0),
+          closeTo(8.70361328125, 0.01));
+      expect(GibibitsPerSecond.toTebibytesPerSecond(25000.0),
+          closeTo(3.0517578125, 0.01));
+      expect(GibibitsPerSecond.toTebibytesPerSecond(67000.0),
+          closeTo(8.1787109375, 0.01));
+    });
+
+    test('Convert known Gibibits Per Second to Pebibytes Per Second', () {
+      expect(GibibitsPerSecond.toPebibytesPerSecond(7.0e+7),
+          closeTo(8.344650268555, 0.01));
+      expect(GibibitsPerSecond.toPebibytesPerSecond(8.125e+7),
+          closeTo(9.685754776001, 0.01));
+      expect(GibibitsPerSecond.toPebibytesPerSecond(2.5e+7),
+          closeTo(2.98023223877, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Bits Per Second', () {
+      expect(GibibytesPerSecond.toBitsPerSecond(0.0000789),
+          closeTo(677745.8393088, 0.01));
+      expect(GibibytesPerSecond.toBitsPerSecond(0.000067),
+          closeTo(575525.617664, 0.01));
+      expect(GibibytesPerSecond.toBitsPerSecond(0.0000508),
+          closeTo(436368.6772736, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to KiloBits Per Second', () {
+      expect(GibibytesPerSecond.toKiloBitsPerSecond(0.064),
+          closeTo(549755.813888, 0.01));
+      expect(GibibytesPerSecond.toKiloBitsPerSecond(0.025),
+          closeTo(214748.3648, 0.01));
+      expect(GibibytesPerSecond.toKiloBitsPerSecond(0.05555),
+          closeTo(477170.8665856, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to MegaBits Per Second', () {
+      expect(GibibytesPerSecond.toMegaBitsPerSecond(71.3),
+          closeTo(612462.3364096, 0.01));
+      expect(GibibytesPerSecond.toMegaBitsPerSecond(25.0),
+          closeTo(214748.3648, 0.01));
+      expect(GibibytesPerSecond.toMegaBitsPerSecond(36.6),
+          closeTo(314391.6060672, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to GigaBits Per Second', () {
+      expect(GibibytesPerSecond.toGigaBitsPerSecond(17.0),
+          closeTo(146.028888064, 0.01));
+      expect(GibibytesPerSecond.toGigaBitsPerSecond(7.89),
+          closeTo(67.77458393088, 0.01));
+      expect(GibibytesPerSecond.toGigaBitsPerSecond(64.0),
+          closeTo(549.755813888, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to TeraBits Per Second', () {
+      expect(GibibytesPerSecond.toTeraBitsPerSecond(700.0),
+          closeTo(6.0129542144, 0.01));
+      expect(GibibytesPerSecond.toTeraBitsPerSecond(450.0),
+          closeTo(3.8654705664, 0.01));
+      expect(GibibytesPerSecond.toTeraBitsPerSecond(120.0),
+          closeTo(1.03079215104, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to PetaBits Per Second', () {
+      expect(GibibytesPerSecond.toPetaBitsPerSecond(1.1e+6),
+          closeTo(9.4489280512, 0.01));
+      expect(GibibytesPerSecond.toPetaBitsPerSecond(555500.0),
+          closeTo(4.771708665856, 0.01));
+      expect(GibibytesPerSecond.toPetaBitsPerSecond(812500.0),
+          closeTo(6.979321856, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to KiloBytes Per Second', () {
+      expect(GibibytesPerSecond.toKiloBytesPerSecond(0.1234),
+          closeTo(132499.7410816, 0.01));
+      expect(GibibytesPerSecond.toKiloBytesPerSecond(0.12),
+          closeTo(128849.01888, 0.01));
+      expect(GibibytesPerSecond.toKiloBytesPerSecond(0.508),
+          closeTo(545460.846592, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to MegaBytes Per Second', () {
+      expect(GibibytesPerSecond.toMegaBytesPerSecond(71.3),
+          closeTo(76557.7920512, 0.01));
+      expect(GibibytesPerSecond.toMegaBytesPerSecond(1.1),
+          closeTo(1181.1160064, 0.01));
+      expect(GibibytesPerSecond.toMegaBytesPerSecond(17.0),
+          closeTo(18253.611008, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to GigaBytes Per Second', () {
+      expect(GibibytesPerSecond.toGigaBytesPerSecond(812.5),
+          closeTo(872.415232, 0.01));
+      expect(GibibytesPerSecond.toGigaBytesPerSecond(4.5),
+          closeTo(4.831838208, 0.01));
+      expect(GibibytesPerSecond.toGigaBytesPerSecond(36.6),
+          closeTo(39.2989507584, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to TeraBytes Per Second', () {
+      expect(GibibytesPerSecond.toTeraBytesPerSecond(4500.0),
+          closeTo(4.831838208, 0.01));
+      expect(GibibytesPerSecond.toTeraBytesPerSecond(7130.0),
+          closeTo(7.65577920512, 0.01));
+      expect(GibibytesPerSecond.toTeraBytesPerSecond(6700.0),
+          closeTo(7.1940702208, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to PetaBytes Per Second', () {
+      expect(GibibytesPerSecond.toPetaBytesPerSecond(4219500.0),
+          closeTo(4.530653626368, 0.01));
+      expect(GibibytesPerSecond.toPetaBytesPerSecond(6.7e+6),
+          closeTo(7.1940702208, 0.01));
+      expect(GibibytesPerSecond.toPetaBytesPerSecond(1.7e+6),
+          closeTo(1.8253611008, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Kibibits Per Second', () {
+      expect(GibibytesPerSecond.toKibibitsPerSecond(0.0366),
+          closeTo(307023.0528, 0.01));
+      expect(GibibytesPerSecond.toKibibitsPerSecond(0.033),
+          closeTo(276824.064, 0.01));
+      expect(GibibytesPerSecond.toKibibitsPerSecond(0.015),
+          closeTo(125829.12, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Mebibits Per Second', () {
+      expect(GibibytesPerSecond.toMebibitsPerSecond(19.99),
+          closeTo(163758.08, 0.01));
+      expect(GibibytesPerSecond.toMebibitsPerSecond(12.34),
+          closeTo(101089.28, 0.01));
+      expect(
+          GibibytesPerSecond.toMebibitsPerSecond(1.1), closeTo(9011.2, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Gibibits Per Second', () {
+      expect(
+          GibibytesPerSecond.toGibibitsPerSecond(333.0), closeTo(2664.0, 0.01));
+      expect(GibibytesPerSecond.toGibibitsPerSecond(1.1), closeTo(8.8, 0.01));
+      expect(GibibytesPerSecond.toGibibitsPerSecond(42.195),
+          closeTo(337.56, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Tebibits Per Second', () {
+      expect(GibibytesPerSecond.toTebibitsPerSecond(508.0),
+          closeTo(3.96875, 0.01));
+      expect(GibibytesPerSecond.toTebibitsPerSecond(700.0),
+          closeTo(5.46875, 0.01));
+      expect(GibibytesPerSecond.toTebibitsPerSecond(640.0), closeTo(5.0, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Pebibits Per Second', () {
+      expect(GibibytesPerSecond.toPebibitsPerSecond(170000.0),
+          closeTo(1.296997070313, 0.01));
+      expect(GibibytesPerSecond.toPebibitsPerSecond(150000.0),
+          closeTo(1.144409179688, 0.01));
+      expect(GibibytesPerSecond.toPebibitsPerSecond(421950.0),
+          closeTo(3.219223022461, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Kibibytes Per Second', () {
+      expect(GibibytesPerSecond.toKibibytesPerSecond(0.17),
+          closeTo(178257.92, 0.01));
+      expect(GibibytesPerSecond.toKibibytesPerSecond(0.333),
+          closeTo(349175.808, 0.01));
+      expect(GibibytesPerSecond.toKibibytesPerSecond(0.09876),
+          closeTo(103557.36576, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Mebibytes Per Second', () {
+      expect(GibibytesPerSecond.toMebibytesPerSecond(812.5),
+          closeTo(832000.0, 0.01));
+      expect(GibibytesPerSecond.toMebibytesPerSecond(123.4),
+          closeTo(126361.6, 0.01));
+      expect(GibibytesPerSecond.toMebibytesPerSecond(5.08),
+          closeTo(5201.92, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Tebibytes Per Second', () {
+      expect(GibibytesPerSecond.toTebibytesPerSecond(5555.0),
+          closeTo(5.4248046875, 0.01));
+      expect(GibibytesPerSecond.toTebibytesPerSecond(8125.0),
+          closeTo(7.9345703125, 0.01));
+      expect(GibibytesPerSecond.toTebibytesPerSecond(1234.0),
+          closeTo(1.205078125, 0.01));
+    });
+
+    test('Convert known Gibibytes Per Second to Pebibytes Per Second', () {
+      expect(GibibytesPerSecond.toPebibytesPerSecond(4.5e+6),
+          closeTo(4.291534423828, 0.01));
+      expect(GibibytesPerSecond.toPebibytesPerSecond(7.89e+6),
+          closeTo(7.524490356445, 0.01));
+      expect(GibibytesPerSecond.toPebibytesPerSecond(1.234e+6),
+          closeTo(1.176834106445, 0.01));
     });
 
     test('Convert known GigaBits Per Second to Bits Per Second', () {
@@ -119,6 +563,13 @@ void main() {
       expect(GigaBitsPerSecond.toTeraBitsPerSecond(90012.0),
           closeTo(90.012, 0.01));
       expect(GigaBitsPerSecond.toTeraBitsPerSecond(8000.0), closeTo(8.0, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to PetaBits Per Second', () {
+      expect(GigaBitsPerSecond.toPetaBitsPerSecond(4.5e+6), closeTo(4.5, 0.01));
+      expect(GigaBitsPerSecond.toPetaBitsPerSecond(6.7e+6), closeTo(6.7, 0.01));
+      expect(GigaBitsPerSecond.toPetaBitsPerSecond(4219500.0),
+          closeTo(4.2195, 0.01));
     });
 
     test('Convert known GigaBits Per Second to KiloBytes Per Second', () {
@@ -155,6 +606,15 @@ void main() {
           closeTo(0.076625, 0.01));
     });
 
+    test('Convert known GigaBits Per Second to PetaBytes Per Second', () {
+      expect(
+          GigaBitsPerSecond.toPetaBytesPerSecond(6.4e+7), closeTo(8.0, 0.01));
+      expect(
+          GigaBitsPerSecond.toPetaBytesPerSecond(1.2e+7), closeTo(1.5, 0.01));
+      expect(GigaBitsPerSecond.toPetaBytesPerSecond(8.125e+6),
+          closeTo(1.015625, 0.01));
+    });
+
     test('Convert known GigaBits Per Second to Kibibits Per Second', () {
       expect(
           GigaBitsPerSecond.toKibibitsPerSecond(0.8), closeTo(781250.0, 0.01));
@@ -173,12 +633,84 @@ void main() {
           closeTo(5817.413330078, 0.01));
     });
 
+    test('Convert known GigaBits Per Second to Gibibits Per Second', () {
+      expect(GigaBitsPerSecond.toGibibitsPerSecond(2.5),
+          closeTo(2.328306436539, 0.01));
+      expect(GigaBitsPerSecond.toGibibitsPerSecond(6.7),
+          closeTo(6.239861249924, 0.01));
+      expect(GigaBitsPerSecond.toGibibitsPerSecond(12.0),
+          closeTo(11.17587089539, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Tebibits Per Second', () {
+      expect(GigaBitsPerSecond.toTebibitsPerSecond(1500.0),
+          closeTo(1.364242052659, 0.01));
+      expect(GigaBitsPerSecond.toTebibitsPerSecond(9876.0),
+          closeTo(8.982169674709, 0.01));
+      expect(GigaBitsPerSecond.toTebibitsPerSecond(5555.0),
+          closeTo(5.052243068349, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Pebibits Per Second', () {
+      expect(GigaBitsPerSecond.toPebibitsPerSecond(2.5e+6),
+          closeTo(2.22044604925, 0.01));
+      expect(GigaBitsPerSecond.toPebibitsPerSecond(4.5e+6),
+          closeTo(3.996802888651, 0.01));
+      expect(GigaBitsPerSecond.toPebibitsPerSecond(9.09e+6),
+          closeTo(8.073541835074, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Kibibytes Per Second', () {
+      expect(GigaBitsPerSecond.toKibibytesPerSecond(2.5),
+          closeTo(305175.78125, 0.01));
+      expect(GigaBitsPerSecond.toKibibytesPerSecond(1.5),
+          closeTo(183105.46875, 0.01));
+      expect(GigaBitsPerSecond.toKibibytesPerSecond(5.08),
+          closeTo(620117.1875, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Mebibytes Per Second', () {
+      expect(GigaBitsPerSecond.toMebibytesPerSecond(90.9),
+          closeTo(10836.12442017, 0.01));
+      expect(GigaBitsPerSecond.toMebibytesPerSecond(25.0),
+          closeTo(2980.23223877, 0.01));
+      expect(GigaBitsPerSecond.toMebibytesPerSecond(12.0),
+          closeTo(1430.511474609, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Gibibytes Per Second', () {
+      expect(GigaBitsPerSecond.toGibibytesPerSecond(64.0),
+          closeTo(7.450580596924, 0.01));
+      expect(GigaBitsPerSecond.toGibibytesPerSecond(33.0),
+          closeTo(3.841705620289, 0.01));
+      expect(GigaBitsPerSecond.toGibibytesPerSecond(78.9),
+          closeTo(9.185168892145, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Tebibytes Per Second', () {
+      expect(GigaBitsPerSecond.toTebibytesPerSecond(17000.0),
+          closeTo(1.932676241267, 0.01));
+      expect(GigaBitsPerSecond.toTebibytesPerSecond(15000.0),
+          closeTo(1.705302565824, 0.01));
+      expect(GigaBitsPerSecond.toTebibytesPerSecond(9876.0),
+          closeTo(1.122771209339, 0.01));
+    });
+
+    test('Convert known GigaBits Per Second to Pebibytes Per Second', () {
+      expect(GigaBitsPerSecond.toPebibytesPerSecond(7.13e+7),
+          closeTo(7.915890165577, 0.01));
+      expect(GigaBitsPerSecond.toPebibytesPerSecond(7.89e+7),
+          closeTo(8.759659664292, 0.01));
+      expect(GigaBitsPerSecond.toPebibytesPerSecond(6.4e+7),
+          closeTo(7.105427357601, 0.01));
+    });
+
     test('Convert known GigaBytes Per Second to Bits Per Second', () {
       expect(
           GigaBytesPerSecond.toBitsPerSecond(0.004), closeTo(32000000.0, 0.01));
       expect(
           GigaBytesPerSecond.toBitsPerSecond(0.012), closeTo(96000000.0, 0.01));
-      expect(GigaBytesPerSecond.toBitsPerSecond(3e-9), closeTo(24.0, 0.01));
+      expect(GigaBytesPerSecond.toBitsPerSecond(3.0e-9), closeTo(24.0, 0.01));
     });
 
     test('Convert known GigaBytes Per Second to KiloBits Per Second', () {
@@ -212,6 +744,15 @@ void main() {
           closeTo(6144.9912, 0.01));
     });
 
+    test('Convert known GigaBytes Per Second to PetaBits Per Second', () {
+      expect(
+          GigaBytesPerSecond.toPetaBitsPerSecond(700000.0), closeTo(5.6, 0.01));
+      expect(GigaBytesPerSecond.toPetaBitsPerSecond(330000.0),
+          closeTo(2.64, 0.01));
+      expect(GigaBytesPerSecond.toPetaBitsPerSecond(199900.0),
+          closeTo(1.5992, 0.01));
+    });
+
     test('Convert known GigaBytes Per Second to KiloBytes Per Second', () {
       expect(GigaBytesPerSecond.toKiloBytesPerSecond(0.2),
           closeTo(200000.0, 0.01));
@@ -239,6 +780,15 @@ void main() {
           closeTo(900.1, 0.01));
     });
 
+    test('Convert known GigaBytes Per Second to PetaBytes Per Second', () {
+      expect(GigaBytesPerSecond.toPetaBytesPerSecond(9.09e+6),
+          closeTo(9.09, 0.01));
+      expect(GigaBytesPerSecond.toPetaBytesPerSecond(3.33e+6),
+          closeTo(3.33, 0.01));
+      expect(GigaBytesPerSecond.toPetaBytesPerSecond(1.999e+6),
+          closeTo(1.999, 0.01));
+    });
+
     test('Convert known GigaBytes Per Second to Kibibits Per Second', () {
       expect(GigaBytesPerSecond.toKibibitsPerSecond(0.05),
           closeTo(390625.0, 0.01));
@@ -251,10 +801,82 @@ void main() {
     test('Convert known GigaBytes Per Second to Mebibits Per Second', () {
       expect(GigaBytesPerSecond.toMebibitsPerSecond(0.009),
           closeTo(68.66451, 0.01));
-      expect(
-          GigaBytesPerSecond.toMebibitsPerSecond(1.2), closeTo(9155.268, 0.01));
-      expect(GigaBytesPerSecond.toMebibitsPerSecond(19.2),
-          closeTo(146484.288, 0.01));
+      expect(GigaBytesPerSecond.toMebibitsPerSecond(17.0),
+          closeTo(129699.7070313, 0.01));
+      expect(GigaBytesPerSecond.toMebibitsPerSecond(15.0),
+          closeTo(114440.9179688, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Gibibits Per Second', () {
+      expect(GigaBytesPerSecond.toGibibitsPerSecond(64.0),
+          closeTo(476.8371582031, 0.01));
+      expect(GigaBytesPerSecond.toGibibitsPerSecond(25.0),
+          closeTo(186.2645149231, 0.01));
+      expect(GigaBytesPerSecond.toGibibitsPerSecond(123.4),
+          closeTo(919.4016456604, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Tebibits Per Second', () {
+      expect(GigaBytesPerSecond.toTebibitsPerSecond(670.0),
+          closeTo(4.874891601503, 0.01));
+      expect(GigaBytesPerSecond.toTebibitsPerSecond(640.0),
+          closeTo(4.656612873077, 0.01));
+      expect(GigaBytesPerSecond.toTebibitsPerSecond(1234.0),
+          closeTo(8.978531695902, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Pebibits Per Second', () {
+      expect(GigaBytesPerSecond.toPebibitsPerSecond(508000.0),
+          closeTo(3.609557097661, 0.01));
+      expect(GigaBytesPerSecond.toPebibitsPerSecond(250000.0),
+          closeTo(1.7763568394, 0.01));
+      expect(GigaBytesPerSecond.toPebibitsPerSecond(1.1e+6),
+          closeTo(7.815970093361, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Kibibytes Per Second', () {
+      expect(GigaBytesPerSecond.toKibibytesPerSecond(0.67),
+          closeTo(654296.875, 0.01));
+      expect(GigaBytesPerSecond.toKibibytesPerSecond(0.9876),
+          closeTo(964453.125, 0.01));
+      expect(GigaBytesPerSecond.toKibibytesPerSecond(0.25),
+          closeTo(244140.625, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Mebibytes Per Second', () {
+      expect(GigaBytesPerSecond.toMebibytesPerSecond(71.3),
+          closeTo(67996.97875977, 0.01));
+      expect(GigaBytesPerSecond.toMebibytesPerSecond(150.0),
+          closeTo(143051.1474609, 0.01));
+      expect(GigaBytesPerSecond.toMebibytesPerSecond(4.5),
+          closeTo(4291.534423828, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Gibibytes Per Second', () {
+      expect(GigaBytesPerSecond.toGibibytesPerSecond(150.0),
+          closeTo(139.6983861923, 0.01));
+      expect(GigaBytesPerSecond.toGibibytesPerSecond(2.5),
+          closeTo(2.328306436539, 0.01));
+      expect(GigaBytesPerSecond.toGibibytesPerSecond(4.5),
+          closeTo(4.19095158577, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Tebibytes Per Second', () {
+      expect(GigaBytesPerSecond.toTebibytesPerSecond(4219.5),
+          closeTo(3.837612894131, 0.01));
+      expect(GigaBytesPerSecond.toTebibytesPerSecond(2500.0),
+          closeTo(2.273736754432, 0.01));
+      expect(GigaBytesPerSecond.toTebibytesPerSecond(1500.0),
+          closeTo(1.364242052659, 0.01));
+    });
+
+    test('Convert known GigaBytes Per Second to Pebibytes Per Second', () {
+      expect(GigaBytesPerSecond.toPebibytesPerSecond(3.33e+6),
+          closeTo(2.957634137601, 0.01));
+      expect(GigaBytesPerSecond.toPebibytesPerSecond(1.234e+6),
+          closeTo(1.09601216991, 0.01));
+      expect(GigaBytesPerSecond.toPebibytesPerSecond(1.7e+6),
+          closeTo(1.50990331349, 0.01));
     });
 
     test('Convert known Kibibits Per Second to Bits Per Second', () {
@@ -297,6 +919,15 @@ void main() {
           closeTo(0.01023999898, 0.01));
     });
 
+    test('Convert known Kibibits Per Second to PetaBits Per Second', () {
+      expect(KibibitsPerSecond.toPetaBitsPerSecond(3.33e+12),
+          closeTo(3.40992, 0.01));
+      expect(
+          KibibitsPerSecond.toPetaBitsPerSecond(1.5e+12), closeTo(1.536, 0.01));
+      expect(KibibitsPerSecond.toPetaBitsPerSecond(4219500000000.0),
+          closeTo(4.320768, 0.01));
+    });
+
     test('Convert known Kibibits Per Second to KiloBytes Per Second', () {
       expect(KibibitsPerSecond.toKiloBytesPerSecond(919.0),
           closeTo(117.632, 0.01));
@@ -318,7 +949,7 @@ void main() {
     test('Convert known Kibibits Per Second to GigaBytes Per Second', () {
       expect(KibibitsPerSecond.toGigaBytesPerSecond(12345678.0),
           closeTo(1.580347926, 0.01));
-      expect(KibibitsPerSecond.toGigaBytesPerSecond(8e12),
+      expect(KibibitsPerSecond.toGigaBytesPerSecond(8.0e12),
           closeTo(1024000.00, 0.01));
       expect(KibibitsPerSecond.toGigaBytesPerSecond(1.2e5),
           closeTo(0.01536, 0.01));
@@ -327,10 +958,19 @@ void main() {
     test('Convert known Kibibits Per Second to TeraBytes Per Second', () {
       expect(KibibitsPerSecond.toTeraBytesPerSecond(120000000.0),
           closeTo(0.01536, 0.01));
-      expect(KibibitsPerSecond.toTeraBytesPerSecond(88e12),
+      expect(KibibitsPerSecond.toTeraBytesPerSecond(88.0e12),
           closeTo(11264.0, 0.01));
       expect(KibibitsPerSecond.toTeraBytesPerSecond(9000000.0),
           closeTo(0.001152, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to PetaBytes Per Second', () {
+      expect(
+          KibibitsPerSecond.toPetaBytesPerSecond(7.0e+13), closeTo(8.96, 0.01));
+      expect(KibibitsPerSecond.toPetaBytesPerSecond(1.234e+13),
+          closeTo(1.57952, 0.01));
+      expect(KibibitsPerSecond.toPetaBytesPerSecond(3.33e+13),
+          closeTo(4.2624, 0.01));
     });
 
     test('Convert known Kibibits Per Second to Mebibits Per Second', () {
@@ -340,6 +980,255 @@ void main() {
           closeTo(12.055664, 0.01));
       expect(KibibitsPerSecond.toMebibitsPerSecond(101.0),
           closeTo(0.0986328, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Gibibits Per Second', () {
+      expect(KibibitsPerSecond.toGibibitsPerSecond(7.13e+6),
+          closeTo(6.799697875977, 0.01));
+      expect(KibibitsPerSecond.toGibibitsPerSecond(1.999e+6),
+          closeTo(1.906394958496, 0.01));
+      expect(KibibitsPerSecond.toGibibitsPerSecond(7.89e+6),
+          closeTo(7.524490356445, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Tebibits Per Second', () {
+      expect(KibibitsPerSecond.toTebibitsPerSecond(2.5e+9),
+          closeTo(2.328306436539, 0.01));
+      expect(KibibitsPerSecond.toTebibitsPerSecond(7.13e+9),
+          closeTo(6.640329957008, 0.01));
+      expect(KibibitsPerSecond.toTebibitsPerSecond(5.08e+9),
+          closeTo(4.731118679047, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Pebibits Per Second', () {
+      expect(KibibitsPerSecond.toPebibitsPerSecond(1.2e+12),
+          closeTo(1.091393642128, 0.01));
+      expect(KibibitsPerSecond.toPebibitsPerSecond(3.3e+12),
+          closeTo(3.001332515851, 0.01));
+      expect(KibibitsPerSecond.toPebibitsPerSecond(3.66e+12),
+          closeTo(3.328750608489, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Kibibytes Per Second', () {
+      expect(
+          KibibitsPerSecond.toKibibytesPerSecond(17.0), closeTo(2.125, 0.01));
+      expect(
+          KibibitsPerSecond.toKibibytesPerSecond(98.76), closeTo(12.345, 0.01));
+      expect(KibibitsPerSecond.toKibibytesPerSecond(55.55),
+          closeTo(6.94375, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Mebibytes Per Second', () {
+      expect(KibibitsPerSecond.toMebibytesPerSecond(50800.0),
+          closeTo(6.201171875, 0.01));
+      expect(KibibitsPerSecond.toMebibytesPerSecond(25000.0),
+          closeTo(3.0517578125, 0.01));
+      expect(KibibitsPerSecond.toMebibytesPerSecond(12000.0),
+          closeTo(1.46484375, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Gibibytes Per Second', () {
+      expect(KibibitsPerSecond.toGibibytesPerSecond(7.13e+7),
+          closeTo(8.499622344971, 0.01));
+      expect(KibibitsPerSecond.toGibibytesPerSecond(2.5e+7),
+          closeTo(2.98023223877, 0.01));
+      expect(KibibitsPerSecond.toGibibytesPerSecond(8.1e+7),
+          closeTo(9.655952453613, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Tebibytes Per Second', () {
+      expect(KibibitsPerSecond.toTebibytesPerSecond(1.999e+10),
+          closeTo(2.32714228332, 0.01));
+      expect(KibibitsPerSecond.toTebibytesPerSecond(7.89e+10),
+          closeTo(9.185168892145, 0.01));
+      expect(KibibitsPerSecond.toTebibytesPerSecond(42195000000.0),
+          closeTo(4.912144504488, 0.01));
+    });
+
+    test('Convert known Kibibits Per Second to Pebibytes Per Second', () {
+      expect(KibibitsPerSecond.toPebibytesPerSecond(7.0e+13),
+          closeTo(7.958078640513, 0.01));
+      expect(KibibitsPerSecond.toPebibytesPerSecond(6.4e+13),
+          closeTo(7.275957614183, 0.01));
+      expect(KibibitsPerSecond.toPebibytesPerSecond(9.876e+12),
+          closeTo(1.122771209339, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Bits Per Second', () {
+      expect(KibibytesPerSecond.toBitsPerSecond(7.89), closeTo(64634.88, 0.01));
+      expect(KibibytesPerSecond.toBitsPerSecond(64.0), closeTo(524288.0, 0.01));
+      expect(KibibytesPerSecond.toBitsPerSecond(12.0), closeTo(98304.0, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to KiloBits Per Second', () {
+      expect(
+          KibibytesPerSecond.toKiloBitsPerSecond(812.5), closeTo(6656.0, 0.01));
+      expect(
+          KibibytesPerSecond.toKiloBitsPerSecond(150.0), closeTo(1228.8, 0.01));
+      expect(KibibytesPerSecond.toKiloBitsPerSecond(90.9),
+          closeTo(744.6528, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to MegaBits Per Second', () {
+      expect(KibibytesPerSecond.toMegaBitsPerSecond(555.5),
+          closeTo(4.550656, 0.01));
+      expect(
+          KibibytesPerSecond.toMegaBitsPerSecond(150.0), closeTo(1.2288, 0.01));
+      expect(KibibytesPerSecond.toMegaBitsPerSecond(987.6),
+          closeTo(8.0904192, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to GigaBits Per Second', () {
+      expect(KibibytesPerSecond.toGigaBitsPerSecond(199900.0),
+          closeTo(1.6375808, 0.01));
+      expect(KibibytesPerSecond.toGigaBitsPerSecond(333000.0),
+          closeTo(2.727936, 0.01));
+      expect(KibibytesPerSecond.toGigaBitsPerSecond(640000.0),
+          closeTo(5.24288, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to TeraBits Per Second', () {
+      expect(KibibytesPerSecond.toTeraBitsPerSecond(1.234e+8),
+          closeTo(1.0108928, 0.01));
+      expect(KibibytesPerSecond.toTeraBitsPerSecond(3.66e+8),
+          closeTo(2.998272, 0.01));
+      expect(KibibytesPerSecond.toTeraBitsPerSecond(6.7e+8),
+          closeTo(5.48864, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to PetaBits Per Second', () {
+      expect(KibibytesPerSecond.toPetaBitsPerSecond(3.3e+11),
+          closeTo(2.70336, 0.01));
+      expect(KibibytesPerSecond.toPetaBitsPerSecond(1.5e+11),
+          closeTo(1.2288, 0.01));
+      expect(KibibytesPerSecond.toPetaBitsPerSecond(421950000000.0),
+          closeTo(3.4566144, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to KiloBytes Per Second', () {
+      expect(KibibytesPerSecond.toKiloBytesPerSecond(123.4),
+          closeTo(126.3616, 0.01));
+      expect(KibibytesPerSecond.toKiloBytesPerSecond(98.76),
+          closeTo(101.13024, 0.01));
+      expect(KibibytesPerSecond.toKiloBytesPerSecond(55.55),
+          closeTo(56.8832, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to MegaBytes Per Second', () {
+      expect(
+          KibibytesPerSecond.toMegaBytesPerSecond(2500.0), closeTo(2.56, 0.01));
+      expect(
+          KibibytesPerSecond.toMegaBytesPerSecond(8125.0), closeTo(8.32, 0.01));
+      expect(KibibytesPerSecond.toMegaBytesPerSecond(4219.5),
+          closeTo(4.320768, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to GigaBytes Per Second', () {
+      expect(KibibytesPerSecond.toGigaBytesPerSecond(5.555e+6),
+          closeTo(5.68832, 0.01));
+      expect(KibibytesPerSecond.toGigaBytesPerSecond(6.7e+6),
+          closeTo(6.8608, 0.01));
+      expect(KibibytesPerSecond.toGigaBytesPerSecond(1.7e+6),
+          closeTo(1.7408, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to TeraBytes Per Second', () {
+      expect(KibibytesPerSecond.toTeraBytesPerSecond(7.13e+9),
+          closeTo(7.30112, 0.01));
+      expect(KibibytesPerSecond.toTeraBytesPerSecond(1.5e+9),
+          closeTo(1.536, 0.01));
+      expect(KibibytesPerSecond.toTeraBytesPerSecond(9.876e+8),
+          closeTo(1.0113024, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to PetaBytes Per Second', () {
+      expect(KibibytesPerSecond.toPetaBytesPerSecond(7.0e+12),
+          closeTo(7.168, 0.01));
+      expect(KibibytesPerSecond.toPetaBytesPerSecond(1.5e+12),
+          closeTo(1.536, 0.01));
+      expect(KibibytesPerSecond.toPetaBytesPerSecond(5.08e+12),
+          closeTo(5.20192, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Kibibits Per Second', () {
+      expect(
+          KibibytesPerSecond.toKibibitsPerSecond(25.0), closeTo(200.0, 0.01));
+      expect(
+          KibibytesPerSecond.toKibibitsPerSecond(150.0), closeTo(1200.0, 0.01));
+      expect(
+          KibibytesPerSecond.toKibibitsPerSecond(90.9), closeTo(727.2, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Mebibits Per Second', () {
+      expect(KibibytesPerSecond.toMebibitsPerSecond(330.0),
+          closeTo(2.578125, 0.01));
+      expect(KibibytesPerSecond.toMebibitsPerSecond(450.0),
+          closeTo(3.515625, 0.01));
+      expect(KibibytesPerSecond.toMebibitsPerSecond(713.0),
+          closeTo(5.5703125, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Gibibits Per Second', () {
+      expect(KibibytesPerSecond.toGibibitsPerSecond(670000.0),
+          closeTo(5.111694335938, 0.01));
+      expect(KibibytesPerSecond.toGibibitsPerSecond(450000.0),
+          closeTo(3.433227539063, 0.01));
+      expect(KibibytesPerSecond.toGibibitsPerSecond(366000.0),
+          closeTo(2.792358398438, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Tebibits Per Second', () {
+      expect(KibibytesPerSecond.toTebibitsPerSecond(7.13e+8),
+          closeTo(5.312263965607, 0.01));
+      expect(KibibytesPerSecond.toTebibitsPerSecond(3.33e+8),
+          closeTo(2.481043338776, 0.01));
+      expect(KibibytesPerSecond.toTebibitsPerSecond(1.2e+9),
+          closeTo(8.940696716309, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Pebibits Per Second', () {
+      expect(KibibytesPerSecond.toPebibitsPerSecond(3.33e+11),
+          closeTo(2.422893885523, 0.01));
+      expect(KibibytesPerSecond.toPebibitsPerSecond(3.3e+11),
+          closeTo(2.401066012681, 0.01));
+      expect(KibibytesPerSecond.toPebibitsPerSecond(7.0e+11),
+          closeTo(5.093170329928, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Mebibytes Per Second', () {
+      expect(KibibytesPerSecond.toMebibytesPerSecond(3660.0),
+          closeTo(3.57421875, 0.01));
+      expect(KibibytesPerSecond.toMebibytesPerSecond(7890.0),
+          closeTo(7.705078125, 0.01));
+      expect(KibibytesPerSecond.toMebibytesPerSecond(6700.0),
+          closeTo(6.54296875, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Gibibytes Per Second', () {
+      expect(KibibytesPerSecond.toGibibytesPerSecond(8.1e+6),
+          closeTo(7.724761962891, 0.01));
+      expect(KibibytesPerSecond.toGibibytesPerSecond(6.7e+6),
+          closeTo(6.389617919922, 0.01));
+      expect(KibibytesPerSecond.toGibibytesPerSecond(3.33e+6),
+          closeTo(3.175735473633, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Tebibytes Per Second', () {
+      expect(KibibytesPerSecond.toTebibytesPerSecond(3.66e+9),
+          closeTo(3.408640623093, 0.01));
+      expect(KibibytesPerSecond.toTebibytesPerSecond(1.7e+9),
+          closeTo(1.583248376846, 0.01));
+      expect(KibibytesPerSecond.toTebibytesPerSecond(1.234e+9),
+          closeTo(1.149252057076, 0.01));
+    });
+
+    test('Convert known Kibibytes Per Second to Pebibytes Per Second', () {
+      expect(KibibytesPerSecond.toPebibytesPerSecond(3.66e+12),
+          closeTo(3.328750608489, 0.01));
+      expect(KibibytesPerSecond.toPebibytesPerSecond(6.4e+12),
+          closeTo(5.820766091347, 0.01));
+      expect(KibibytesPerSecond.toPebibytesPerSecond(4.5e+12),
+          closeTo(4.092726157978, 0.01));
     });
 
     test('Convert known KiloBits Per Second to Bits Per Second', () {
@@ -372,6 +1261,15 @@ void main() {
           closeTo(9.010081903, 0.01));
       expect(KiloBitsPerSecond.toTeraBitsPerSecond(123456789.0),
           closeTo(0.123456789, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to PetaBits Per Second', () {
+      expect(
+          KiloBitsPerSecond.toPetaBitsPerSecond(1.2e+12), closeTo(1.2, 0.01));
+      expect(
+          KiloBitsPerSecond.toPetaBitsPerSecond(6.7e+12), closeTo(6.7, 0.01));
+      expect(KiloBitsPerSecond.toPetaBitsPerSecond(8.125e+12),
+          closeTo(8.125, 0.01));
     });
 
     test('Convert known KiloBits Per Second to KiloBytes Per Second', () {
@@ -409,6 +1307,15 @@ void main() {
           closeTo(10.57729551775, 0.01));
     });
 
+    test('Convert known KiloBits Per Second to PetaBytes Per Second', () {
+      expect(KiloBitsPerSecond.toPetaBytesPerSecond(3.33e+13),
+          closeTo(4.1625, 0.01));
+      expect(KiloBitsPerSecond.toPetaBytesPerSecond(6.7e+13),
+          closeTo(8.375, 0.01));
+      expect(
+          KiloBitsPerSecond.toPetaBytesPerSecond(6.4e+13), closeTo(8.0, 0.01));
+    });
+
     test('Convert known KiloBits Per Second to Kibibits Per Second', () {
       expect(
           KiloBitsPerSecond.toKibibitsPerSecond(89.1), closeTo(87.01172, 0.01));
@@ -425,6 +1332,78 @@ void main() {
           closeTo(117.736816, 0.01));
       expect(KiloBitsPerSecond.toMebibitsPerSecond(23972.0),
           closeTo(22.861481, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Gibibits Per Second', () {
+      expect(KiloBitsPerSecond.toGibibitsPerSecond(4219500.0),
+          closeTo(3.92971560359, 0.01));
+      expect(KiloBitsPerSecond.toGibibitsPerSecond(6.7e+6),
+          closeTo(6.239861249924, 0.01));
+      expect(KiloBitsPerSecond.toGibibitsPerSecond(7.89e+6),
+          closeTo(7.348135113716, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Tebibits Per Second', () {
+      expect(KiloBitsPerSecond.toTebibitsPerSecond(1.1e+9),
+          closeTo(1.00044417195, 0.01));
+      expect(KiloBitsPerSecond.toTebibitsPerSecond(3.3e+9),
+          closeTo(3.001332515851, 0.01));
+      expect(KiloBitsPerSecond.toTebibitsPerSecond(7.89e+9),
+          closeTo(7.175913196988, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Pebibits Per Second', () {
+      expect(KiloBitsPerSecond.toPebibitsPerSecond(2.5e+12),
+          closeTo(2.22044604925, 0.01));
+      expect(KiloBitsPerSecond.toPebibitsPerSecond(1.7e+12),
+          closeTo(1.50990331349, 0.01));
+      expect(KiloBitsPerSecond.toPebibitsPerSecond(1.2e+12),
+          closeTo(1.06581410364, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Kibibytes Per Second', () {
+      expect(KiloBitsPerSecond.toKibibytesPerSecond(12.0),
+          closeTo(1.46484375, 0.01));
+      expect(KiloBitsPerSecond.toKibibytesPerSecond(55.55),
+          closeTo(6.781005859375, 0.01));
+      expect(KiloBitsPerSecond.toKibibytesPerSecond(33.0),
+          closeTo(4.0283203125, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Mebibytes Per Second', () {
+      expect(KiloBitsPerSecond.toMebibytesPerSecond(25000.0),
+          closeTo(2.98023223877, 0.01));
+      expect(KiloBitsPerSecond.toMebibytesPerSecond(78900.0),
+          closeTo(9.405612945557, 0.01));
+      expect(KiloBitsPerSecond.toMebibytesPerSecond(42195.0),
+          closeTo(5.030035972595, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Gibibytes Per Second', () {
+      expect(KiloBitsPerSecond.toGibibytesPerSecond(6.4e+7),
+          closeTo(7.450580596924, 0.01));
+      expect(KiloBitsPerSecond.toGibibytesPerSecond(7.89e+7),
+          closeTo(9.185168892145, 0.01));
+      expect(KiloBitsPerSecond.toGibibytesPerSecond(8.1e+7),
+          closeTo(9.429641067982, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Tebibytes Per Second', () {
+      expect(KiloBitsPerSecond.toTebibytesPerSecond(8.1e+10),
+          closeTo(9.208633855451, 0.01));
+      expect(KiloBitsPerSecond.toTebibytesPerSecond(9.09e+9),
+          closeTo(1.033413354889, 0.01));
+      expect(KiloBitsPerSecond.toTebibytesPerSecond(1.5e+10),
+          closeTo(1.705302565824, 0.01));
+    });
+
+    test('Convert known KiloBits Per Second to Pebibytes Per Second', () {
+      expect(KiloBitsPerSecond.toPebibytesPerSecond(7.13e+13),
+          closeTo(7.915890165577, 0.01));
+      expect(KiloBitsPerSecond.toPebibytesPerSecond(3.3e+13),
+          closeTo(3.663735981263, 0.01));
+      expect(KiloBitsPerSecond.toPebibytesPerSecond(7.89e+13),
+          closeTo(8.759659664292, 0.01));
     });
 
     test('Convert known KiloBytes Per Second to Bits Per Second', () {
@@ -469,6 +1448,15 @@ void main() {
           closeTo(800.8008072, 0.01));
     });
 
+    test('Convert known KiloBytes Per Second to PetaBits Per Second', () {
+      expect(
+          KiloBytesPerSecond.toPetaBitsPerSecond(1.1e+12), closeTo(8.8, 0.01));
+      expect(KiloBytesPerSecond.toPetaBitsPerSecond(9.876e+11),
+          closeTo(7.9008, 0.01));
+      expect(KiloBytesPerSecond.toPetaBitsPerSecond(5.08e+11),
+          closeTo(4.064, 0.01));
+    });
+
     test('Convert known KiloBytes Per Second to MegaBytes Per Second', () {
       expect(KiloBytesPerSecond.toMegaBytesPerSecond(1009.0),
           closeTo(1.009, 0.01));
@@ -489,17 +1477,27 @@ void main() {
 
     test('Convert known KiloBytes Per Second to TeraBytes Per Second', () {
       expect(
-          KiloBytesPerSecond.toTeraBytesPerSecond(0.9), closeTo(9e-10, 0.01));
+          KiloBytesPerSecond.toTeraBytesPerSecond(0.9), closeTo(9.0e-10, 0.01));
       expect(KiloBytesPerSecond.toTeraBytesPerSecond(140000000.0),
           closeTo(0.14, 0.01));
-      expect(KiloBytesPerSecond.toTeraBytesPerSecond(7.0), closeTo(7e-9, 0.01));
+      expect(
+          KiloBytesPerSecond.toTeraBytesPerSecond(7.0), closeTo(7.0e-9, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to PetaBytes Per Second', () {
+      expect(
+          KiloBytesPerSecond.toPetaBytesPerSecond(6.7e+12), closeTo(6.7, 0.01));
+      expect(
+          KiloBytesPerSecond.toPetaBytesPerSecond(3.3e+12), closeTo(3.3, 0.01));
+      expect(KiloBytesPerSecond.toPetaBytesPerSecond(7.89e+12),
+          closeTo(7.89, 0.01));
     });
 
     test('Convert known KiloBytes Per Second to Kibibits Per Second', () {
       expect(KiloBytesPerSecond.toKibibitsPerSecond(0.009),
           closeTo(0.0703125, 0.01));
-      expect(
-          KiloBytesPerSecond.toKibibitsPerSecond(6e+3), closeTo(46875.0, 0.01));
+      expect(KiloBytesPerSecond.toKibibitsPerSecond(6.0e+3),
+          closeTo(46875.0, 0.01));
       expect(KiloBytesPerSecond.toKibibitsPerSecond(1.23),
           closeTo(9.609375, 0.01));
     });
@@ -511,6 +1509,78 @@ void main() {
           closeTo(0.0686646, 0.01));
       expect(KiloBytesPerSecond.toMebibitsPerSecond(10022.0),
           closeTo(76.461792, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Gibibits Per Second', () {
+      expect(KiloBytesPerSecond.toGibibitsPerSecond(987600.0),
+          closeTo(7.358193397522, 0.01));
+      expect(KiloBytesPerSecond.toGibibitsPerSecond(250000.0),
+          closeTo(1.862645149231, 0.01));
+      expect(KiloBytesPerSecond.toGibibitsPerSecond(810000.0),
+          closeTo(6.034970283508, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Tebibits Per Second', () {
+      expect(KiloBytesPerSecond.toTebibitsPerSecond(9.876e+8),
+          closeTo(7.185735739768, 0.01));
+      expect(KiloBytesPerSecond.toTebibitsPerSecond(1.7e+8),
+          closeTo(1.236912794411, 0.01));
+      expect(KiloBytesPerSecond.toTebibitsPerSecond(3.3e+8),
+          closeTo(2.401066012681, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Pebibits Per Second', () {
+      expect(KiloBytesPerSecond.toPebibitsPerSecond(3.33e+11),
+          closeTo(2.366107310081, 0.01));
+      expect(KiloBytesPerSecond.toPebibitsPerSecond(9.876e+11),
+          closeTo(7.017320058367, 0.01));
+      expect(KiloBytesPerSecond.toPebibitsPerSecond(7.89e+11),
+          closeTo(5.606182185147, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Kibibytes Per Second', () {
+      expect(KiloBytesPerSecond.toKibibytesPerSecond(7.89),
+          closeTo(7.705078125, 0.01));
+      expect(KiloBytesPerSecond.toKibibytesPerSecond(17.0),
+          closeTo(16.6015625, 0.01));
+      expect(KiloBytesPerSecond.toKibibytesPerSecond(98.76),
+          closeTo(96.4453125, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Mebibytes Per Second', () {
+      expect(KiloBytesPerSecond.toMebibytesPerSecond(9876.0),
+          closeTo(9.418487548828, 0.01));
+      expect(KiloBytesPerSecond.toMebibytesPerSecond(7000.0),
+          closeTo(6.675720214844, 0.01));
+      expect(KiloBytesPerSecond.toMebibytesPerSecond(9090.0),
+          closeTo(8.668899536133, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Gibibytes Per Second', () {
+      expect(KiloBytesPerSecond.toGibibytesPerSecond(8.125e+6),
+          closeTo(7.566995918751, 0.01));
+      expect(KiloBytesPerSecond.toGibibytesPerSecond(5.555e+6),
+          closeTo(5.173496901989, 0.01));
+      expect(KiloBytesPerSecond.toGibibytesPerSecond(8.1e+6),
+          closeTo(7.543712854385, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Tebibytes Per Second', () {
+      expect(KiloBytesPerSecond.toTebibytesPerSecond(9.876e+9),
+          closeTo(8.982169674709, 0.01));
+      expect(KiloBytesPerSecond.toTebibytesPerSecond(2.5e+9),
+          closeTo(2.273736754432, 0.01));
+      expect(KiloBytesPerSecond.toTebibytesPerSecond(1.2e+9),
+          closeTo(1.091393642128, 0.01));
+    });
+
+    test('Convert known KiloBytes Per Second to Pebibytes Per Second', () {
+      expect(KiloBytesPerSecond.toPebibytesPerSecond(5.555e+12),
+          closeTo(4.933831121434, 0.01));
+      expect(KiloBytesPerSecond.toPebibytesPerSecond(1.7e+12),
+          closeTo(1.50990331349, 0.01));
+      expect(KiloBytesPerSecond.toPebibytesPerSecond(1.1e+13),
+          closeTo(9.769962616701, 0.01));
     });
 
     test('Convert known Mebibits Per Second to Bits Per Second', () {
@@ -555,6 +1625,15 @@ void main() {
           closeTo(1.049519718, 0.01));
     });
 
+    test('Convert known Mebibits Per Second to PetaBits Per Second', () {
+      expect(MebibitsPerSecond.toPetaBitsPerSecond(1.2e+9),
+          closeTo(1.2582912, 0.01));
+      expect(MebibitsPerSecond.toPetaBitsPerSecond(3.66e+9),
+          closeTo(3.83778816, 0.01));
+      expect(MebibitsPerSecond.toPetaBitsPerSecond(1.5e+9),
+          closeTo(1.572864, 0.01));
+    });
+
     test('Convert known Mebibits Per Second to KiloBytes Per Second', () {
       expect(
           MebibitsPerSecond.toKiloBytesPerSecond(4.0), closeTo(524.288, 0.01));
@@ -591,12 +1670,272 @@ void main() {
           closeTo(681574.4, 0.01));
     });
 
+    test('Convert known Mebibits Per Second to PetaBytes Per Second', () {
+      expect(MebibitsPerSecond.toPetaBytesPerSecond(2.5e+10),
+          closeTo(3.2768, 0.01));
+      expect(MebibitsPerSecond.toPetaBytesPerSecond(9.09e+9),
+          closeTo(1.19144448, 0.01));
+      expect(MebibitsPerSecond.toPetaBytesPerSecond(9.876e+9),
+          closeTo(1.294467072, 0.01));
+    });
+
     test('Convert known Mebibits Per Second to Kibibits Per Second', () {
       expect(MebibitsPerSecond.toKibibitsPerSecond(5.0), closeTo(5120.0, 0.01));
       expect(MebibitsPerSecond.toKibibitsPerSecond(1234.56),
           closeTo(1264189.44, 0.01));
       expect(MebibitsPerSecond.toKibibitsPerSecond(505.0),
           closeTo(517120.0, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Gibibits Per Second', () {
+      expect(MebibitsPerSecond.toGibibitsPerSecond(3300.0),
+          closeTo(3.22265625, 0.01));
+      expect(MebibitsPerSecond.toGibibitsPerSecond(7000.0),
+          closeTo(6.8359375, 0.01));
+      expect(MebibitsPerSecond.toGibibitsPerSecond(1200.0),
+          closeTo(1.171875, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Tebibits Per Second', () {
+      expect(MebibitsPerSecond.toTebibitsPerSecond(1.2e+6),
+          closeTo(1.144409179688, 0.01));
+      expect(MebibitsPerSecond.toTebibitsPerSecond(2.5e+6),
+          closeTo(2.384185791016, 0.01));
+      expect(MebibitsPerSecond.toTebibitsPerSecond(1.999e+6),
+          closeTo(1.906394958496, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Pebibits Per Second', () {
+      expect(MebibitsPerSecond.toPebibitsPerSecond(2.5e+9),
+          closeTo(2.328306436539, 0.01));
+      expect(MebibitsPerSecond.toPebibitsPerSecond(9.09e+9),
+          closeTo(8.465722203255, 0.01));
+      expect(MebibitsPerSecond.toPebibitsPerSecond(1.7e+9),
+          closeTo(1.583248376846, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Kibibytes Per Second', () {
+      expect(MebibitsPerSecond.toKibibytesPerSecond(3.3), closeTo(422.4, 0.01));
+      expect(MebibitsPerSecond.toKibibytesPerSecond(333.0),
+          closeTo(42624.0, 0.01));
+      expect(
+          MebibitsPerSecond.toKibibytesPerSecond(55.55), closeTo(7110.4, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Mebibytes Per Second', () {
+      expect(
+          MebibitsPerSecond.toMebibytesPerSecond(90.9), closeTo(11.3625, 0.01));
+      expect(
+          MebibitsPerSecond.toMebibytesPerSecond(123.4), closeTo(15.425, 0.01));
+      expect(MebibitsPerSecond.toMebibytesPerSecond(42.195),
+          closeTo(5.274375, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Gibibytes Per Second', () {
+      expect(MebibitsPerSecond.toGibibytesPerSecond(25000.0),
+          closeTo(3.0517578125, 0.01));
+      expect(MebibitsPerSecond.toGibibytesPerSecond(42195.0),
+          closeTo(5.150756835938, 0.01));
+      expect(MebibitsPerSecond.toGibibytesPerSecond(78900.0),
+          closeTo(9.63134765625, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Tebibytes Per Second', () {
+      expect(MebibitsPerSecond.toTebibytesPerSecond(42195000.0),
+          closeTo(5.030035972595, 0.01));
+      expect(MebibitsPerSecond.toTebibytesPerSecond(6.7e+7),
+          closeTo(7.987022399902, 0.01));
+      expect(MebibitsPerSecond.toTebibytesPerSecond(5.08e+7),
+          closeTo(6.05583190918, 0.01));
+    });
+
+    test('Convert known Mebibits Per Second to Pebibytes Per Second', () {
+      expect(MebibitsPerSecond.toPebibytesPerSecond(1.5e+10),
+          closeTo(1.746229827404, 0.01));
+      expect(MebibitsPerSecond.toPebibytesPerSecond(2.5e+10),
+          closeTo(2.910383045673, 0.01));
+      expect(MebibitsPerSecond.toPebibytesPerSecond(4.5e+10),
+          closeTo(5.238689482212, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Bits Per Second', () {
+      expect(
+          MebibytesPerSecond.toBitsPerSecond(0.081), closeTo(679477.248, 0.01));
+      expect(MebibytesPerSecond.toBitsPerSecond(0.0713),
+          closeTo(598107.7504, 0.01));
+      expect(
+          MebibytesPerSecond.toBitsPerSecond(0.025), closeTo(209715.2, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to KiloBits Per Second', () {
+      expect(MebibytesPerSecond.toKiloBitsPerSecond(12.34),
+          closeTo(103515.42272, 0.01));
+      expect(MebibytesPerSecond.toKiloBitsPerSecond(55.55),
+          closeTo(465987.1744, 0.01));
+      expect(MebibytesPerSecond.toKiloBitsPerSecond(8.1),
+          closeTo(67947.7248, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to MegaBits Per Second', () {
+      expect(MebibytesPerSecond.toMegaBitsPerSecond(25.0),
+          closeTo(209.7152, 0.01));
+      expect(MebibytesPerSecond.toMegaBitsPerSecond(5.08),
+          closeTo(42.61412864, 0.01));
+      expect(MebibytesPerSecond.toMegaBitsPerSecond(36.6),
+          closeTo(307.0230528, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to GigaBits Per Second', () {
+      expect(MebibytesPerSecond.toGigaBitsPerSecond(333.0),
+          closeTo(2.793406464, 0.01));
+      expect(MebibytesPerSecond.toGigaBitsPerSecond(987.6),
+          closeTo(8.2845892608, 0.01));
+      expect(MebibytesPerSecond.toGigaBitsPerSecond(150.0),
+          closeTo(1.2582912, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to TeraBits Per Second', () {
+      expect(MebibytesPerSecond.toTeraBitsPerSecond(713000.0),
+          closeTo(5.981077504, 0.01));
+      expect(MebibytesPerSecond.toTeraBitsPerSecond(199900.0),
+          closeTo(1.6768827392, 0.01));
+      expect(MebibytesPerSecond.toTeraBitsPerSecond(450000.0),
+          closeTo(3.7748736, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to PetaBits Per Second', () {
+      expect(MebibytesPerSecond.toPetaBitsPerSecond(8.125e+8),
+          closeTo(6.815744, 0.01));
+      expect(MebibytesPerSecond.toPetaBitsPerSecond(9.876e+8),
+          closeTo(8.2845892608, 0.01));
+      expect(MebibytesPerSecond.toPetaBitsPerSecond(7.13e+8),
+          closeTo(5.981077504, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to KiloBytes Per Second', () {
+      expect(MebibytesPerSecond.toKiloBytesPerSecond(98.76),
+          closeTo(103557.36576, 0.01));
+      expect(MebibytesPerSecond.toKiloBytesPerSecond(3.3),
+          closeTo(3460.3008, 0.01));
+      expect(MebibytesPerSecond.toKiloBytesPerSecond(42.195),
+          closeTo(44244.66432, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to MegaBytes Per Second', () {
+      expect(MebibytesPerSecond.toMegaBytesPerSecond(90.9),
+          closeTo(95.3155584, 0.01));
+      expect(MebibytesPerSecond.toMegaBytesPerSecond(36.6),
+          closeTo(38.3778816, 0.01));
+      expect(MebibytesPerSecond.toMegaBytesPerSecond(3.3),
+          closeTo(3.4603008, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to GigaBytes Per Second', () {
+      expect(MebibytesPerSecond.toGigaBytesPerSecond(3660.0),
+          closeTo(3.83778816, 0.01));
+      expect(MebibytesPerSecond.toGigaBytesPerSecond(3330.0),
+          closeTo(3.49175808, 0.01));
+      expect(MebibytesPerSecond.toGigaBytesPerSecond(1999.0),
+          closeTo(2.096103424, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to TeraBytes Per Second', () {
+      expect(MebibytesPerSecond.toTeraBytesPerSecond(6.4e+6),
+          closeTo(6.7108864, 0.01));
+      expect(MebibytesPerSecond.toTeraBytesPerSecond(7.0e+6),
+          closeTo(7.340032, 0.01));
+      expect(MebibytesPerSecond.toTeraBytesPerSecond(2.5e+6),
+          closeTo(2.62144, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to PetaBytes Per Second', () {
+      expect(MebibytesPerSecond.toPetaBytesPerSecond(1.999e+9),
+          closeTo(2.096103424, 0.01));
+      expect(MebibytesPerSecond.toPetaBytesPerSecond(4219500000.0),
+          closeTo(4.424466432, 0.01));
+      expect(MebibytesPerSecond.toPetaBytesPerSecond(2.5e+9),
+          closeTo(2.62144, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Kibibits Per Second', () {
+      expect(MebibytesPerSecond.toKibibitsPerSecond(7.89),
+          closeTo(64634.88, 0.01));
+      expect(MebibytesPerSecond.toKibibitsPerSecond(15.0),
+          closeTo(122880.0, 0.01));
+      expect(
+          MebibytesPerSecond.toKibibitsPerSecond(4.5), closeTo(36864.0, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Mebibits Per Second', () {
+      expect(
+          MebibytesPerSecond.toMebibitsPerSecond(123.4), closeTo(987.2, 0.01));
+      expect(
+          MebibytesPerSecond.toMebibitsPerSecond(17.0), closeTo(136.0, 0.01));
+      expect(MebibytesPerSecond.toMebibitsPerSecond(42.195),
+          closeTo(337.56, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Gibibits Per Second', () {
+      expect(MebibytesPerSecond.toGibibitsPerSecond(810.0),
+          closeTo(6.328125, 0.01));
+      expect(MebibytesPerSecond.toGibibitsPerSecond(330.0),
+          closeTo(2.578125, 0.01));
+      expect(MebibytesPerSecond.toGibibitsPerSecond(789.0),
+          closeTo(6.1640625, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Tebibits Per Second', () {
+      expect(MebibytesPerSecond.toTebibitsPerSecond(508000.0),
+          closeTo(3.875732421875, 0.01));
+      expect(MebibytesPerSecond.toTebibitsPerSecond(789000.0),
+          closeTo(6.019592285156, 0.01));
+      expect(MebibytesPerSecond.toTebibitsPerSecond(1.234e+6),
+          closeTo(9.414672851563, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Pebibits Per Second', () {
+      expect(MebibytesPerSecond.toPebibitsPerSecond(1.2e+9),
+          closeTo(8.940696716309, 0.01));
+      expect(MebibytesPerSecond.toPebibitsPerSecond(2.5e+8),
+          closeTo(1.862645149231, 0.01));
+      expect(MebibytesPerSecond.toPebibitsPerSecond(4.5e+8),
+          closeTo(3.352761268616, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Kibibytes Per Second', () {
+      expect(MebibytesPerSecond.toKibibytesPerSecond(5.08),
+          closeTo(5201.92, 0.01));
+      expect(MebibytesPerSecond.toKibibytesPerSecond(98.76),
+          closeTo(101130.24, 0.01));
+      expect(
+          MebibytesPerSecond.toKibibytesPerSecond(6.7), closeTo(6860.8, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Gibibytes Per Second', () {
+      expect(MebibytesPerSecond.toGibibytesPerSecond(1700.0),
+          closeTo(1.66015625, 0.01));
+      expect(MebibytesPerSecond.toGibibytesPerSecond(4500.0),
+          closeTo(4.39453125, 0.01));
+      expect(MebibytesPerSecond.toGibibytesPerSecond(4219.5),
+          closeTo(4.12060546875, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Tebibytes Per Second', () {
+      expect(MebibytesPerSecond.toTebibytesPerSecond(1.999e+6),
+          closeTo(1.906394958496, 0.01));
+      expect(MebibytesPerSecond.toTebibytesPerSecond(7.13e+6),
+          closeTo(6.799697875977, 0.01));
+      expect(MebibytesPerSecond.toTebibytesPerSecond(6.7e+6),
+          closeTo(6.389617919922, 0.01));
+    });
+
+    test('Convert known Mebibytes Per Second to Pebibytes Per Second', () {
+      expect(MebibytesPerSecond.toPebibytesPerSecond(1.234e+9),
+          closeTo(1.149252057076, 0.01));
+      expect(MebibytesPerSecond.toPebibytesPerSecond(7.0e+9),
+          closeTo(6.519258022308, 0.01));
+      expect(MebibytesPerSecond.toPebibytesPerSecond(6.7e+9),
+          closeTo(6.239861249924, 0.01));
     });
 
     test('Convert known MegaBits Per Second to Bits Per Second', () {
@@ -627,6 +1966,15 @@ void main() {
           closeTo(99.887777, 0.01));
       expect(MegaBitsPerSecond.toTeraBitsPerSecond(80009.0),
           closeTo(0.080009, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to PetaBits Per Second', () {
+      expect(MegaBitsPerSecond.toPetaBitsPerSecond(1.999e+9),
+          closeTo(1.999, 0.01));
+      expect(
+          MegaBitsPerSecond.toPetaBitsPerSecond(3.66e+9), closeTo(3.66, 0.01));
+      expect(MegaBitsPerSecond.toPetaBitsPerSecond(8.125e+9),
+          closeTo(8.125, 0.01));
     });
 
     test('Convert known MegaBits Per Second to KiloBytes Per Second', () {
@@ -665,13 +2013,22 @@ void main() {
           closeTo(1.126109625, 0.01));
     });
 
+    test('Convert known MegaBits Per Second to PetaBytes Per Second', () {
+      expect(
+          MegaBitsPerSecond.toPetaBytesPerSecond(7.0e+10), closeTo(8.75, 0.01));
+      expect(MegaBitsPerSecond.toPetaBytesPerSecond(1.1e+10),
+          closeTo(1.375, 0.01));
+      expect(MegaBitsPerSecond.toPetaBytesPerSecond(9.09e+9),
+          closeTo(1.13625, 0.01));
+    });
+
     test('Convert known MegaBits Per Second to Kibibits Per Second', () {
-      expect(MegaBitsPerSecond.toKibibitsPerSecond(12.0),
-          closeTo(11718.756, 0.01));
       expect(
           MegaBitsPerSecond.toKibibitsPerSecond(0.9), closeTo(878.906, 0.01));
       expect(
           MegaBitsPerSecond.toKibibitsPerSecond(1.23), closeTo(1201.172, 0.01));
+      expect(MegaBitsPerSecond.toKibibitsPerSecond(25.0),
+          closeTo(24414.0625, 0.01));
     });
 
     test('Convert known MegaBits Per Second to Mebibits Per Second', () {
@@ -683,11 +2040,83 @@ void main() {
           MegaBitsPerSecond.toMebibitsPerSecond(900.0), closeTo(858.307, 0.01));
     });
 
+    test('Convert known MegaBits Per Second to Gibibits Per Second', () {
+      expect(MegaBitsPerSecond.toGibibitsPerSecond(7000.0),
+          closeTo(6.519258022308, 0.01));
+      expect(MegaBitsPerSecond.toGibibitsPerSecond(1999.0),
+          closeTo(1.861713826656, 0.01));
+      expect(MegaBitsPerSecond.toGibibitsPerSecond(2500.0),
+          closeTo(2.328306436539, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Tebibits Per Second', () {
+      expect(MegaBitsPerSecond.toTebibitsPerSecond(3.3e+6),
+          closeTo(3.001332515851, 0.01));
+      expect(MegaBitsPerSecond.toTebibitsPerSecond(9.876e+6),
+          closeTo(8.982169674709, 0.01));
+      expect(MegaBitsPerSecond.toTebibitsPerSecond(2.5e+6),
+          closeTo(2.273736754432, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Pebibits Per Second', () {
+      expect(MegaBitsPerSecond.toPebibitsPerSecond(2.5e+9),
+          closeTo(2.22044604925, 0.01));
+      expect(MegaBitsPerSecond.toPebibitsPerSecond(5.555e+9),
+          closeTo(4.933831121434, 0.01));
+      expect(MegaBitsPerSecond.toPebibitsPerSecond(1.7e+9),
+          closeTo(1.50990331349, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Kibibytes Per Second', () {
+      expect(MegaBitsPerSecond.toKibibytesPerSecond(812.5),
+          closeTo(99182.12890625, 0.01));
+      expect(MegaBitsPerSecond.toKibibytesPerSecond(5.08),
+          closeTo(620.1171875, 0.01));
+      expect(MegaBitsPerSecond.toKibibytesPerSecond(7.89),
+          closeTo(963.134765625, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Mebibytes Per Second', () {
+      expect(MegaBitsPerSecond.toMebibytesPerSecond(64.0),
+          closeTo(7.62939453125, 0.01));
+      expect(MegaBitsPerSecond.toMebibytesPerSecond(42.195),
+          closeTo(5.030035972595, 0.01));
+      expect(MegaBitsPerSecond.toMebibytesPerSecond(25.0),
+          closeTo(2.98023223877, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Gibibytes Per Second', () {
+      expect(MegaBitsPerSecond.toGibibytesPerSecond(67000.0),
+          closeTo(7.799826562405, 0.01));
+      expect(MegaBitsPerSecond.toGibibytesPerSecond(9090.0),
+          closeTo(1.058215275407, 0.01));
+      expect(MegaBitsPerSecond.toGibibytesPerSecond(81250.0),
+          closeTo(9.458744898438, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Tebibytes Per Second', () {
+      expect(MegaBitsPerSecond.toTebibytesPerSecond(6.7e+7),
+          closeTo(7.617018127348, 0.01));
+      expect(MegaBitsPerSecond.toTebibytesPerSecond(9.09e+6),
+          closeTo(1.033413354889, 0.01));
+      expect(MegaBitsPerSecond.toTebibytesPerSecond(3.66e+7),
+          closeTo(4.160938260611, 0.01));
+    });
+
+    test('Convert known MegaBits Per Second to Pebibytes Per Second', () {
+      expect(MegaBitsPerSecond.toPebibytesPerSecond(1.1e+10),
+          closeTo(1.221245327088, 0.01));
+      expect(MegaBitsPerSecond.toPebibytesPerSecond(4.5e+10),
+          closeTo(4.996003610813, 0.01));
+      expect(MegaBitsPerSecond.toPebibytesPerSecond(2.5e+10),
+          closeTo(2.775557561563, 0.01));
+    });
+
     test('Convert known MegaBytes Per Second to Bits Per Second', () {
       expect(MegaBytesPerSecond.toBitsPerSecond(0.04), closeTo(320000.0, 0.01));
       expect(
           MegaBytesPerSecond.toBitsPerSecond(0.0091), closeTo(72800.0, 0.01));
-      expect(MegaBytesPerSecond.toBitsPerSecond(3e-5), closeTo(240.0, 0.01));
+      expect(MegaBytesPerSecond.toBitsPerSecond(3.0e-5), closeTo(240.0, 0.01));
     });
 
     test('Convert known MegaBytes Per Second to KiloBits Per Second', () {
@@ -719,8 +2148,17 @@ void main() {
           closeTo(0.144, 0.01));
       expect(MegaBytesPerSecond.toTeraBitsPerSecond(9718290.0),
           closeTo(77.74632, 0.01));
-      expect(MegaBytesPerSecond.toTeraBitsPerSecond(9e12),
+      expect(MegaBytesPerSecond.toTeraBitsPerSecond(9.0e12),
           closeTo(72000000.0, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to PetaBits Per Second', () {
+      expect(
+          MegaBytesPerSecond.toPetaBitsPerSecond(6.7e+8), closeTo(5.36, 0.01));
+      expect(
+          MegaBytesPerSecond.toPetaBitsPerSecond(1.1e+9), closeTo(8.8, 0.01));
+      expect(
+          MegaBytesPerSecond.toPetaBitsPerSecond(3.3e+8), closeTo(2.64, 0.01));
     });
 
     test('Convert known MegaBytes Per Second to KiloBytes Per Second', () {
@@ -737,8 +2175,8 @@ void main() {
           closeTo(0.1234, 0.01));
       expect(
           MegaBytesPerSecond.toGigaBytesPerSecond(900.0), closeTo(0.9, 0.01));
-      expect(
-          MegaBytesPerSecond.toGigaBytesPerSecond(8e6), closeTo(8000.0, 0.01));
+      expect(MegaBytesPerSecond.toGigaBytesPerSecond(8.0e6),
+          closeTo(8000.0, 0.01));
     });
 
     test('Convert known MegaBytes Per Second to TeraBytes Per Second', () {
@@ -748,6 +2186,15 @@ void main() {
           closeTo(12.345678, 0.01));
       expect(MegaBytesPerSecond.toTeraBytesPerSecond(900800.0),
           closeTo(0.9008, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to PetaBytes Per Second', () {
+      expect(
+          MegaBytesPerSecond.toPetaBytesPerSecond(3.3e+9), closeTo(3.3, 0.01));
+      expect(
+          MegaBytesPerSecond.toPetaBytesPerSecond(7.0e+9), closeTo(7.0, 0.01));
+      expect(
+          MegaBytesPerSecond.toPetaBytesPerSecond(1.1e+9), closeTo(1.1, 0.01));
     });
 
     test('Convert known MegaBytes Per Second to Kibibits Per Second', () {
@@ -766,6 +2213,1147 @@ void main() {
           MegaBytesPerSecond.toMebibitsPerSecond(4.5), closeTo(34.3323, 0.01));
       expect(MegaBytesPerSecond.toMebibitsPerSecond(80.1),
           closeTo(611.1145, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Gibibits Per Second', () {
+      expect(MegaBytesPerSecond.toGibibitsPerSecond(508.0),
+          closeTo(3.784894943237, 0.01));
+      expect(MegaBytesPerSecond.toGibibitsPerSecond(150.0),
+          closeTo(1.117587089539, 0.01));
+      expect(MegaBytesPerSecond.toGibibitsPerSecond(713.0),
+          closeTo(5.312263965607, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Tebibits Per Second', () {
+      expect(MegaBytesPerSecond.toTebibitsPerSecond(508000.0),
+          closeTo(3.696186468005, 0.01));
+      expect(MegaBytesPerSecond.toTebibitsPerSecond(1.1e+6),
+          closeTo(8.003553375602, 0.01));
+      expect(MegaBytesPerSecond.toTebibitsPerSecond(713000.0),
+          closeTo(5.187757778913, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Pebibits Per Second', () {
+      expect(MegaBytesPerSecond.toPebibitsPerSecond(4.5e+8),
+          closeTo(3.19744231092, 0.01));
+      expect(MegaBytesPerSecond.toPebibitsPerSecond(6.4e+8),
+          closeTo(4.547473508865, 0.01));
+      expect(MegaBytesPerSecond.toPebibitsPerSecond(2.5e+8),
+          closeTo(1.7763568394, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Kibibytes Per Second', () {
+      expect(MegaBytesPerSecond.toKibibytesPerSecond(5.08),
+          closeTo(4960.9375, 0.01));
+      expect(MegaBytesPerSecond.toKibibytesPerSecond(150.0),
+          closeTo(146484.375, 0.01));
+      expect(MegaBytesPerSecond.toKibibytesPerSecond(36.6),
+          closeTo(35742.1875, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Mebibytes Per Second', () {
+      expect(MegaBytesPerSecond.toMebibytesPerSecond(1.1),
+          closeTo(1.049041748047, 0.01));
+      expect(MegaBytesPerSecond.toMebibytesPerSecond(7.0),
+          closeTo(6.675720214844, 0.01));
+      expect(MegaBytesPerSecond.toMebibytesPerSecond(98.76),
+          closeTo(94.18487548828, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Gibibytes Per Second', () {
+      expect(MegaBytesPerSecond.toGibibytesPerSecond(1999.0),
+          closeTo(1.861713826656, 0.01));
+      expect(MegaBytesPerSecond.toGibibytesPerSecond(3330.0),
+          closeTo(3.10130417347, 0.01));
+      expect(MegaBytesPerSecond.toGibibytesPerSecond(3300.0),
+          closeTo(3.073364496231, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Tebibytes Per Second', () {
+      expect(MegaBytesPerSecond.toTebibytesPerSecond(7.13e+6),
+          closeTo(6.484697223641, 0.01));
+      expect(MegaBytesPerSecond.toTebibytesPerSecond(5.555e+6),
+          closeTo(5.052243068349, 0.01));
+      expect(MegaBytesPerSecond.toTebibytesPerSecond(5.08e+6),
+          closeTo(4.620233085006, 0.01));
+    });
+
+    test('Convert known MegaBytes Per Second to Pebibytes Per Second', () {
+      expect(MegaBytesPerSecond.toPebibytesPerSecond(1.2e+9),
+          closeTo(1.06581410364, 0.01));
+      expect(MegaBytesPerSecond.toPebibytesPerSecond(1.999e+9),
+          closeTo(1.775468660981, 0.01));
+      expect(MegaBytesPerSecond.toPebibytesPerSecond(8.1e+9),
+          closeTo(7.194245199571, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Bits Per Second', () {
+      expect(PebibitsPerSecond.toBitsPerSecond(8.125e-10),
+          closeTo(914793.6743096, 0.01));
+      expect(PebibitsPerSecond.toBitsPerSecond(2.5e-10),
+          closeTo(281474.9767107, 0.01));
+      expect(PebibitsPerSecond.toBitsPerSecond(1.1e-10),
+          closeTo(123848.9897527, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to KiloBits Per Second', () {
+      expect(PebibitsPerSecond.toKiloBitsPerSecond(8.1e-7),
+          closeTo(911978.9245425, 0.01));
+      expect(PebibitsPerSecond.toKiloBitsPerSecond(1.1e-7),
+          closeTo(123848.9897527, 0.01));
+      expect(PebibitsPerSecond.toKiloBitsPerSecond(7.0e-7),
+          closeTo(788129.9347898, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to MegaBits Per Second', () {
+      expect(PebibitsPerSecond.toMegaBitsPerSecond(0.00042195),
+          closeTo(475073.4656922, 0.01));
+      expect(PebibitsPerSecond.toMegaBitsPerSecond(0.000366),
+          closeTo(412079.3659044, 0.01));
+      expect(PebibitsPerSecond.toMegaBitsPerSecond(0.00025),
+          closeTo(281474.9767107, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to GigaBits Per Second', () {
+      expect(PebibitsPerSecond.toGigaBitsPerSecond(0.25),
+          closeTo(281474.9767107, 0.01));
+      expect(PebibitsPerSecond.toGigaBitsPerSecond(0.42195),
+          closeTo(475073.4656922, 0.01));
+      expect(PebibitsPerSecond.toGigaBitsPerSecond(0.5555),
+          closeTo(625437.3982511, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to TeraBits Per Second', () {
+      expect(PebibitsPerSecond.toTeraBitsPerSecond(333.0),
+          closeTo(374924.6689786, 0.01));
+      expect(PebibitsPerSecond.toTeraBitsPerSecond(64.0),
+          closeTo(72057.59403793, 0.01));
+      expect(PebibitsPerSecond.toTeraBitsPerSecond(812.5),
+          closeTo(914793.6743096, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to PetaBits Per Second', () {
+      expect(PebibitsPerSecond.toPetaBitsPerSecond(3.3),
+          closeTo(3.715469692581, 0.01));
+      expect(PebibitsPerSecond.toPetaBitsPerSecond(6.7),
+          closeTo(7.543529375846, 0.01));
+      expect(PebibitsPerSecond.toPetaBitsPerSecond(36.6),
+          closeTo(41.20793659044, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to KiloBytes Per Second', () {
+      expect(PebibitsPerSecond.toKiloBytesPerSecond(0.0000064),
+          closeTo(900719.9254741, 0.01));
+      expect(PebibitsPerSecond.toKiloBytesPerSecond(0.0000017),
+          closeTo(239253.7302041, 0.01));
+      expect(PebibitsPerSecond.toKiloBytesPerSecond(8.125e-7),
+          closeTo(114349.2092887, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to MegaBytes Per Second', () {
+      expect(PebibitsPerSecond.toMegaBytesPerSecond(0.00366),
+          closeTo(515099.2073805, 0.01));
+      expect(PebibitsPerSecond.toMegaBytesPerSecond(0.001234),
+          closeTo(173670.0606305, 0.01));
+      expect(PebibitsPerSecond.toMegaBytesPerSecond(0.007),
+          closeTo(985162.4184873, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to GigaBytes Per Second', () {
+      expect(PebibitsPerSecond.toGigaBytesPerSecond(0.9876),
+          closeTo(138992.3434997, 0.01));
+      expect(PebibitsPerSecond.toGigaBytesPerSecond(6.4),
+          closeTo(900719.9254741, 0.01));
+      expect(PebibitsPerSecond.toGigaBytesPerSecond(4.5),
+          closeTo(633318.697599, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to TeraBytes Per Second', () {
+      expect(PebibitsPerSecond.toTeraBytesPerSecond(3.3),
+          closeTo(464.4337115726, 0.01));
+      expect(PebibitsPerSecond.toTeraBytesPerSecond(333.0),
+          closeTo(46865.58362232, 0.01));
+      expect(PebibitsPerSecond.toTeraBytesPerSecond(812.5),
+          closeTo(114349.2092887, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to PetaBytes Per Second', () {
+      expect(PebibitsPerSecond.toPetaBytesPerSecond(333.0),
+          closeTo(46.86558362232, 0.01));
+      expect(PebibitsPerSecond.toPetaBytesPerSecond(17.0),
+          closeTo(2.392537302041, 0.01));
+      expect(PebibitsPerSecond.toPetaBytesPerSecond(11.0),
+          closeTo(1.548112371909, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Kibibits Per Second', () {
+      expect(PebibitsPerSecond.toKibibitsPerSecond(8.1e-7),
+          closeTo(890604.4184986, 0.01));
+      expect(PebibitsPerSecond.toKibibitsPerSecond(7.0e-7),
+          closeTo(769658.1394432, 0.01));
+      expect(PebibitsPerSecond.toKibibitsPerSecond(3.66e-7),
+          closeTo(402421.255766, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Mebibits Per Second', () {
+      expect(PebibitsPerSecond.toMebibitsPerSecond(0.00012),
+          closeTo(128849.01888, 0.01));
+      expect(PebibitsPerSecond.toMebibitsPerSecond(0.00009876),
+          closeTo(106042.7425382, 0.01));
+      expect(PebibitsPerSecond.toMebibitsPerSecond(0.000333),
+          closeTo(357556.027392, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Gibibits Per Second', () {
+      expect(PebibitsPerSecond.toGibibitsPerSecond(0.366),
+          closeTo(383778.816, 0.01));
+      expect(PebibitsPerSecond.toGibibitsPerSecond(0.508),
+          closeTo(532676.608, 0.01));
+      expect(PebibitsPerSecond.toGibibitsPerSecond(0.64),
+          closeTo(671088.64, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Tebibits Per Second', () {
+      expect(PebibitsPerSecond.toTebibitsPerSecond(6.7), closeTo(6860.8, 0.01));
+      expect(PebibitsPerSecond.toTebibitsPerSecond(8.1), closeTo(8294.4, 0.01));
+      expect(PebibitsPerSecond.toTebibitsPerSecond(98.76),
+          closeTo(101130.24, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Kibibytes Per Second', () {
+      expect(PebibitsPerSecond.toKibibytesPerSecond(0.0000015),
+          closeTo(206158.430208, 0.01));
+      expect(PebibitsPerSecond.toKibibytesPerSecond(0.000005555),
+          closeTo(763473.386537, 0.01));
+      expect(PebibitsPerSecond.toKibibytesPerSecond(0.00000508),
+          closeTo(698189.8836378, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Mebibytes Per Second', () {
+      expect(PebibitsPerSecond.toMebibytesPerSecond(0.0045),
+          closeTo(603979.776, 0.01));
+      expect(PebibitsPerSecond.toMebibytesPerSecond(0.0067),
+          closeTo(899258.7776, 0.01));
+      expect(PebibitsPerSecond.toMebibytesPerSecond(0.0015),
+          closeTo(201326.592, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Gibibytes Per Second', () {
+      expect(PebibitsPerSecond.toGibibytesPerSecond(3.66),
+          closeTo(479723.52, 0.01));
+      expect(
+          PebibitsPerSecond.toGibibytesPerSecond(2.5), closeTo(327680.0, 0.01));
+      expect(
+          PebibitsPerSecond.toGibibytesPerSecond(6.4), closeTo(838860.8, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Tebibytes Per Second', () {
+      expect(
+          PebibitsPerSecond.toTebibytesPerSecond(25.0), closeTo(3200.0, 0.01));
+      expect(PebibitsPerSecond.toTebibytesPerSecond(1.1), closeTo(140.8, 0.01));
+      expect(PebibitsPerSecond.toTebibytesPerSecond(42.195),
+          closeTo(5400.96, 0.01));
+    });
+
+    test('Convert known Pebibits Per Second to Pebibytes Per Second', () {
+      expect(PebibitsPerSecond.toPebibytesPerSecond(42.195),
+          closeTo(5.274375, 0.01));
+      expect(
+          PebibitsPerSecond.toPebibytesPerSecond(67.0), closeTo(8.375, 0.01));
+      expect(PebibitsPerSecond.toPebibytesPerSecond(812.5),
+          closeTo(101.5625, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Bits Per Second', () {
+      expect(PebibytesPerSecond.toBitsPerSecond(1.5e-11),
+          closeTo(135107.9888211, 0.01));
+      expect(PebibytesPerSecond.toBitsPerSecond(1.1e-10),
+          closeTo(990791.9180215, 0.01));
+      expect(PebibytesPerSecond.toBitsPerSecond(1.999e-11),
+          closeTo(180053.9131023, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to KiloBits Per Second', () {
+      expect(PebibytesPerSecond.toKiloBitsPerSecond(6.7e-8),
+          closeTo(603482.3500676, 0.01));
+      expect(PebibytesPerSecond.toKiloBitsPerSecond(1.1e-7),
+          closeTo(990791.9180215, 0.01));
+      expect(PebibytesPerSecond.toKiloBitsPerSecond(5.555e-8),
+          closeTo(500349.9186009, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to MegaBits Per Second', () {
+      expect(PebibytesPerSecond.toMegaBitsPerSecond(0.00001999),
+          closeTo(180053.9131023, 0.01));
+      expect(PebibytesPerSecond.toMegaBitsPerSecond(0.0000333),
+          closeTo(299939.7351829, 0.01));
+      expect(PebibytesPerSecond.toMegaBitsPerSecond(0.000067),
+          closeTo(603482.3500676, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to GigaBits Per Second', () {
+      expect(PebibytesPerSecond.toGigaBitsPerSecond(0.015),
+          closeTo(135107.9888211, 0.01));
+      expect(PebibytesPerSecond.toGigaBitsPerSecond(0.025),
+          closeTo(225179.9813685, 0.01));
+      expect(PebibytesPerSecond.toGigaBitsPerSecond(0.08125),
+          closeTo(731834.9394477, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to TeraBits Per Second', () {
+      expect(PebibytesPerSecond.toTeraBitsPerSecond(12.0),
+          closeTo(108086.3910569, 0.01));
+      expect(PebibytesPerSecond.toTeraBitsPerSecond(36.6),
+          closeTo(329663.4927235, 0.01));
+      expect(PebibytesPerSecond.toTeraBitsPerSecond(15.0),
+          closeTo(135107.9888211, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to PetaBits Per Second', () {
+      expect(PebibytesPerSecond.toPetaBitsPerSecond(123.4),
+          closeTo(1111.488388035, 0.01));
+      expect(PebibytesPerSecond.toPetaBitsPerSecond(0.7),
+          closeTo(6.305039478319, 0.01));
+      expect(PebibytesPerSecond.toPetaBitsPerSecond(90.9),
+          closeTo(818.754412256, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to KiloBytes Per Second', () {
+      expect(PebibytesPerSecond.toKiloBytesPerSecond(4.2195e-7),
+          closeTo(475073.4656922, 0.01));
+      expect(PebibytesPerSecond.toKiloBytesPerSecond(8.1e-7),
+          closeTo(911978.9245425, 0.01));
+      expect(PebibytesPerSecond.toKiloBytesPerSecond(2.5e-7),
+          closeTo(281474.9767107, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to MegaBytes Per Second', () {
+      expect(PebibytesPerSecond.toMegaBytesPerSecond(0.00045),
+          closeTo(506654.9580792, 0.01));
+      expect(PebibytesPerSecond.toMegaBytesPerSecond(0.000789),
+          closeTo(888335.0264988, 0.01));
+      expect(PebibytesPerSecond.toMegaBytesPerSecond(0.00025),
+          closeTo(281474.9767107, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to GigaBytes Per Second', () {
+      expect(PebibytesPerSecond.toGigaBytesPerSecond(0.5555),
+          closeTo(625437.3982511, 0.01));
+      expect(PebibytesPerSecond.toGigaBytesPerSecond(0.12),
+          closeTo(135107.9888211, 0.01));
+      expect(PebibytesPerSecond.toGigaBytesPerSecond(0.81),
+          closeTo(911978.9245425, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to TeraBytes Per Second', () {
+      expect(PebibytesPerSecond.toTeraBytesPerSecond(25.0),
+          closeTo(28147.49767107, 0.01));
+      expect(PebibytesPerSecond.toTeraBytesPerSecond(2.5),
+          closeTo(2814.749767107, 0.01));
+      expect(PebibytesPerSecond.toTeraBytesPerSecond(150.0),
+          closeTo(168884.9860264, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to PetaBytes Per Second', () {
+      expect(PebibytesPerSecond.toPetaBytesPerSecond(7.0),
+          closeTo(7.881299347898, 0.01));
+      expect(PebibytesPerSecond.toPetaBytesPerSecond(5.08),
+          closeTo(5.719571526761, 0.01));
+      expect(PebibytesPerSecond.toPetaBytesPerSecond(7.89),
+          closeTo(8.883350264988, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Kibibits Per Second', () {
+      expect(PebibytesPerSecond.toKibibitsPerSecond(8.1e-8),
+          closeTo(712483.5347988, 0.01));
+      expect(PebibytesPerSecond.toKibibitsPerSecond(1.999e-8),
+          closeTo(175833.8995139, 0.01));
+      expect(PebibytesPerSecond.toKibibitsPerSecond(1.7e-8),
+          closeTo(149533.5813775, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Mebibits Per Second', () {
+      expect(PebibytesPerSecond.toMebibitsPerSecond(0.000025),
+          closeTo(214748.3648, 0.01));
+      expect(PebibytesPerSecond.toMebibitsPerSecond(0.00011),
+          closeTo(944892.80512, 0.01));
+      expect(PebibytesPerSecond.toMebibitsPerSecond(0.000081),
+          closeTo(695784.701952, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Gibibits Per Second', () {
+      expect(PebibytesPerSecond.toGibibitsPerSecond(0.11),
+          closeTo(922746.88, 0.01));
+      expect(PebibytesPerSecond.toGibibitsPerSecond(0.08125),
+          closeTo(681574.4, 0.01));
+      expect(PebibytesPerSecond.toGibibitsPerSecond(0.07),
+          closeTo(587202.56, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Tebibits Per Second', () {
+      expect(
+          PebibytesPerSecond.toTebibitsPerSecond(3.3), closeTo(27033.6, 0.01));
+      expect(
+          PebibytesPerSecond.toTebibitsPerSecond(2.5), closeTo(20480.0, 0.01));
+      expect(PebibytesPerSecond.toTebibitsPerSecond(25.0),
+          closeTo(204800.0, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Pebibits Per Second', () {
+      expect(
+          PebibytesPerSecond.toPebibitsPerSecond(55.55), closeTo(444.4, 0.01));
+      expect(
+          PebibytesPerSecond.toPebibitsPerSecond(90.9), closeTo(727.2, 0.01));
+      expect(
+          PebibytesPerSecond.toPebibitsPerSecond(7.89), closeTo(63.12, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Kibibytes Per Second', () {
+      expect(PebibytesPerSecond.toKibibytesPerSecond(1.2e-7),
+          closeTo(131941.3953331, 0.01));
+      expect(PebibytesPerSecond.toKibibytesPerSecond(5.08e-7),
+          closeTo(558551.9069102, 0.01));
+      expect(PebibytesPerSecond.toKibibytesPerSecond(1.999e-7),
+          closeTo(219792.3743924, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Mebibytes Per Second', () {
+      expect(PebibytesPerSecond.toMebibytesPerSecond(0.00067),
+          closeTo(719407.02208, 0.01));
+      expect(PebibytesPerSecond.toMebibytesPerSecond(0.00009876),
+          closeTo(106042.7425382, 0.01));
+      expect(PebibytesPerSecond.toMebibytesPerSecond(0.0001999),
+          closeTo(214640.9906176, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Gibibytes Per Second', () {
+      expect(PebibytesPerSecond.toGibibytesPerSecond(0.909),
+          closeTo(953155.584, 0.01));
+      expect(PebibytesPerSecond.toGibibytesPerSecond(0.67),
+          closeTo(702545.92, 0.01));
+      expect(PebibytesPerSecond.toGibibytesPerSecond(0.11),
+          closeTo(115343.36, 0.01));
+    });
+
+    test('Convert known Pebibytes Per Second to Tebibytes Per Second', () {
+      expect(
+          PebibytesPerSecond.toTebibytesPerSecond(2.5), closeTo(2560.0, 0.01));
+      expect(PebibytesPerSecond.toTebibytesPerSecond(150.0),
+          closeTo(153600.0, 0.01));
+      expect(
+          PebibytesPerSecond.toTebibytesPerSecond(6.7), closeTo(6860.8, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Bits Per Second', () {
+      expect(
+          PetaBitsPerSecond.toBitsPerSecond(7.89e-10), closeTo(789000.0, 0.01));
+      expect(PetaBitsPerSecond.toBitsPerSecond(4.2195e-10),
+          closeTo(421950.0, 0.01));
+      expect(
+          PetaBitsPerSecond.toBitsPerSecond(3.66e-10), closeTo(366000.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to KiloBits Per Second', () {
+      expect(PetaBitsPerSecond.toKiloBitsPerSecond(1.234e-7),
+          closeTo(123400.0, 0.01));
+      expect(PetaBitsPerSecond.toKiloBitsPerSecond(2.5e-7),
+          closeTo(250000.0, 0.01));
+      expect(PetaBitsPerSecond.toKiloBitsPerSecond(8.1e-7),
+          closeTo(810000.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to MegaBits Per Second', () {
+      expect(PetaBitsPerSecond.toMegaBitsPerSecond(0.00045),
+          closeTo(450000.0, 0.01));
+      expect(PetaBitsPerSecond.toMegaBitsPerSecond(0.000713),
+          closeTo(713000.0, 0.01));
+      expect(PetaBitsPerSecond.toMegaBitsPerSecond(0.0009876),
+          closeTo(987600.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to GigaBits Per Second', () {
+      expect(
+          PetaBitsPerSecond.toGigaBitsPerSecond(0.12), closeTo(120000.0, 0.01));
+      expect(
+          PetaBitsPerSecond.toGigaBitsPerSecond(0.25), closeTo(250000.0, 0.01));
+      expect(PetaBitsPerSecond.toGigaBitsPerSecond(0.8125),
+          closeTo(812500.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to TeraBits Per Second', () {
+      expect(PetaBitsPerSecond.toTeraBitsPerSecond(4.5), closeTo(4500.0, 0.01));
+      expect(
+          PetaBitsPerSecond.toTeraBitsPerSecond(98.76), closeTo(98760.0, 0.01));
+      expect(
+          PetaBitsPerSecond.toTeraBitsPerSecond(25.0), closeTo(25000.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to KiloBytes Per Second', () {
+      expect(PetaBitsPerSecond.toKiloBytesPerSecond(0.0000017),
+          closeTo(212500.0, 0.01));
+      expect(PetaBitsPerSecond.toKiloBytesPerSecond(0.0000067),
+          closeTo(837500.0, 0.01));
+      expect(PetaBitsPerSecond.toKiloBytesPerSecond(0.0000012),
+          closeTo(150000.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to MegaBytes Per Second', () {
+      expect(PetaBitsPerSecond.toMegaBytesPerSecond(0.0017),
+          closeTo(212500.0, 0.01));
+      expect(PetaBitsPerSecond.toMegaBytesPerSecond(0.00081),
+          closeTo(101250.0, 0.01));
+      expect(PetaBitsPerSecond.toMegaBytesPerSecond(0.001234),
+          closeTo(154250.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to GigaBytes Per Second', () {
+      expect(PetaBitsPerSecond.toGigaBytesPerSecond(7.89),
+          closeTo(986250.0, 0.01));
+      expect(PetaBitsPerSecond.toGigaBytesPerSecond(0.909),
+          closeTo(113625.0, 0.01));
+      expect(
+          PetaBitsPerSecond.toGigaBytesPerSecond(0.7), closeTo(87500.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to TeraBytes Per Second', () {
+      expect(PetaBitsPerSecond.toTeraBytesPerSecond(6.7), closeTo(837.5, 0.01));
+      expect(PetaBitsPerSecond.toTeraBytesPerSecond(812.5),
+          closeTo(101562.5, 0.01));
+      expect(PetaBitsPerSecond.toTeraBytesPerSecond(150.0),
+          closeTo(18750.0, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to PetaBytes Per Second', () {
+      expect(
+          PetaBitsPerSecond.toPetaBytesPerSecond(36.6), closeTo(4.575, 0.01));
+      expect(
+          PetaBitsPerSecond.toPetaBytesPerSecond(45.0), closeTo(5.625, 0.01));
+      expect(PetaBitsPerSecond.toPetaBytesPerSecond(70.0), closeTo(8.75, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Kibibits Per Second', () {
+      expect(PetaBitsPerSecond.toKibibitsPerSecond(1.999e-7),
+          closeTo(195214.84375, 0.01));
+      expect(PetaBitsPerSecond.toKibibitsPerSecond(3.3e-7),
+          closeTo(322265.625, 0.01));
+      expect(PetaBitsPerSecond.toKibibitsPerSecond(5.555e-7),
+          closeTo(542480.46875, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Mebibits Per Second', () {
+      expect(PetaBitsPerSecond.toMebibitsPerSecond(0.00025),
+          closeTo(238418.5791016, 0.01));
+      expect(PetaBitsPerSecond.toMebibitsPerSecond(0.000789),
+          closeTo(752449.0356445, 0.01));
+      expect(PetaBitsPerSecond.toMebibitsPerSecond(0.0008125),
+          closeTo(774860.3820801, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Gibibits Per Second', () {
+      expect(PetaBitsPerSecond.toGibibitsPerSecond(0.1999),
+          closeTo(186171.3826656, 0.01));
+      expect(PetaBitsPerSecond.toGibibitsPerSecond(0.333),
+          closeTo(310130.417347, 0.01));
+      expect(PetaBitsPerSecond.toGibibitsPerSecond(0.713),
+          closeTo(664032.9957008, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Tebibits Per Second', () {
+      expect(PetaBitsPerSecond.toTebibitsPerSecond(8.1),
+          closeTo(7366.907084361, 0.01));
+      expect(PetaBitsPerSecond.toTebibitsPerSecond(5.08),
+          closeTo(4620.233085006, 0.01));
+      expect(PetaBitsPerSecond.toTebibitsPerSecond(0.7),
+          closeTo(636.646291241, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Pebibits Per Second', () {
+      expect(PetaBitsPerSecond.toPebibitsPerSecond(5.08),
+          closeTo(4.511946372077, 0.01));
+      expect(PetaBitsPerSecond.toPebibitsPerSecond(150.0),
+          closeTo(133.226762955, 0.01));
+      expect(PetaBitsPerSecond.toPebibitsPerSecond(7.89),
+          closeTo(7.007727731434, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Kibibytes Per Second', () {
+      expect(PetaBitsPerSecond.toKibibytesPerSecond(9.876e-7),
+          closeTo(120556.640625, 0.01));
+      expect(PetaBitsPerSecond.toKibibytesPerSecond(0.000008125),
+          closeTo(991821.2890625, 0.01));
+      expect(PetaBitsPerSecond.toKibibytesPerSecond(0.0000015),
+          closeTo(183105.46875, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Mebibytes Per Second', () {
+      expect(PetaBitsPerSecond.toMebibytesPerSecond(0.0009876),
+          closeTo(117731.0943604, 0.01));
+      expect(PetaBitsPerSecond.toMebibytesPerSecond(0.0045),
+          closeTo(536441.8029785, 0.01));
+      expect(PetaBitsPerSecond.toMebibytesPerSecond(0.0042195),
+          closeTo(503003.5972595, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Gibibytes Per Second', () {
+      expect(PetaBitsPerSecond.toGibibytesPerSecond(6.7),
+          closeTo(779982.6562405, 0.01));
+      expect(PetaBitsPerSecond.toGibibytesPerSecond(4.2195),
+          closeTo(491214.4504488, 0.01));
+      expect(PetaBitsPerSecond.toGibibytesPerSecond(3.33),
+          closeTo(387663.0216837, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Tebibytes Per Second', () {
+      expect(PetaBitsPerSecond.toTebibytesPerSecond(5.08),
+          closeTo(577.5291356258, 0.01));
+      expect(PetaBitsPerSecond.toTebibytesPerSecond(1.1),
+          closeTo(125.0555214938, 0.01));
+      expect(PetaBitsPerSecond.toTebibytesPerSecond(812.5),
+          closeTo(92370.55564881, 0.01));
+    });
+
+    test('Convert known PetaBits Per Second to Pebibytes Per Second', () {
+      expect(PetaBitsPerSecond.toPebibytesPerSecond(90.9),
+          closeTo(10.09192729384, 0.01));
+      expect(PetaBitsPerSecond.toPebibytesPerSecond(81.0),
+          closeTo(8.992806499464, 0.01));
+      expect(PetaBitsPerSecond.toPebibytesPerSecond(11.0),
+          closeTo(1.221245327088, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Bits Per Second', () {
+      expect(PetaBytesPerSecond.toBitsPerSecond(3.33e-11),
+          closeTo(266400.0, 0.01));
+      expect(PetaBytesPerSecond.toBitsPerSecond(4.2195e-11),
+          closeTo(337560.0, 0.01));
+      expect(
+          PetaBytesPerSecond.toBitsPerSecond(2.5e-11), closeTo(200000.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to KiloBits Per Second', () {
+      expect(PetaBytesPerSecond.toKiloBitsPerSecond(3.33e-8),
+          closeTo(266400.0, 0.01));
+      expect(PetaBytesPerSecond.toKiloBitsPerSecond(7.0e-8),
+          closeTo(560000.0, 0.01));
+      expect(PetaBytesPerSecond.toKiloBitsPerSecond(1.234e-7),
+          closeTo(987200.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to MegaBits Per Second', () {
+      expect(PetaBytesPerSecond.toMegaBitsPerSecond(0.0000333),
+          closeTo(266400.0, 0.01));
+      expect(PetaBytesPerSecond.toMegaBitsPerSecond(0.00008125),
+          closeTo(650000.0, 0.01));
+      expect(PetaBytesPerSecond.toMegaBitsPerSecond(0.000025),
+          closeTo(200000.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to GigaBits Per Second', () {
+      expect(PetaBytesPerSecond.toGigaBitsPerSecond(0.067),
+          closeTo(536000.0, 0.01));
+      expect(PetaBytesPerSecond.toGigaBitsPerSecond(0.01999),
+          closeTo(159920.0, 0.01));
+      expect(PetaBytesPerSecond.toGigaBitsPerSecond(0.025),
+          closeTo(200000.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to TeraBits Per Second', () {
+      expect(PetaBytesPerSecond.toTeraBitsPerSecond(64.0),
+          closeTo(512000.0, 0.01));
+      expect(
+          PetaBytesPerSecond.toTeraBitsPerSecond(5.08), closeTo(40640.0, 0.01));
+      expect(
+          PetaBytesPerSecond.toTeraBitsPerSecond(6.7), closeTo(53600.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to PetaBits Per Second', () {
+      expect(
+          PetaBytesPerSecond.toPetaBitsPerSecond(150.0), closeTo(1200.0, 0.01));
+      expect(
+          PetaBytesPerSecond.toPetaBitsPerSecond(333.0), closeTo(2664.0, 0.01));
+      expect(PetaBytesPerSecond.toPetaBitsPerSecond(0.7), closeTo(5.6, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to KiloBytes Per Second', () {
+      expect(PetaBytesPerSecond.toKiloBytesPerSecond(7.13e-7),
+          closeTo(713000.0, 0.01));
+      expect(PetaBytesPerSecond.toKiloBytesPerSecond(5.08e-7),
+          closeTo(508000.0, 0.01));
+      expect(PetaBytesPerSecond.toKiloBytesPerSecond(7.89e-7),
+          closeTo(789000.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to MegaBytes Per Second', () {
+      expect(PetaBytesPerSecond.toMegaBytesPerSecond(0.00064),
+          closeTo(640000.0, 0.01));
+      expect(PetaBytesPerSecond.toMegaBytesPerSecond(0.00067),
+          closeTo(670000.0, 0.01));
+      expect(PetaBytesPerSecond.toMegaBytesPerSecond(0.000713),
+          closeTo(713000.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to GigaBytes Per Second', () {
+      expect(PetaBytesPerSecond.toGigaBytesPerSecond(0.333),
+          closeTo(333000.0, 0.01));
+      expect(PetaBytesPerSecond.toGigaBytesPerSecond(0.9876),
+          closeTo(987600.0, 0.01));
+      expect(PetaBytesPerSecond.toGigaBytesPerSecond(0.45),
+          closeTo(450000.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to TeraBytes Per Second', () {
+      expect(
+          PetaBytesPerSecond.toTeraBytesPerSecond(2.5), closeTo(2500.0, 0.01));
+      expect(PetaBytesPerSecond.toTeraBytesPerSecond(25.0),
+          closeTo(25000.0, 0.01));
+      expect(
+          PetaBytesPerSecond.toTeraBytesPerSecond(4.5), closeTo(4500.0, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Kibibits Per Second', () {
+      expect(PetaBytesPerSecond.toKibibitsPerSecond(6.4e-8),
+          closeTo(500000.0, 0.01));
+      expect(PetaBytesPerSecond.toKibibitsPerSecond(8.1e-8),
+          closeTo(632812.5, 0.01));
+      expect(PetaBytesPerSecond.toKibibitsPerSecond(2.5e-8),
+          closeTo(195312.5, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Mebibits Per Second', () {
+      expect(PetaBytesPerSecond.toMebibitsPerSecond(0.0001234),
+          closeTo(941467.2851563, 0.01));
+      expect(PetaBytesPerSecond.toMebibitsPerSecond(0.000017),
+          closeTo(129699.7070313, 0.01));
+      expect(PetaBytesPerSecond.toMebibitsPerSecond(0.000015),
+          closeTo(114440.9179688, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Gibibits Per Second', () {
+      expect(PetaBytesPerSecond.toGibibitsPerSecond(0.064),
+          closeTo(476837.1582031, 0.01));
+      expect(PetaBytesPerSecond.toGibibitsPerSecond(0.01999),
+          closeTo(148937.1061325, 0.01));
+      expect(PetaBytesPerSecond.toGibibitsPerSecond(0.1234),
+          closeTo(919401.6456604, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Tebibits Per Second', () {
+      expect(PetaBytesPerSecond.toTebibitsPerSecond(4.5),
+          closeTo(32741.80926383, 0.01));
+      expect(PetaBytesPerSecond.toTebibitsPerSecond(25.0),
+          closeTo(181898.9403546, 0.01));
+      expect(PetaBytesPerSecond.toTebibitsPerSecond(1.1),
+          closeTo(8003.553375602, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Pebibits Per Second', () {
+      expect(PetaBytesPerSecond.toPebibitsPerSecond(812.5),
+          closeTo(5773.159728051, 0.01));
+      expect(PetaBytesPerSecond.toPebibitsPerSecond(2.5),
+          closeTo(17.763568394, 0.01));
+      expect(PetaBytesPerSecond.toPebibitsPerSecond(150.0),
+          closeTo(1065.81410364, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Kibibytes Per Second', () {
+      expect(PetaBytesPerSecond.toKibibytesPerSecond(1.5e-7),
+          closeTo(146484.375, 0.01));
+      expect(PetaBytesPerSecond.toKibibytesPerSecond(6.7e-7),
+          closeTo(654296.875, 0.01));
+      expect(PetaBytesPerSecond.toKibibytesPerSecond(2.5e-7),
+          closeTo(244140.625, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Mebibytes Per Second', () {
+      expect(PetaBytesPerSecond.toMebibytesPerSecond(0.00064),
+          closeTo(610351.5625, 0.01));
+      expect(PetaBytesPerSecond.toMebibytesPerSecond(0.000909),
+          closeTo(866889.9536133, 0.01));
+      expect(PetaBytesPerSecond.toMebibytesPerSecond(0.00011),
+          closeTo(104904.1748047, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Gibibytes Per Second', () {
+      expect(PetaBytesPerSecond.toGibibytesPerSecond(0.81),
+          closeTo(754371.2854385, 0.01));
+      expect(PetaBytesPerSecond.toGibibytesPerSecond(0.5555),
+          closeTo(517349.6901989, 0.01));
+      expect(PetaBytesPerSecond.toGibibytesPerSecond(0.17),
+          closeTo(158324.8376846, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Tebibytes Per Second', () {
+      expect(PetaBytesPerSecond.toTebibytesPerSecond(6.7),
+          closeTo(6093.614501879, 0.01));
+      expect(PetaBytesPerSecond.toTebibytesPerSecond(8.1),
+          closeTo(7366.907084361, 0.01));
+      expect(PetaBytesPerSecond.toTebibytesPerSecond(2.5),
+          closeTo(2273.736754432, 0.01));
+    });
+
+    test('Convert known PetaBytes Per Second to Pebibytes Per Second', () {
+      expect(PetaBytesPerSecond.toPebibytesPerSecond(12.0),
+          closeTo(10.6581410364, 0.01));
+      expect(PetaBytesPerSecond.toPebibytesPerSecond(90.9),
+          closeTo(80.73541835074, 0.01));
+      expect(PetaBytesPerSecond.toPebibytesPerSecond(8.1),
+          closeTo(7.194245199571, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Bits Per Second', () {
+      expect(TebibitsPerSecond.toBitsPerSecond(5.555e-7),
+          closeTo(610778.7092296, 0.01));
+      expect(TebibitsPerSecond.toBitsPerSecond(2.5e-7),
+          closeTo(274877.906944, 0.01));
+      expect(TebibitsPerSecond.toBitsPerSecond(3.66e-7),
+          closeTo(402421.255766, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to KiloBits Per Second', () {
+      expect(TebibitsPerSecond.toKiloBitsPerSecond(0.0008125),
+          closeTo(893353.197568, 0.01));
+      expect(TebibitsPerSecond.toKiloBitsPerSecond(0.00067),
+          closeTo(736672.7906099, 0.01));
+      expect(TebibitsPerSecond.toKiloBitsPerSecond(0.0007),
+          closeTo(769658.1394432, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to MegaBits Per Second', () {
+      expect(TebibitsPerSecond.toMegaBitsPerSecond(0.909),
+          closeTo(999456.0696484, 0.01));
+      expect(TebibitsPerSecond.toMegaBitsPerSecond(0.42195),
+          closeTo(463938.9313401, 0.01));
+      expect(TebibitsPerSecond.toMegaBitsPerSecond(0.1234),
+          closeTo(135679.7348676, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to GigaBits Per Second', () {
+      expect(TebibitsPerSecond.toGigaBitsPerSecond(8.1),
+          closeTo(8906.044184986, 0.01));
+      expect(TebibitsPerSecond.toGigaBitsPerSecond(55.55),
+          closeTo(61077.87092296, 0.01));
+      expect(TebibitsPerSecond.toGigaBitsPerSecond(64.0),
+          closeTo(70368.74417766, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to TeraBits Per Second', () {
+      expect(TebibitsPerSecond.toTeraBitsPerSecond(4.5),
+          closeTo(4.947802324992, 0.01));
+      expect(TebibitsPerSecond.toTeraBitsPerSecond(3.3),
+          closeTo(3.628388371661, 0.01));
+      expect(TebibitsPerSecond.toTeraBitsPerSecond(123.4),
+          closeTo(135.6797348676, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to PetaBits Per Second', () {
+      expect(TebibitsPerSecond.toPetaBitsPerSecond(8100.0),
+          closeTo(8.906044184986, 0.01));
+      expect(TebibitsPerSecond.toPetaBitsPerSecond(9090.0),
+          closeTo(9.994560696484, 0.01));
+      expect(TebibitsPerSecond.toPetaBitsPerSecond(5555.0),
+          closeTo(6.107787092296, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to KiloBytes Per Second', () {
+      expect(TebibitsPerSecond.toKiloBytesPerSecond(0.0064),
+          closeTo(879609.3022208, 0.01));
+      expect(TebibitsPerSecond.toKiloBytesPerSecond(0.0011),
+          closeTo(151182.8488192, 0.01));
+      expect(TebibitsPerSecond.toKiloBytesPerSecond(0.0025),
+          closeTo(343597.38368, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to MegaBytes Per Second', () {
+      expect(TebibitsPerSecond.toMegaBytesPerSecond(3.33),
+          closeTo(457671.7150618, 0.01));
+      expect(TebibitsPerSecond.toMegaBytesPerSecond(0.9876),
+          closeTo(135734.7104489, 0.01));
+      expect(TebibitsPerSecond.toMegaBytesPerSecond(1.5),
+          closeTo(206158.430208, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to GigaBytes Per Second', () {
+      expect(TebibitsPerSecond.toGigaBytesPerSecond(19.99),
+          closeTo(2747.404679905, 0.01));
+      expect(TebibitsPerSecond.toGigaBytesPerSecond(42.195),
+          closeTo(5799.236641751, 0.01));
+      expect(TebibitsPerSecond.toGigaBytesPerSecond(2.5),
+          closeTo(343.59738368, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to TeraBytes Per Second', () {
+      expect(TebibitsPerSecond.toTeraBytesPerSecond(8.1),
+          closeTo(1.113255523123, 0.01));
+      expect(TebibitsPerSecond.toTeraBytesPerSecond(12.0),
+          closeTo(1.649267441664, 0.01));
+      expect(TebibitsPerSecond.toTeraBytesPerSecond(812.5),
+          closeTo(111.669149696, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to PetaBytes Per Second', () {
+      expect(TebibitsPerSecond.toPetaBytesPerSecond(55550.0),
+          closeTo(7.63473386537, 0.01));
+      expect(TebibitsPerSecond.toPetaBytesPerSecond(33000.0),
+          closeTo(4.535485464576, 0.01));
+      expect(TebibitsPerSecond.toPetaBytesPerSecond(42195.0),
+          closeTo(5.799236641751, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Kibibits Per Second', () {
+      expect(TebibitsPerSecond.toKibibitsPerSecond(0.0001234),
+          closeTo(132499.7410816, 0.01));
+      expect(TebibitsPerSecond.toKibibitsPerSecond(0.00015),
+          closeTo(161061.2736, 0.01));
+      expect(TebibitsPerSecond.toKibibitsPerSecond(0.00025),
+          closeTo(268435.456, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Mebibits Per Second', () {
+      expect(TebibitsPerSecond.toMebibitsPerSecond(0.11),
+          closeTo(115343.36, 0.01));
+      expect(
+          TebibitsPerSecond.toMebibitsPerSecond(0.45), closeTo(471859.2, 0.01));
+      expect(TebibitsPerSecond.toMebibitsPerSecond(0.67),
+          closeTo(702545.92, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Gibibits Per Second', () {
+      expect(TebibitsPerSecond.toGibibitsPerSecond(6.7), closeTo(6860.8, 0.01));
+      expect(TebibitsPerSecond.toGibibitsPerSecond(333.0),
+          closeTo(340992.0, 0.01));
+      expect(TebibitsPerSecond.toGibibitsPerSecond(0.7), closeTo(716.8, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Pebibits Per Second', () {
+      expect(TebibitsPerSecond.toPebibitsPerSecond(2500.0),
+          closeTo(2.44140625, 0.01));
+      expect(TebibitsPerSecond.toPebibitsPerSecond(8125.0),
+          closeTo(7.9345703125, 0.01));
+      expect(TebibitsPerSecond.toPebibitsPerSecond(7000.0),
+          closeTo(6.8359375, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Kibibytes Per Second', () {
+      expect(TebibitsPerSecond.toKibibytesPerSecond(0.0033),
+          closeTo(442918.5024, 0.01));
+      expect(TebibitsPerSecond.toKibibytesPerSecond(0.007),
+          closeTo(939524.096, 0.01));
+      expect(TebibitsPerSecond.toKibibytesPerSecond(0.0067),
+          closeTo(899258.7776, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Mebibytes Per Second', () {
+      expect(TebibitsPerSecond.toMebibytesPerSecond(1.234),
+          closeTo(161742.848, 0.01));
+      expect(TebibitsPerSecond.toMebibytesPerSecond(1.999),
+          closeTo(262012.928, 0.01));
+      expect(
+          TebibitsPerSecond.toMebibytesPerSecond(1.2), closeTo(157286.4, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Gibibytes Per Second', () {
+      expect(TebibitsPerSecond.toGibibytesPerSecond(1.1), closeTo(140.8, 0.01));
+      expect(
+          TebibitsPerSecond.toGibibytesPerSecond(90.9), closeTo(11635.2, 0.01));
+      expect(
+          TebibitsPerSecond.toGibibytesPerSecond(71.3), closeTo(9126.4, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Tebibytes Per Second', () {
+      expect(
+          TebibitsPerSecond.toTebibytesPerSecond(17.0), closeTo(2.125, 0.01));
+      expect(
+          TebibitsPerSecond.toTebibytesPerSecond(36.6), closeTo(4.575, 0.01));
+      expect(
+          TebibitsPerSecond.toTebibytesPerSecond(90.9), closeTo(11.3625, 0.01));
+    });
+
+    test('Convert known Tebibits Per Second to Pebibytes Per Second', () {
+      expect(TebibitsPerSecond.toPebibytesPerSecond(55550.0),
+          closeTo(6.781005859375, 0.01));
+      expect(TebibitsPerSecond.toPebibytesPerSecond(67000.0),
+          closeTo(8.1787109375, 0.01));
+      expect(TebibitsPerSecond.toPebibytesPerSecond(81000.0),
+          closeTo(9.8876953125, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Bits Per Second', () {
+      expect(TebibytesPerSecond.toBitsPerSecond(6.7e-8),
+          closeTo(589338.2324879, 0.01));
+      expect(TebibytesPerSecond.toBitsPerSecond(1.7e-8),
+          closeTo(149533.5813775, 0.01));
+      expect(TebibytesPerSecond.toBitsPerSecond(5.555e-8),
+          closeTo(488622.9673837, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to KiloBits Per Second', () {
+      expect(TebibytesPerSecond.toKiloBitsPerSecond(0.000033),
+          closeTo(290271.0697329, 0.01));
+      expect(TebibytesPerSecond.toKiloBitsPerSecond(0.000081),
+          closeTo(712483.5347988, 0.01));
+      expect(TebibytesPerSecond.toKiloBitsPerSecond(0.000012),
+          closeTo(105553.1162665, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to MegaBits Per Second', () {
+      expect(TebibytesPerSecond.toMegaBitsPerSecond(0.025),
+          closeTo(219902.3255552, 0.01));
+      expect(TebibytesPerSecond.toMegaBitsPerSecond(0.067),
+          closeTo(589338.2324879, 0.01));
+      expect(TebibytesPerSecond.toMegaBitsPerSecond(0.09876),
+          closeTo(868702.1468733, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to GigaBits Per Second', () {
+      expect(TebibytesPerSecond.toGigaBitsPerSecond(15.0),
+          closeTo(131941.3953331, 0.01));
+      expect(TebibytesPerSecond.toGigaBitsPerSecond(19.99),
+          closeTo(175833.8995139, 0.01));
+      expect(TebibytesPerSecond.toGigaBitsPerSecond(4.5),
+          closeTo(39582.41859994, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to TeraBits Per Second', () {
+      expect(TebibytesPerSecond.toTeraBitsPerSecond(5.08),
+          closeTo(44.68415255282, 0.01));
+      expect(TebibytesPerSecond.toTeraBitsPerSecond(25.0),
+          closeTo(219.9023255552, 0.01));
+      expect(TebibytesPerSecond.toTeraBitsPerSecond(7.89),
+          closeTo(69.40117394522, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to PetaBits Per Second', () {
+      expect(TebibytesPerSecond.toPetaBitsPerSecond(987.6),
+          closeTo(8.687021468733, 0.01));
+      expect(TebibytesPerSecond.toPetaBitsPerSecond(670.0),
+          closeTo(5.893382324879, 0.01));
+      expect(TebibytesPerSecond.toPetaBitsPerSecond(120.0),
+          closeTo(1.055531162665, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to KiloBytes Per Second', () {
+      expect(TebibytesPerSecond.toKiloBytesPerSecond(0.00045),
+          closeTo(494780.2324992, 0.01));
+      expect(TebibytesPerSecond.toKiloBytesPerSecond(0.00011),
+          closeTo(120946.2790554, 0.01));
+      expect(TebibytesPerSecond.toKiloBytesPerSecond(0.00081),
+          closeTo(890604.4184986, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to MegaBytes Per Second', () {
+      expect(TebibytesPerSecond.toMegaBytesPerSecond(0.366),
+          closeTo(402421.255766, 0.01));
+      expect(TebibytesPerSecond.toMegaBytesPerSecond(0.81),
+          closeTo(890604.4184986, 0.01));
+      expect(TebibytesPerSecond.toMegaBytesPerSecond(0.45),
+          closeTo(494780.2324992, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to GigaBytes Per Second', () {
+      expect(TebibytesPerSecond.toGigaBytesPerSecond(90.9),
+          closeTo(99945.60696484, 0.01));
+      expect(TebibytesPerSecond.toGigaBytesPerSecond(8.1),
+          closeTo(8906.044184986, 0.01));
+      expect(TebibytesPerSecond.toGigaBytesPerSecond(150.0),
+          closeTo(164926.7441664, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to TeraBytes Per Second', () {
+      expect(TebibytesPerSecond.toTeraBytesPerSecond(2.5),
+          closeTo(2.74877906944, 0.01));
+      expect(TebibytesPerSecond.toTeraBytesPerSecond(71.3),
+          closeTo(78.39517906043, 0.01));
+      expect(TebibytesPerSecond.toTeraBytesPerSecond(7.0),
+          closeTo(7.696581394432, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to PetaBytes Per Second', () {
+      expect(TebibytesPerSecond.toPetaBytesPerSecond(1500.0),
+          closeTo(1.649267441664, 0.01));
+      expect(TebibytesPerSecond.toPetaBytesPerSecond(8100.0),
+          closeTo(8.906044184986, 0.01));
+      expect(TebibytesPerSecond.toPetaBytesPerSecond(2500.0),
+          closeTo(2.74877906944, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Kibibits Per Second', () {
+      expect(TebibytesPerSecond.toKibibitsPerSecond(0.0000713),
+          closeTo(612462.3364096, 0.01));
+      expect(TebibytesPerSecond.toKibibitsPerSecond(0.000045),
+          closeTo(386547.05664, 0.01));
+      expect(TebibytesPerSecond.toKibibitsPerSecond(0.000025),
+          closeTo(214748.3648, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Mebibits Per Second', () {
+      expect(TebibytesPerSecond.toMebibitsPerSecond(0.0333),
+          closeTo(279340.6464, 0.01));
+      expect(TebibytesPerSecond.toMebibitsPerSecond(0.042195),
+          closeTo(353957.31456, 0.01));
+      expect(TebibytesPerSecond.toMebibitsPerSecond(0.05555),
+          closeTo(465987.1744, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Gibibits Per Second', () {
+      expect(TebibytesPerSecond.toGibibitsPerSecond(71.3),
+          closeTo(584089.6, 0.01));
+      expect(TebibytesPerSecond.toGibibitsPerSecond(12.34),
+          closeTo(101089.28, 0.01));
+      expect(
+          TebibytesPerSecond.toGibibitsPerSecond(6.7), closeTo(54886.4, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Tebibits Per Second', () {
+      expect(
+          TebibytesPerSecond.toTebibitsPerSecond(333.0), closeTo(2664.0, 0.01));
+      expect(
+          TebibytesPerSecond.toTebibitsPerSecond(7.89), closeTo(63.12, 0.01));
+      expect(TebibytesPerSecond.toTebibitsPerSecond(0.7), closeTo(5.6, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Pebibits Per Second', () {
+      expect(TebibytesPerSecond.toPebibitsPerSecond(250.0),
+          closeTo(1.953125, 0.01));
+      expect(TebibytesPerSecond.toPebibitsPerSecond(330.0),
+          closeTo(2.578125, 0.01));
+      expect(TebibytesPerSecond.toPebibitsPerSecond(199.9),
+          closeTo(1.56171875, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Kibibytes Per Second', () {
+      expect(TebibytesPerSecond.toKibibytesPerSecond(0.00067),
+          closeTo(719407.02208, 0.01));
+      expect(TebibytesPerSecond.toKibibytesPerSecond(0.00015),
+          closeTo(161061.2736, 0.01));
+      expect(TebibytesPerSecond.toKibibytesPerSecond(0.0007),
+          closeTo(751619.2768, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Mebibytes Per Second', () {
+      expect(TebibytesPerSecond.toMebibytesPerSecond(0.45),
+          closeTo(471859.2, 0.01));
+      expect(TebibytesPerSecond.toMebibytesPerSecond(0.1999),
+          closeTo(209610.3424, 0.01));
+      expect(TebibytesPerSecond.toMebibytesPerSecond(0.42195),
+          closeTo(442446.6432, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Gibibytes Per Second', () {
+      expect(TebibytesPerSecond.toGibibytesPerSecond(17.0),
+          closeTo(17408.0, 0.01));
+      expect(TebibytesPerSecond.toGibibytesPerSecond(64.0),
+          closeTo(65536.0, 0.01));
+      expect(
+          TebibytesPerSecond.toGibibytesPerSecond(2.5), closeTo(2560.0, 0.01));
+    });
+
+    test('Convert known Tebibytes Per Second to Pebibytes Per Second', () {
+      expect(TebibytesPerSecond.toPebibytesPerSecond(1999.0),
+          closeTo(1.9521484375, 0.01));
+      expect(TebibytesPerSecond.toPebibytesPerSecond(1100.0),
+          closeTo(1.07421875, 0.01));
+      expect(TebibytesPerSecond.toPebibytesPerSecond(3660.0),
+          closeTo(3.57421875, 0.01));
     });
 
     test('Convert known TeraBits Per Second to Bits Per Second', () {
@@ -803,6 +3391,15 @@ void main() {
           TeraBitsPerSecond.toGigaBitsPerSecond(8.19), closeTo(8190.0, 0.01));
     });
 
+    test('Convert known TeraBits Per Second to PetaBits Per Second', () {
+      expect(
+          TeraBitsPerSecond.toPetaBitsPerSecond(1999.0), closeTo(1.999, 0.01));
+      expect(
+          TeraBitsPerSecond.toPetaBitsPerSecond(7890.0), closeTo(7.89, 0.01));
+      expect(
+          TeraBitsPerSecond.toPetaBitsPerSecond(9876.0), closeTo(9.876, 0.01));
+    });
+
     test('Convert known TeraBits Per Second to KiloBytes Per Second', () {
       expect(TeraBitsPerSecond.toKiloBytesPerSecond(0.0009),
           closeTo(112500.0, 0.01));
@@ -837,22 +3434,103 @@ void main() {
       expect(TeraBitsPerSecond.toTeraBytesPerSecond(0.8), closeTo(0.1, 0.01));
     });
 
+    test('Convert known TeraBits Per Second to PetaBytes Per Second', () {
+      expect(TeraBitsPerSecond.toPetaBytesPerSecond(15000.0),
+          closeTo(1.875, 0.01));
+      expect(TeraBitsPerSecond.toPetaBytesPerSecond(17000.0),
+          closeTo(2.125, 0.01));
+      expect(
+          TeraBitsPerSecond.toPetaBytesPerSecond(64000.0), closeTo(8.0, 0.01));
+    });
+
     test('Convert known TeraBits Per Second to Kibibits Per Second', () {
       expect(TeraBitsPerSecond.toKibibitsPerSecond(0.0009),
           closeTo(878906.25, 0.01));
       expect(TeraBitsPerSecond.toKibibitsPerSecond(6.1e-6),
           closeTo(5957.031, 0.01));
-      expect(TeraBitsPerSecond.toKibibitsPerSecond(12e-9),
+      expect(TeraBitsPerSecond.toKibibitsPerSecond(12.0e-9),
           closeTo(11.71875, 0.01));
     });
 
     test('Convert known TeraBits Per Second to Mebibits Per Second', () {
-      expect(TeraBitsPerSecond.toMebibitsPerSecond(0.9),
-          closeTo(858306.59999, 0.01));
       expect(
           TeraBitsPerSecond.toMebibitsPerSecond(4.6e-3), closeTo(4386.9, 0.01));
       expect(TeraBitsPerSecond.toMebibitsPerSecond(0.00123),
           closeTo(1173.0194092, 0.01));
+      expect(TeraBitsPerSecond.toMebibitsPerSecond(0.7),
+          closeTo(667572.0214844, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Gibibits Per Second', () {
+      expect(TeraBitsPerSecond.toGibibitsPerSecond(71.3),
+          closeTo(66403.29957008, 0.01));
+      expect(TeraBitsPerSecond.toGibibitsPerSecond(55.55),
+          closeTo(51734.96901989, 0.01));
+      expect(TeraBitsPerSecond.toGibibitsPerSecond(333.0),
+          closeTo(310130.417347, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Tebibits Per Second', () {
+      expect(TeraBitsPerSecond.toTebibitsPerSecond(7.89),
+          closeTo(7.175913196988, 0.01));
+      expect(TeraBitsPerSecond.toTebibitsPerSecond(25.0),
+          closeTo(22.73736754432, 0.01));
+      expect(TeraBitsPerSecond.toTebibitsPerSecond(333.0),
+          closeTo(302.8617356904, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Pebibits Per Second', () {
+      expect(TeraBitsPerSecond.toPebibitsPerSecond(5080.0),
+          closeTo(4.511946372077, 0.01));
+      expect(TeraBitsPerSecond.toPebibitsPerSecond(9876.0),
+          closeTo(8.771650072958, 0.01));
+      expect(TeraBitsPerSecond.toPebibitsPerSecond(1200.0),
+          closeTo(1.06581410364, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Kibibytes Per Second', () {
+      expect(TeraBitsPerSecond.toKibibytesPerSecond(0.0081),
+          closeTo(988769.53125, 0.01));
+      expect(TeraBitsPerSecond.toKibibytesPerSecond(0.007),
+          closeTo(854492.1875, 0.01));
+      expect(TeraBitsPerSecond.toKibibytesPerSecond(0.0017),
+          closeTo(207519.53125, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Mebibytes Per Second', () {
+      expect(TeraBitsPerSecond.toMebibytesPerSecond(0.9876),
+          closeTo(117731.0943604, 0.01));
+      expect(TeraBitsPerSecond.toMebibytesPerSecond(1.999),
+          closeTo(238299.369812, 0.01));
+      expect(TeraBitsPerSecond.toMebibytesPerSecond(0.7),
+          closeTo(83446.50268555, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Gibibytes Per Second', () {
+      expect(TeraBitsPerSecond.toGibibytesPerSecond(90.9),
+          closeTo(10582.15275407, 0.01));
+      expect(TeraBitsPerSecond.toGibibytesPerSecond(150.0),
+          closeTo(17462.29827404, 0.01));
+      expect(TeraBitsPerSecond.toGibibytesPerSecond(7.89),
+          closeTo(918.5168892145, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Tebibytes Per Second', () {
+      expect(TeraBitsPerSecond.toTebibytesPerSecond(33.0),
+          closeTo(3.751665644813, 0.01));
+      expect(TeraBitsPerSecond.toTebibytesPerSecond(98.76),
+          closeTo(11.22771209339, 0.01));
+      expect(TeraBitsPerSecond.toTebibytesPerSecond(17.0),
+          closeTo(1.932676241267, 0.01));
+    });
+
+    test('Convert known TeraBits Per Second to Pebibytes Per Second', () {
+      expect(TeraBitsPerSecond.toPebibytesPerSecond(81250.0),
+          closeTo(9.020562075079, 0.01));
+      expect(TeraBitsPerSecond.toPebibytesPerSecond(33000.0),
+          closeTo(3.663735981263, 0.01));
+      expect(TeraBitsPerSecond.toPebibytesPerSecond(17000.0),
+          closeTo(1.887379141863, 0.01));
     });
 
     test('Convert known TeraBytes Per Second to Bits Per Second', () {
@@ -883,8 +3561,8 @@ void main() {
     test('Convert known TeraBytes Per Second to GigaBits Per Second', () {
       expect(
           TeraBytesPerSecond.toGigaBitsPerSecond(0.008), closeTo(64.0, 0.01));
-      expect(
-          TeraBytesPerSecond.toGigaBitsPerSecond(3e-7), closeTo(0.0024, 0.01));
+      expect(TeraBytesPerSecond.toGigaBitsPerSecond(3.0e-7),
+          closeTo(0.0024, 0.01));
       expect(
           TeraBytesPerSecond.toGigaBitsPerSecond(0.00023), closeTo(1.84, 0.01));
     });
@@ -894,6 +3572,14 @@ void main() {
       expect(TeraBytesPerSecond.toTeraBitsPerSecond(1.23), closeTo(9.84, 0.01));
       expect(
           TeraBytesPerSecond.toTeraBitsPerSecond(800.0), closeTo(6400.0, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to PetaBits Per Second', () {
+      expect(TeraBytesPerSecond.toPetaBitsPerSecond(700.0), closeTo(5.6, 0.01));
+      expect(
+          TeraBytesPerSecond.toPetaBitsPerSecond(1234.0), closeTo(9.872, 0.01));
+      expect(
+          TeraBytesPerSecond.toPetaBitsPerSecond(199.9), closeTo(1.5992, 0.01));
     });
 
     test('Convert known TeraBytes Per Second to KiloBytes Per Second', () {
@@ -910,7 +3596,8 @@ void main() {
           closeTo(9000.0, 0.01));
       expect(TeraBytesPerSecond.toMegaBytesPerSecond(0.234),
           closeTo(234000.0, 0.01));
-      expect(TeraBytesPerSecond.toMegaBytesPerSecond(2.0), closeTo(2e+6, 0.01));
+      expect(
+          TeraBytesPerSecond.toMegaBytesPerSecond(2.0), closeTo(2.0e+6, 0.01));
     });
 
     test('Convert known TeraBytes Per Second to GigaBytes Per Second', () {
@@ -920,6 +3607,15 @@ void main() {
           TeraBytesPerSecond.toGigaBytesPerSecond(0.9), closeTo(900.0, 0.01));
       expect(
           TeraBytesPerSecond.toGigaBytesPerSecond(0.0123), closeTo(12.3, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to PetaBytes Per Second', () {
+      expect(
+          TeraBytesPerSecond.toPetaBytesPerSecond(4500.0), closeTo(4.5, 0.01));
+      expect(
+          TeraBytesPerSecond.toPetaBytesPerSecond(1700.0), closeTo(1.7, 0.01));
+      expect(TeraBytesPerSecond.toPetaBytesPerSecond(8125.0),
+          closeTo(8.125, 0.01));
     });
 
     test('Convert known TeraBytes Per Second to Kibibits Per Second', () {
@@ -932,12 +3628,84 @@ void main() {
     });
 
     test('Convert known TeraBytes Per Second to Mebibits Per Second', () {
-      expect(TeraBytesPerSecond.toMebibitsPerSecond(0.01),
-          closeTo(76293.95, 0.01));
       expect(TeraBytesPerSecond.toMebibitsPerSecond(0.008),
           closeTo(61035.156, 0.01));
       expect(TeraBytesPerSecond.toMebibitsPerSecond(2.0),
           closeTo(15258789.0625, 0.01));
+      expect(TeraBytesPerSecond.toMebibitsPerSecond(0.0508),
+          closeTo(387573.2421875, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Gibibits Per Second', () {
+      expect(TeraBytesPerSecond.toGibibitsPerSecond(19.99),
+          closeTo(148937.1061325, 0.01));
+      expect(TeraBytesPerSecond.toGibibitsPerSecond(3.3),
+          closeTo(24586.91596985, 0.01));
+      expect(TeraBytesPerSecond.toGibibitsPerSecond(90.9),
+          closeTo(677257.7762604, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Tebibits Per Second', () {
+      expect(TeraBytesPerSecond.toTebibitsPerSecond(812.5),
+          closeTo(5911.715561524, 0.01));
+      expect(TeraBytesPerSecond.toTebibitsPerSecond(3.3),
+          closeTo(24.01066012681, 0.01));
+      expect(TeraBytesPerSecond.toTebibitsPerSecond(4.5),
+          closeTo(32.74180926383, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Pebibits Per Second', () {
+      expect(TeraBytesPerSecond.toPebibitsPerSecond(508.0),
+          closeTo(3.609557097661, 0.01));
+      expect(TeraBytesPerSecond.toPebibitsPerSecond(199.9),
+          closeTo(1.420374928784, 0.01));
+      expect(TeraBytesPerSecond.toPebibitsPerSecond(250.0),
+          closeTo(1.7763568394, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Kibibytes Per Second', () {
+      expect(TeraBytesPerSecond.toKibibytesPerSecond(0.00064),
+          closeTo(625000.0, 0.01));
+      expect(TeraBytesPerSecond.toKibibytesPerSecond(0.000366),
+          closeTo(357421.875, 0.01));
+      expect(TeraBytesPerSecond.toKibibytesPerSecond(0.00025),
+          closeTo(244140.625, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Mebibytes Per Second', () {
+      expect(TeraBytesPerSecond.toMebibytesPerSecond(0.15),
+          closeTo(143051.1474609, 0.01));
+      expect(TeraBytesPerSecond.toMebibytesPerSecond(0.8125),
+          closeTo(774860.3820801, 0.01));
+      expect(TeraBytesPerSecond.toMebibytesPerSecond(0.25),
+          closeTo(238418.5791016, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Gibibytes Per Second', () {
+      expect(TeraBytesPerSecond.toGibibytesPerSecond(7.89),
+          closeTo(7348.135113716, 0.01));
+      expect(TeraBytesPerSecond.toGibibytesPerSecond(25.0),
+          closeTo(23283.06436539, 0.01));
+      expect(TeraBytesPerSecond.toGibibytesPerSecond(0.7),
+          closeTo(651.9258022308, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Tebibytes Per Second', () {
+      expect(TeraBytesPerSecond.toTebibytesPerSecond(19.99),
+          closeTo(18.18079908844, 0.01));
+      expect(TeraBytesPerSecond.toTebibytesPerSecond(55.55),
+          closeTo(50.52243068349, 0.01));
+      expect(TeraBytesPerSecond.toTebibytesPerSecond(25.0),
+          closeTo(22.73736754432, 0.01));
+    });
+
+    test('Convert known TeraBytes Per Second to Pebibytes Per Second', () {
+      expect(TeraBytesPerSecond.toPebibytesPerSecond(3300.0),
+          closeTo(2.93098878501, 0.01));
+      expect(TeraBytesPerSecond.toPebibytesPerSecond(5555.0),
+          closeTo(4.933831121434, 0.01));
+      expect(TeraBytesPerSecond.toPebibytesPerSecond(8125.0),
+          closeTo(7.216449660064, 0.01));
     });
   });
 }

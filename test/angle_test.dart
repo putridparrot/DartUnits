@@ -40,6 +40,12 @@ void main() {
       expect(Degrees.toSecondsOfArc(5.6), closeTo(20160.0, 0.01));
     });
 
+    test('Convert known Degrees to Turns', () {
+      expect(Degrees.toTurns(1100.0), closeTo(3.055555555556, 0.01));
+      expect(Degrees.toTurns(2500.0), closeTo(6.944444444444, 0.01));
+      expect(Degrees.toTurns(987.6), closeTo(2.743333333333, 0.01));
+    });
+
     test('Convert known Gradians to Degrees', () {
       expect(Gradians.toDegrees(5.6), closeTo(5.04, 0.01));
       expect(Gradians.toDegrees(167.0), closeTo(150.3, 0.01));
@@ -68,6 +74,12 @@ void main() {
       expect(Gradians.toSecondsOfArc(0.9), closeTo(2916.0, 0.01));
       expect(Gradians.toSecondsOfArc(12.3), closeTo(39852.0, 0.01));
       expect(Gradians.toSecondsOfArc(5.1), closeTo(16524.0, 0.01));
+    });
+
+    test('Convert known Gradians to Turns', () {
+      expect(Gradians.toTurns(2500.0), closeTo(6.25, 0.01));
+      expect(Gradians.toTurns(3660.0), closeTo(9.15, 0.01));
+      expect(Gradians.toTurns(789.0), closeTo(1.9725, 0.01));
     });
 
     test('Convert known Milliradians to Degrees', () {
@@ -102,6 +114,12 @@ void main() {
       expect(Milliradians.toSecondsOfArc(812.5), closeTo(167590.16, 0.01));
     });
 
+    test('Convert known Milliradians to Turns', () {
+      expect(Milliradians.toTurns(17000.0), closeTo(2.705634032562, 0.01));
+      expect(Milliradians.toTurns(7130.0), closeTo(1.134774744245, 0.01));
+      expect(Milliradians.toTurns(8125.0), closeTo(1.293133912622, 0.01));
+    });
+
     test('Convert known Minute Of Arc to Degrees', () {
       expect(MinuteOfArc.toDegrees(89.0), closeTo(1.48333, 0.01));
       expect(MinuteOfArc.toDegrees(160.5), closeTo(2.675, 0.01));
@@ -130,6 +148,12 @@ void main() {
       expect(MinuteOfArc.toSecondsOfArc(0.9), closeTo(54.0, 0.01));
       expect(MinuteOfArc.toSecondsOfArc(70.0), closeTo(4200.0, 0.01));
       expect(MinuteOfArc.toSecondsOfArc(901.6), closeTo(54096.0, 0.01));
+    });
+
+    test('Convert known Minute Of Arc to Turns', () {
+      expect(MinuteOfArc.toTurns(81250.0), closeTo(3.761574074074, 0.01));
+      expect(MinuteOfArc.toTurns(55550.0), closeTo(2.571759259259, 0.01));
+      expect(MinuteOfArc.toTurns(78900.0), closeTo(3.652777777778, 0.01));
     });
 
     test('Convert known Radians to Degrees', () {
@@ -163,6 +187,12 @@ void main() {
       expect(Radians.toSecondsOfArc(0.9), closeTo(185638.32562238674, 0.01));
     });
 
+    test('Convert known Radians to Turns', () {
+      expect(Radians.toTurns(7.0), closeTo(1.114084601643, 0.01));
+      expect(Radians.toTurns(8.1), closeTo(1.289155039044, 0.01));
+      expect(Radians.toTurns(812.5), closeTo(129.3133912622, 0.01));
+    });
+
     test('Convert known Seconds Of Arc to Degrees', () {
       expect(SecondsOfArc.toDegrees(900.0), closeTo(0.25, 0.01));
       expect(SecondsOfArc.toDegrees(123.4), closeTo(0.034277778, 0.01));
@@ -191,6 +221,48 @@ void main() {
       expect(SecondsOfArc.toMinuteOfArc(100.0), closeTo(1.66667, 0.01));
       expect(SecondsOfArc.toMinuteOfArc(908.0), closeTo(15.1333, 0.01));
       expect(SecondsOfArc.toMinuteOfArc(8091.0), closeTo(134.85, 0.01));
+    });
+
+    test('Convert known Seconds Of Arc to Turns', () {
+      expect(SecondsOfArc.toTurns(1.2e+7), closeTo(9.259259259259, 0.01));
+      expect(SecondsOfArc.toTurns(5.555e+6), closeTo(4.286265432099, 0.01));
+      expect(SecondsOfArc.toTurns(1.1e+7), closeTo(8.487654320988, 0.01));
+    });
+
+    test('Convert known Turns to Degrees', () {
+      expect(Turns.toDegrees(19.99), closeTo(7196.4, 0.01));
+      expect(Turns.toDegrees(5.08), closeTo(1828.8, 0.01));
+      expect(Turns.toDegrees(98.76), closeTo(35553.6, 0.01));
+    });
+
+    test('Convert known Turns to Radians', () {
+      expect(Turns.toRadians(90.9), closeTo(571.1415444226, 0.01));
+      expect(Turns.toRadians(12.0), closeTo(75.39822368616, 0.01));
+      expect(Turns.toRadians(3.3), closeTo(20.73451151369, 0.01));
+    });
+
+    test('Convert known Turns to Gradians', () {
+      expect(Turns.toGradians(55.55), closeTo(22220.0, 0.01));
+      expect(Turns.toGradians(8.1), closeTo(3240.0, 0.01));
+      expect(Turns.toGradians(1.1), closeTo(440.0, 0.01));
+    });
+
+    test('Convert known Turns to Milliradians', () {
+      expect(Turns.toMilliradians(12.0), closeTo(75398.22368616, 0.01));
+      expect(Turns.toMilliradians(81.25), closeTo(510508.8062083, 0.01));
+      expect(Turns.toMilliradians(36.6), closeTo(229964.5822428, 0.01));
+    });
+
+    test('Convert known Turns to Minute Of Arc', () {
+      expect(Turns.toMinuteOfArc(7.13), closeTo(154008.0, 0.01));
+      expect(Turns.toMinuteOfArc(8.125), closeTo(175500.0, 0.01));
+      expect(Turns.toMinuteOfArc(12.0), closeTo(259200.0, 0.01));
+    });
+
+    test('Convert known Turns to Seconds Of Arc', () {
+      expect(Turns.toSecondsOfArc(0.1999), closeTo(259070.4, 0.01));
+      expect(Turns.toSecondsOfArc(0.08125), closeTo(105300.0, 0.01));
+      expect(Turns.toSecondsOfArc(0.333), closeTo(431568.0, 0.01));
     });
   });
 }

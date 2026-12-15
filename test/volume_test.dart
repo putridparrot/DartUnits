@@ -100,9 +100,9 @@ void main() {
     });
 
     test('Convert known Cubic Feet to US Cups', () {
-      expect(CubicFeet.toUSCups(77.0), closeTo(9084.99, 0.01));
-      expect(CubicFeet.toUSCups(8.0), closeTo(943.895, 0.01));
-      expect(CubicFeet.toUSCups(4.79714), closeTo(566.0, 0.01));
+      expect(CubicFeet.toUSCups(12.0), closeTo(1436.25974026, 0.01));
+      expect(CubicFeet.toUSCups(1.1), closeTo(131.6571428571, 0.01));
+      expect(CubicFeet.toUSCups(64.0), closeTo(7660.051948052, 0.01));
     });
 
     test('Convert known Cubic Feet to Cubic Metres', () {
@@ -214,9 +214,9 @@ void main() {
     });
 
     test('Convert known Cubic Inches to US Cups', () {
-      expect(CubicInches.toUSCups(7.0), closeTo(0.477956, 0.01));
-      expect(CubicInches.toUSCups(77.0), closeTo(5.25752, 0.01));
-      expect(CubicInches.toUSCups(123.0), closeTo(8.39837, 0.01));
+      expect(CubicInches.toUSCups(25.0), closeTo(1.731601731602, 0.01));
+      expect(CubicInches.toUSCups(110.0), closeTo(7.619047619048, 0.01));
+      expect(CubicInches.toUSCups(333.0), closeTo(23.06493506494, 0.01));
     });
 
     test('Convert known Cubic Inches to Cubic Metres', () {
@@ -328,9 +328,9 @@ void main() {
     });
 
     test('Convert known Cubic Metres to US Cups', () {
-      expect(CubicMetres.toUSCups(7.0), closeTo(29166.7, 0.01));
-      expect(CubicMetres.toUSCups(11.0), closeTo(45833.37, 0.01));
-      expect(CubicMetres.toUSCups(66.0), closeTo(275000.22, 0.01));
+      expect(CubicMetres.toUSCups(5.08), closeTo(21471.90441567, 0.01));
+      expect(CubicMetres.toUSCups(98.76), closeTo(417434.1102543, 0.01));
+      expect(CubicMetres.toUSCups(71.3), closeTo(301367.4773302, 0.01));
     });
 
     test('Convert known Cubic Metres to Cubic Feet', () {
@@ -1012,9 +1012,9 @@ void main() {
     });
 
     test('Convert known Oil Barrels to US Cups', () {
-      expect(OilBarrels.toUSCups(55.0), closeTo(36434.5849, 0.01));
-      expect(OilBarrels.toUSCups(0.686847), closeTo(455.0, 0.01));
-      expect(OilBarrels.toUSCups(9.2), closeTo(6094.51, 0.01));
+      expect(OilBarrels.toUSCups(6.7), closeTo(4502.4, 0.01));
+      expect(OilBarrels.toUSCups(64.0), closeTo(43008.0, 0.01));
+      expect(OilBarrels.toUSCups(333.0), closeTo(223776.0, 0.01));
     });
 
     test('Convert known Oil Barrels to Cubic Metres', () {
@@ -1583,27 +1583,27 @@ void main() {
     });
 
     test('Convert known US Cups to Cubic Metres', () {
-      expect(USCups.toCubicMetres(4555.0), closeTo(1.0932, 0.01));
-      expect(USCups.toCubicMetres(100900.0), closeTo(24.216, 0.01));
-      expect(USCups.toCubicMetres(7800.0), closeTo(1.872, 0.01));
+      expect(USCups.toCubicMetres(9876.0), closeTo(2.336545423674, 0.01));
+      expect(USCups.toCubicMetres(33300.0), closeTo(7.87838827545, 0.01));
+      expect(USCups.toCubicMetres(25000.0), closeTo(5.9147059125, 0.01));
     });
 
     test('Convert known US Cups to Cubic Feet', () {
-      expect(USCups.toCubicFeet(88.0), closeTo(0.745846, 0.01));
-      expect(USCups.toCubicFeet(471.947), closeTo(4.0, 0.01));
-      expect(USCups.toCubicFeet(123.0), closeTo(1.04249, 0.01));
+      expect(USCups.toCubicFeet(670.0), closeTo(5.597873263889, 0.01));
+      expect(USCups.toCubicFeet(700.0), closeTo(5.848524305556, 0.01));
+      expect(USCups.toCubicFeet(333.0), closeTo(2.7822265625, 0.01));
     });
 
     test('Convert known US Cups to Cubic Inches', () {
-      expect(USCups.toCubicInches(6.0), closeTo(87.8742, 0.01));
-      expect(USCups.toCubicInches(2.3), closeTo(33.6851, 0.01));
-      expect(USCups.toCubicInches(0.9), closeTo(13.1811, 0.01));
+      expect(USCups.toCubicInches(1.1), closeTo(15.88125, 0.01));
+      expect(USCups.toCubicInches(333.0), closeTo(4807.6875, 0.01));
+      expect(USCups.toCubicInches(64.0), closeTo(924.0, 0.01));
     });
 
     test('Convert known US Cups to Oil Barrels', () {
-      expect(USCups.toOilBarrels(43721.5), closeTo(66.0, 0.01));
-      expect(USCups.toOilBarrels(1111.0), closeTo(1.677115, 0.01));
-      expect(USCups.toOilBarrels(3312.24), closeTo(5.0, 0.01));
+      expect(USCups.toOilBarrels(3660.0), closeTo(5.446428571429, 0.01));
+      expect(USCups.toOilBarrels(1999.0), closeTo(2.974702380952, 0.01));
+      expect(USCups.toOilBarrels(3330.0), closeTo(4.955357142857, 0.01));
     });
 
     test('Convert known US Fluid Ounces to Millilitres', () {

@@ -18,3 +18,8 @@ export 'src/temperature.dart';
 export 'src/time.dart';
 export 'src/volume.dart';
 export 'src/power.dart';
+
+export 'src/acceleration.dart';
+export 'src/density.dart';
+export 'src/flow_rate.dart';
+export 'src/torque.dart';

@@ -146,7 +146,7 @@ void main() {
           closeTo(0.437999124, 0.01));
       expect(SquareInches.toSquareKilometres(10000000000.0),
           closeTo(6.4516, 0.01));
-      expect(SquareInches.toSquareKilometres(9e12), closeTo(5806.44, 0.01));
+      expect(SquareInches.toSquareKilometres(9.0e12), closeTo(5806.44, 0.01));
     });
 
     test('Convert known Square Inches to Square Metres', () {
@@ -160,13 +160,14 @@ void main() {
           closeTo(0.2508433450668, 0.01));
       expect(
           SquareInches.toSquareMiles(1.2e12), closeTo(298.9172023262932, 0.01));
-      expect(SquareInches.toSquareMiles(250e7), closeTo(0.6227441715131, 0.01));
+      expect(
+          SquareInches.toSquareMiles(250.0e7), closeTo(0.6227441715131, 0.01));
     });
 
     test('Convert known Square Inches to Square Yards', () {
       expect(SquareInches.toSquareYards(900.0), closeTo(0.694444, 0.01));
       expect(SquareInches.toSquareYards(15000.0), closeTo(11.574074, 0.01));
-      expect(SquareInches.toSquareYards(3e6), closeTo(2314.814815, 0.01));
+      expect(SquareInches.toSquareYards(3.0e6), closeTo(2314.814815, 0.01));
     });
 
     test('Convert known Square Inches to Square Feet', () {
@@ -183,7 +184,7 @@ void main() {
 
     test('Convert known Square Inches to Acres', () {
       expect(SquareInches.toAcres(900100.0), closeTo(0.143496199, 0.01));
-      expect(SquareInches.toAcres(5e6), closeTo(0.7971125395, 0.01));
+      expect(SquareInches.toAcres(5.0e6), closeTo(0.7971125395, 0.01));
       expect(SquareInches.toAcres(12345678.0), closeTo(1.9681789486, 0.01));
     });
 

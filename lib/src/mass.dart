@@ -4,6 +4,41 @@
 // Changes to this file will be lost if the code is regenerated
 // </auto-generated>
 
+/// Atomic Mass Units conversion functions
+class AtomicMassUnits {
+  AtomicMassUnits._() {}
+
+  /// Converts the supplied Atomic Mass Units value to Milligrams
+  static double toMilligrams(double value) => value * 1.66053906892e-21;
+
+  /// Converts the supplied Atomic Mass Units value to Grams
+  static double toGrams(double value) => value * 1.66053906892e-24;
+
+  /// Converts the supplied Atomic Mass Units value to Kilograms
+  static double toKilograms(double value) => value * 1.66053906892e-27;
+
+  /// Converts the supplied Atomic Mass Units value to Tonnes
+  static double toTonnes(double value) => value * 1.66053906892e-30;
+
+  /// Converts the supplied Atomic Mass Units value to Ounces
+  static double toOunces(double value) => value / 1.7072481855809801e+25;
+
+  /// Converts the supplied Atomic Mass Units value to Pounds
+  static double toPounds(double value) => value / 2.7315970969295681e+26;
+
+  /// Converts the supplied Atomic Mass Units value to Stones
+  static double toStones(double value) => value * 2.614901425574811e-28;
+
+  /// Converts the supplied Atomic Mass Units value to Carats
+  static double toCarats(double value) => value * 8.3026953446e-24;
+
+  /// Converts the supplied Atomic Mass Units value to US Tons
+  static double toUSTons(double value) => value / 5.4631941938591362e+29;
+
+  /// Converts the supplied Atomic Mass Units value to Imperial Tons
+  static double toImperialTons(double value) => value / 6.1187774971222325e+29;
+}
+
 /// Carats conversion functions
 class Carats {
   Carats._() {}
@@ -18,7 +53,7 @@ class Carats {
   static double toKilograms(double value) => value / 5000.0;
 
   /// Converts the supplied Carats value to Tonnes
-  static double toTonnes(double value) => value / 5e+6;
+  static double toTonnes(double value) => value / 5.0e+6;
 
   /// Converts the supplied Carats value to Ounces
   static double toOunces(double value) => value * 0.00705479;
@@ -28,6 +63,15 @@ class Carats {
 
   /// Converts the supplied Carats value to Stones
   static double toStones(double value) => value * 3.1495e-5;
+
+  /// Converts the supplied Carats value to US Tons
+  static double toUSTons(double value) => value / 4535923.7;
+
+  /// Converts the supplied Carats value to Imperial Tons
+  static double toImperialTons(double value) => value / 5080234.544;
+
+  /// Converts the supplied Carats value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) => value / 8.3026953446e-24;
 }
 
 /// Grams conversion functions
@@ -41,7 +85,7 @@ class Grams {
   static double toKilograms(double value) => value / 1000.0;
 
   /// Converts the supplied Grams value to Tonnes
-  static double toTonnes(double value) => value * 1e-6;
+  static double toTonnes(double value) => value * 1.0e-6;
 
   /// Converts the supplied Grams value to Ounces
   static double toOunces(double value) => value / 28.3495231;
@@ -54,6 +98,51 @@ class Grams {
 
   /// Converts the supplied Grams value to Carats
   static double toCarats(double value) => value * 5.0;
+
+  /// Converts the supplied Grams value to US Tons
+  static double toUSTons(double value) => value / 907184.74;
+
+  /// Converts the supplied Grams value to Imperial Tons
+  static double toImperialTons(double value) => value / 1016046.9088;
+
+  /// Converts the supplied Grams value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) => value / 1.66053906892e-24;
+}
+
+/// Imperial Tons conversion functions
+class ImperialTons {
+  ImperialTons._() {}
+
+  /// Converts the supplied Imperial Tons value to Milligrams
+  static double toMilligrams(double value) => value * 1016046908.8;
+
+  /// Converts the supplied Imperial Tons value to Grams
+  static double toGrams(double value) => value * 1016046.9088;
+
+  /// Converts the supplied Imperial Tons value to Kilograms
+  static double toKilograms(double value) => value * 1016.0469088;
+
+  /// Converts the supplied Imperial Tons value to Tonnes
+  static double toTonnes(double value) => value * 1.0160469088;
+
+  /// Converts the supplied Imperial Tons value to Ounces
+  static double toOunces(double value) => value * 35840.0;
+
+  /// Converts the supplied Imperial Tons value to Pounds
+  static double toPounds(double value) => value * 2240.0;
+
+  /// Converts the supplied Imperial Tons value to Stones
+  static double toStones(double value) => value * 160.0;
+
+  /// Converts the supplied Imperial Tons value to Carats
+  static double toCarats(double value) => value * 5080234.544;
+
+  /// Converts the supplied Imperial Tons value to US Tons
+  static double toUSTons(double value) => value * 1.12;
+
+  /// Converts the supplied Imperial Tons value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) =>
+      value * 6.1187774971222325e+29;
 }
 
 /// Kilograms conversion functions
@@ -61,7 +150,7 @@ class Kilograms {
   Kilograms._() {}
 
   /// Converts the supplied Kilograms value to Milligrams
-  static double toMilligrams(double value) => value * 1e+6;
+  static double toMilligrams(double value) => value * 1.0e+6;
 
   /// Converts the supplied Kilograms value to Grams
   static double toGrams(double value) => value * 1000.0;
@@ -80,6 +169,15 @@ class Kilograms {
 
   /// Converts the supplied Kilograms value to Carats
   static double toCarats(double value) => value * 5000.0;
+
+  /// Converts the supplied Kilograms value to US Tons
+  static double toUSTons(double value) => value / 907.18474;
+
+  /// Converts the supplied Kilograms value to Imperial Tons
+  static double toImperialTons(double value) => value / 1016.0469088;
+
+  /// Converts the supplied Kilograms value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) => value / 1.66053906892e-27;
 }
 
 /// Milligrams conversion functions
@@ -90,10 +188,10 @@ class Milligrams {
   static double toGrams(double value) => value / 1000.0;
 
   /// Converts the supplied Milligrams value to Kilograms
-  static double toKilograms(double value) => value / 1e+6;
+  static double toKilograms(double value) => value / 1.0e+6;
 
   /// Converts the supplied Milligrams value to Tonnes
-  static double toTonnes(double value) => value / 1e+9;
+  static double toTonnes(double value) => value / 1.0e+9;
 
   /// Converts the supplied Milligrams value to Ounces
   static double toOunces(double value) => value / 28349.5231;
@@ -106,6 +204,15 @@ class Milligrams {
 
   /// Converts the supplied Milligrams value to Carats
   static double toCarats(double value) => value / 200.0;
+
+  /// Converts the supplied Milligrams value to US Tons
+  static double toUSTons(double value) => value / 907184740.0;
+
+  /// Converts the supplied Milligrams value to Imperial Tons
+  static double toImperialTons(double value) => value / 1016046908.8;
+
+  /// Converts the supplied Milligrams value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) => value / 1.66053906892e-21;
 }
 
 /// Ounces conversion functions
@@ -132,6 +239,16 @@ class Ounces {
 
   /// Converts the supplied Ounces value to Carats
   static double toCarats(double value) => value / 0.00705479;
+
+  /// Converts the supplied Ounces value to US Tons
+  static double toUSTons(double value) => value / 32000.0;
+
+  /// Converts the supplied Ounces value to Imperial Tons
+  static double toImperialTons(double value) => value / 35840.0;
+
+  /// Converts the supplied Ounces value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) =>
+      value * 1.7072481855809801e+25;
 }
 
 /// Pounds conversion functions
@@ -158,6 +275,16 @@ class Pounds {
 
   /// Converts the supplied Pounds value to Carats
   static double toCarats(double value) => value / 0.000440925;
+
+  /// Converts the supplied Pounds value to US Tons
+  static double toUSTons(double value) => value / 2000.0;
+
+  /// Converts the supplied Pounds value to Imperial Tons
+  static double toImperialTons(double value) => value / 2240.0;
+
+  /// Converts the supplied Pounds value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) =>
+      value * 2.7315970969295681e+26;
 }
 
 /// Stones conversion functions
@@ -184,6 +311,16 @@ class Stones {
 
   /// Converts the supplied Stones value to Carats
   static double toCarats(double value) => value / 3.1495e-5;
+
+  /// Converts the supplied Stones value to US Tons
+  static double toUSTons(double value) => value * 0.007;
+
+  /// Converts the supplied Stones value to Imperial Tons
+  static double toImperialTons(double value) => value / 160.0;
+
+  /// Converts the supplied Stones value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) =>
+      value / 2.614901425574811e-28;
 }
 
 /// Tonnes conversion functions
@@ -191,10 +328,10 @@ class Tonnes {
   Tonnes._() {}
 
   /// Converts the supplied Tonnes value to Milligrams
-  static double toMilligrams(double value) => value * 1e+9;
+  static double toMilligrams(double value) => value * 1.0e+9;
 
   /// Converts the supplied Tonnes value to Grams
-  static double toGrams(double value) => value * 1e+6;
+  static double toGrams(double value) => value * 1.0e+6;
 
   /// Converts the supplied Tonnes value to Kilograms
   static double toKilograms(double value) => value * 1000.0;
@@ -209,5 +346,50 @@ class Tonnes {
   static double toStones(double value) => value * 157.473;
 
   /// Converts the supplied Tonnes value to Carats
-  static double toCarats(double value) => value * 5e+6;
+  static double toCarats(double value) => value * 5.0e+6;
+
+  /// Converts the supplied Tonnes value to US Tons
+  static double toUSTons(double value) => value / 0.90718474;
+
+  /// Converts the supplied Tonnes value to Imperial Tons
+  static double toImperialTons(double value) => value / 1.0160469088;
+
+  /// Converts the supplied Tonnes value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) => value / 1.66053906892e-30;
+}
+
+/// US Tons conversion functions
+class USTons {
+  USTons._() {}
+
+  /// Converts the supplied US Tons value to Milligrams
+  static double toMilligrams(double value) => value * 907184740.0;
+
+  /// Converts the supplied US Tons value to Grams
+  static double toGrams(double value) => value * 907184.74;
+
+  /// Converts the supplied US Tons value to Kilograms
+  static double toKilograms(double value) => value * 907.18474;
+
+  /// Converts the supplied US Tons value to Tonnes
+  static double toTonnes(double value) => value * 0.90718474;
+
+  /// Converts the supplied US Tons value to Ounces
+  static double toOunces(double value) => value * 32000.0;
+
+  /// Converts the supplied US Tons value to Pounds
+  static double toPounds(double value) => value * 2000.0;
+
+  /// Converts the supplied US Tons value to Stones
+  static double toStones(double value) => value / 0.007;
+
+  /// Converts the supplied US Tons value to Carats
+  static double toCarats(double value) => value * 4535923.7;
+
+  /// Converts the supplied US Tons value to Imperial Tons
+  static double toImperialTons(double value) => value / 1.12;
+
+  /// Converts the supplied US Tons value to Atomic Mass Units
+  static double toAtomicMassUnits(double value) =>
+      value * 5.4631941938591362e+29;
 }

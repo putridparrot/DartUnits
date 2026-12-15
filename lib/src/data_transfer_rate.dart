@@ -12,31 +12,192 @@ class BitsPerSecond {
   static double toKiloBitsPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied Bits Per Second value to MegaBits Per Second
-  static double toMegaBitsPerSecond(double value) => value / 1e+6;
+  static double toMegaBitsPerSecond(double value) => value / 1.0e+6;
 
   /// Converts the supplied Bits Per Second value to GigaBits Per Second
-  static double toGigaBitsPerSecond(double value) => value / 1e+9;
+  static double toGigaBitsPerSecond(double value) => value / 1.0e+9;
 
   /// Converts the supplied Bits Per Second value to TeraBits Per Second
-  static double toTeraBitsPerSecond(double value) => value / 1e+12;
+  static double toTeraBitsPerSecond(double value) => value / 1.0e+12;
+
+  /// Converts the supplied Bits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1.0e+15;
 
   /// Converts the supplied Bits Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value / 8000.0;
 
   /// Converts the supplied Bits Per Second value to MegaBytes Per Second
-  static double toMegaBytesPerSecond(double value) => value / 8e+6;
+  static double toMegaBytesPerSecond(double value) => value / 8.0e+6;
 
   /// Converts the supplied Bits Per Second value to GigaBytes Per Second
-  static double toGigaBytesPerSecond(double value) => value / 8e+9;
+  static double toGigaBytesPerSecond(double value) => value / 8.0e+9;
 
   /// Converts the supplied Bits Per Second value to TeraBytes Per Second
-  static double toTeraBytesPerSecond(double value) => value / 8e+12;
+  static double toTeraBytesPerSecond(double value) => value / 8.0e+12;
+
+  /// Converts the supplied Bits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 8.0e+15;
 
   /// Converts the supplied Bits Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value / 1024.0;
 
   /// Converts the supplied Bits Per Second value to Mebibits Per Second
   static double toMebibitsPerSecond(double value) => value / 1048576.0;
+
+  /// Converts the supplied Bits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1073741824.0;
+
+  /// Converts the supplied Bits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1099511627776.0;
+
+  /// Converts the supplied Bits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1125899906842624.0;
+
+  /// Converts the supplied Bits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 8192.0;
+
+  /// Converts the supplied Bits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 8388608.0;
+
+  /// Converts the supplied Bits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8589934592.0;
+
+  /// Converts the supplied Bits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8796093022208.0;
+
+  /// Converts the supplied Bits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) =>
+      value / 9007199254740992.0;
+}
+
+/// Gibibits Per Second conversion functions
+class GibibitsPerSecond {
+  GibibitsPerSecond._() {}
+
+  /// Converts the supplied Gibibits Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 1073741824.0;
+
+  /// Converts the supplied Gibibits Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 1073741.824;
+
+  /// Converts the supplied Gibibits Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 1073.741824;
+
+  /// Converts the supplied Gibibits Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 1.073741824;
+
+  /// Converts the supplied Gibibits Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 0.001073741824;
+
+  /// Converts the supplied Gibibits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 0.000001073741824;
+
+  /// Converts the supplied Gibibits Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 134217.728;
+
+  /// Converts the supplied Gibibits Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 134.217728;
+
+  /// Converts the supplied Gibibits Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 0.134217728;
+
+  /// Converts the supplied Gibibits Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 0.000134217728;
+
+  /// Converts the supplied Gibibits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 1.34217728e-7;
+
+  /// Converts the supplied Gibibits Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 1048576.0;
+
+  /// Converts the supplied Gibibits Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Gibibits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Gibibits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1048576.0;
+
+  /// Converts the supplied Gibibits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 131072.0;
+
+  /// Converts the supplied Gibibits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value * 128.0;
+
+  /// Converts the supplied Gibibits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8.0;
+
+  /// Converts the supplied Gibibits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8192.0;
+
+  /// Converts the supplied Gibibits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 8388608.0;
+}
+
+/// Gibibytes Per Second conversion functions
+class GibibytesPerSecond {
+  GibibytesPerSecond._() {}
+
+  /// Converts the supplied Gibibytes Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 8589934592.0;
+
+  /// Converts the supplied Gibibytes Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 8589934.592;
+
+  /// Converts the supplied Gibibytes Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 8589.934592;
+
+  /// Converts the supplied Gibibytes Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 8.589934592;
+
+  /// Converts the supplied Gibibytes Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 0.008589934592;
+
+  /// Converts the supplied Gibibytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 0.000008589934592;
+
+  /// Converts the supplied Gibibytes Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1073741.824;
+
+  /// Converts the supplied Gibibytes Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 1073.741824;
+
+  /// Converts the supplied Gibibytes Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 1.073741824;
+
+  /// Converts the supplied Gibibytes Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 0.001073741824;
+
+  /// Converts the supplied Gibibytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 0.000001073741824;
+
+  /// Converts the supplied Gibibytes Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 8388608.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 8192.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value * 8.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 128.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 131072.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 1048576.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Gibibytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1048576.0;
 }
 
 /// GigaBits Per Second conversion functions
@@ -44,16 +205,19 @@ class GigaBitsPerSecond {
   GigaBitsPerSecond._() {}
 
   /// Converts the supplied GigaBits Per Second value to Bits Per Second
-  static double toBitsPerSecond(double value) => value * 1e+9;
+  static double toBitsPerSecond(double value) => value * 1.0e+9;
 
   /// Converts the supplied GigaBits Per Second value to KiloBits Per Second
-  static double toKiloBitsPerSecond(double value) => value * 1e+6;
+  static double toKiloBitsPerSecond(double value) => value * 1.0e+6;
 
   /// Converts the supplied GigaBits Per Second value to MegaBits Per Second
   static double toMegaBitsPerSecond(double value) => value * 1000.0;
 
   /// Converts the supplied GigaBits Per Second value to TeraBits Per Second
   static double toTeraBitsPerSecond(double value) => value / 1000.0;
+
+  /// Converts the supplied GigaBits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1.0e+6;
 
   /// Converts the supplied GigaBits Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value * 125000.0;
@@ -67,11 +231,38 @@ class GigaBitsPerSecond {
   /// Converts the supplied GigaBits Per Second value to TeraBytes Per Second
   static double toTeraBytesPerSecond(double value) => value / 8000.0;
 
+  /// Converts the supplied GigaBits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 8.0e+6;
+
   /// Converts the supplied GigaBits Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 976562.5;
 
   /// Converts the supplied GigaBits Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value * 953.67431640625;
+  static double toMebibitsPerSecond(double value) => value / 0.001048576;
+
+  /// Converts the supplied GigaBits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1.073741824;
+
+  /// Converts the supplied GigaBits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1099.511627776;
+
+  /// Converts the supplied GigaBits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1125899.906842624;
+
+  /// Converts the supplied GigaBits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 0.000008192;
+
+  /// Converts the supplied GigaBits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 0.008388608;
+
+  /// Converts the supplied GigaBits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8.589934592;
+
+  /// Converts the supplied GigaBits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8796.093022208;
+
+  /// Converts the supplied GigaBits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 9007199.254740992;
 }
 
 /// GigaBytes Per Second conversion functions
@@ -79,10 +270,10 @@ class GigaBytesPerSecond {
   GigaBytesPerSecond._() {}
 
   /// Converts the supplied GigaBytes Per Second value to Bits Per Second
-  static double toBitsPerSecond(double value) => value * 8e+9;
+  static double toBitsPerSecond(double value) => value * 8.0e+9;
 
   /// Converts the supplied GigaBytes Per Second value to KiloBits Per Second
-  static double toKiloBitsPerSecond(double value) => value * 8e+6;
+  static double toKiloBitsPerSecond(double value) => value * 8.0e+6;
 
   /// Converts the supplied GigaBytes Per Second value to MegaBits Per Second
   static double toMegaBitsPerSecond(double value) => value * 8000.0;
@@ -93,8 +284,11 @@ class GigaBytesPerSecond {
   /// Converts the supplied GigaBytes Per Second value to TeraBits Per Second
   static double toTeraBitsPerSecond(double value) => value / 125.0;
 
+  /// Converts the supplied GigaBytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 125000.0;
+
   /// Converts the supplied GigaBytes Per Second value to KiloBytes Per Second
-  static double toKiloBytesPerSecond(double value) => value * 1e+6;
+  static double toKiloBytesPerSecond(double value) => value * 1.0e+6;
 
   /// Converts the supplied GigaBytes Per Second value to MegaBytes Per Second
   static double toMegaBytesPerSecond(double value) => value * 1000.0;
@@ -102,11 +296,38 @@ class GigaBytesPerSecond {
   /// Converts the supplied GigaBytes Per Second value to TeraBytes Per Second
   static double toTeraBytesPerSecond(double value) => value / 1000.0;
 
+  /// Converts the supplied GigaBytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 1.0e+6;
+
   /// Converts the supplied GigaBytes Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 7812500.0;
 
   /// Converts the supplied GigaBytes Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value * 7629.39;
+  static double toMebibitsPerSecond(double value) => value / 0.000131072;
+
+  /// Converts the supplied GigaBytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 0.134217728;
+
+  /// Converts the supplied GigaBytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 137.438953472;
+
+  /// Converts the supplied GigaBytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 140737.488355328;
+
+  /// Converts the supplied GigaBytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 0.000001024;
+
+  /// Converts the supplied GigaBytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 0.001048576;
+
+  /// Converts the supplied GigaBytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 1.073741824;
+
+  /// Converts the supplied GigaBytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1099.511627776;
+
+  /// Converts the supplied GigaBytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1125899.906842624;
 }
 
 /// Kibibits Per Second conversion functions
@@ -120,13 +341,16 @@ class KibibitsPerSecond {
   static double toKiloBitsPerSecond(double value) => value * 1.024;
 
   /// Converts the supplied Kibibits Per Second value to MegaBits Per Second
-  static double toMegaBitsPerSecond(double value) => value / 976.563;
+  static double toMegaBitsPerSecond(double value) => value * 0.001024;
 
   /// Converts the supplied Kibibits Per Second value to GigaBits Per Second
   static double toGigaBitsPerSecond(double value) => value / 976562.5;
 
   /// Converts the supplied Kibibits Per Second value to TeraBits Per Second
   static double toTeraBitsPerSecond(double value) => value / 976562500.0;
+
+  /// Converts the supplied Kibibits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 976562500000.0;
 
   /// Converts the supplied Kibibits Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value / 7.8125;
@@ -140,8 +364,100 @@ class KibibitsPerSecond {
   /// Converts the supplied Kibibits Per Second value to TeraBytes Per Second
   static double toTeraBytesPerSecond(double value) => value / 7812500000.0;
 
+  /// Converts the supplied Kibibits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 7812500000000.0;
+
   /// Converts the supplied Kibibits Per Second value to Mebibits Per Second
   static double toMebibitsPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Kibibits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1048576.0;
+
+  /// Converts the supplied Kibibits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1073741824.0;
+
+  /// Converts the supplied Kibibits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1099511627776.0;
+
+  /// Converts the supplied Kibibits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 8.0;
+
+  /// Converts the supplied Kibibits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 8192.0;
+
+  /// Converts the supplied Kibibits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8388608.0;
+
+  /// Converts the supplied Kibibits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8589934592.0;
+
+  /// Converts the supplied Kibibits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 8796093022208.0;
+}
+
+/// Kibibytes Per Second conversion functions
+class KibibytesPerSecond {
+  KibibytesPerSecond._() {}
+
+  /// Converts the supplied Kibibytes Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 8192.0;
+
+  /// Converts the supplied Kibibytes Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 8.192;
+
+  /// Converts the supplied Kibibytes Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 0.008192;
+
+  /// Converts the supplied Kibibytes Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 0.000008192;
+
+  /// Converts the supplied Kibibytes Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 8.192e-9;
+
+  /// Converts the supplied Kibibytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 122070312500.0;
+
+  /// Converts the supplied Kibibytes Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1.024;
+
+  /// Converts the supplied Kibibytes Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 0.001024;
+
+  /// Converts the supplied Kibibytes Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 0.000001024;
+
+  /// Converts the supplied Kibibytes Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value / 976562500.0;
+
+  /// Converts the supplied Kibibytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 976562500000.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 8.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value / 128.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 131072.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 134217728.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 137438953472.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 1048576.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1073741824.0;
+
+  /// Converts the supplied Kibibytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1099511627776.0;
 }
 
 /// KiloBits Per Second conversion functions
@@ -155,10 +471,13 @@ class KiloBitsPerSecond {
   static double toMegaBitsPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied KiloBits Per Second value to GigaBits Per Second
-  static double toGigaBitsPerSecond(double value) => value / 1e+6;
+  static double toGigaBitsPerSecond(double value) => value / 1.0e+6;
 
   /// Converts the supplied KiloBits Per Second value to TeraBits Per Second
-  static double toTeraBitsPerSecond(double value) => value / 1e+9;
+  static double toTeraBitsPerSecond(double value) => value / 1.0e+9;
+
+  /// Converts the supplied KiloBits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1.0e+12;
 
   /// Converts the supplied KiloBits Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value / 8.0;
@@ -167,16 +486,43 @@ class KiloBitsPerSecond {
   static double toMegaBytesPerSecond(double value) => value / 8000.0;
 
   /// Converts the supplied KiloBits Per Second value to GigaBytes Per Second
-  static double toGigaBytesPerSecond(double value) => value / 8e+6;
+  static double toGigaBytesPerSecond(double value) => value / 8.0e+6;
 
   /// Converts the supplied KiloBits Per Second value to TeraBytes Per Second
-  static double toTeraBytesPerSecond(double value) => value / 8e+9;
+  static double toTeraBytesPerSecond(double value) => value / 8.0e+9;
+
+  /// Converts the supplied KiloBits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 8.0e+12;
 
   /// Converts the supplied KiloBits Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value / 1.024;
 
   /// Converts the supplied KiloBits Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value / 1048.58;
+  static double toMebibitsPerSecond(double value) => value / 1048.576;
+
+  /// Converts the supplied KiloBits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1073741.824;
+
+  /// Converts the supplied KiloBits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1099511627.776;
+
+  /// Converts the supplied KiloBits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1125899906842.624;
+
+  /// Converts the supplied KiloBits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 8.192;
+
+  /// Converts the supplied KiloBits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 8388.608;
+
+  /// Converts the supplied KiloBits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8589934.592;
+
+  /// Converts the supplied KiloBits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8796093022.208;
+
+  /// Converts the supplied KiloBits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 9007199254740.992;
 }
 
 /// KiloBytes Per Second conversion functions
@@ -198,20 +544,50 @@ class KiloBytesPerSecond {
   /// Converts the supplied KiloBytes Per Second value to TeraBits Per Second
   static double toTeraBitsPerSecond(double value) => value / 1.25e+8;
 
+  /// Converts the supplied KiloBytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1.25e+11;
+
   /// Converts the supplied KiloBytes Per Second value to MegaBytes Per Second
   static double toMegaBytesPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied KiloBytes Per Second value to GigaBytes Per Second
-  static double toGigaBytesPerSecond(double value) => value / 1e+6;
+  static double toGigaBytesPerSecond(double value) => value / 1.0e+6;
 
   /// Converts the supplied KiloBytes Per Second value to TeraBytes Per Second
-  static double toTeraBytesPerSecond(double value) => value / 1e+9;
+  static double toTeraBytesPerSecond(double value) => value / 1.0e+9;
+
+  /// Converts the supplied KiloBytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 1.0e+12;
 
   /// Converts the supplied KiloBytes Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 7.8125;
 
   /// Converts the supplied KiloBytes Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value * 0.00762939;
+  static double toMebibitsPerSecond(double value) => value / 131.072;
+
+  /// Converts the supplied KiloBytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 134217.728;
+
+  /// Converts the supplied KiloBytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 137438953.472;
+
+  /// Converts the supplied KiloBytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 140737488355.328;
+
+  /// Converts the supplied KiloBytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 1.024;
+
+  /// Converts the supplied KiloBytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 1048.576;
+
+  /// Converts the supplied KiloBytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 1073741.824;
+
+  /// Converts the supplied KiloBytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1099511627.776;
+
+  /// Converts the supplied KiloBytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1125899906842.624;
 }
 
 /// Mebibits Per Second conversion functions
@@ -222,31 +598,126 @@ class MebibitsPerSecond {
   static double toBitsPerSecond(double value) => value * 1048576.0;
 
   /// Converts the supplied Mebibits Per Second value to KiloBits Per Second
-  static double toKiloBitsPerSecond(double value) => value * 1048.58;
+  static double toKiloBitsPerSecond(double value) => value * 1048.576;
 
   /// Converts the supplied Mebibits Per Second value to MegaBits Per Second
-  static double toMegaBitsPerSecond(double value) => value * 1.04858;
+  static double toMegaBitsPerSecond(double value) => value * 1.048576;
 
   /// Converts the supplied Mebibits Per Second value to GigaBits Per Second
-  static double toGigaBitsPerSecond(double value) => value / 953.67431640625;
+  static double toGigaBitsPerSecond(double value) => value * 0.001048576;
 
   /// Converts the supplied Mebibits Per Second value to TeraBits Per Second
-  static double toTeraBitsPerSecond(double value) => value / 953674.0;
+  static double toTeraBitsPerSecond(double value) => value * 0.000001048576;
+
+  /// Converts the supplied Mebibits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 1.048576e-9;
 
   /// Converts the supplied Mebibits Per Second value to KiloBytes Per Second
-  static double toKiloBytesPerSecond(double value) => value / 0.00762939;
+  static double toKiloBytesPerSecond(double value) => value * 131.072;
 
   /// Converts the supplied Mebibits Per Second value to MegaBytes Per Second
-  static double toMegaBytesPerSecond(double value) => value / 7.62939;
+  static double toMegaBytesPerSecond(double value) => value * 0.131072;
 
   /// Converts the supplied Mebibits Per Second value to GigaBytes Per Second
-  static double toGigaBytesPerSecond(double value) => value / 7629.39;
+  static double toGigaBytesPerSecond(double value) => value * 0.000131072;
 
   /// Converts the supplied Mebibits Per Second value to TeraBytes Per Second
-  static double toTeraBytesPerSecond(double value) => value * 0.000000131072;
+  static double toTeraBytesPerSecond(double value) => value * 1.31072e-7;
+
+  /// Converts the supplied Mebibits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 1.31072e-10;
 
   /// Converts the supplied Mebibits Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Mebibits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Mebibits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1048576.0;
+
+  /// Converts the supplied Mebibits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1073741824.0;
+
+  /// Converts the supplied Mebibits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 128.0;
+
+  /// Converts the supplied Mebibits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 8.0;
+
+  /// Converts the supplied Mebibits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8192.0;
+
+  /// Converts the supplied Mebibits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8388608.0;
+
+  /// Converts the supplied Mebibits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 8589934592.0;
+}
+
+/// Mebibytes Per Second conversion functions
+class MebibytesPerSecond {
+  MebibytesPerSecond._() {}
+
+  /// Converts the supplied Mebibytes Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 8388608.0;
+
+  /// Converts the supplied Mebibytes Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 8388.608;
+
+  /// Converts the supplied Mebibytes Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 8.388608;
+
+  /// Converts the supplied Mebibytes Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 0.008388608;
+
+  /// Converts the supplied Mebibytes Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 0.000008388608;
+
+  /// Converts the supplied Mebibytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 8.388608e-9;
+
+  /// Converts the supplied Mebibytes Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1048.576;
+
+  /// Converts the supplied Mebibytes Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 1.048576;
+
+  /// Converts the supplied Mebibytes Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 0.001048576;
+
+  /// Converts the supplied Mebibytes Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 0.000001048576;
+
+  /// Converts the supplied Mebibytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 1.048576e-9;
+
+  /// Converts the supplied Mebibytes Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 8192.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 8.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 128.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 131072.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 134217728.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1048576.0;
+
+  /// Converts the supplied Mebibytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1073741824.0;
 }
 
 /// MegaBits Per Second conversion functions
@@ -254,7 +725,7 @@ class MegaBitsPerSecond {
   MegaBitsPerSecond._() {}
 
   /// Converts the supplied MegaBits Per Second value to Bits Per Second
-  static double toBitsPerSecond(double value) => value * 1e+6;
+  static double toBitsPerSecond(double value) => value * 1.0e+6;
 
   /// Converts the supplied MegaBits Per Second value to KiloBits Per Second
   static double toKiloBitsPerSecond(double value) => value * 1000.0;
@@ -263,7 +734,10 @@ class MegaBitsPerSecond {
   static double toGigaBitsPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied MegaBits Per Second value to TeraBits Per Second
-  static double toTeraBitsPerSecond(double value) => value / 1e+6;
+  static double toTeraBitsPerSecond(double value) => value / 1.0e+6;
+
+  /// Converts the supplied MegaBits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1.0e+9;
 
   /// Converts the supplied MegaBits Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value * 125.0;
@@ -275,13 +749,40 @@ class MegaBitsPerSecond {
   static double toGigaBytesPerSecond(double value) => value / 8000.0;
 
   /// Converts the supplied MegaBits Per Second value to TeraBytes Per Second
-  static double toTeraBytesPerSecond(double value) => value / 8e+6;
+  static double toTeraBytesPerSecond(double value) => value / 8.0e+6;
+
+  /// Converts the supplied MegaBits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 8.0e+9;
 
   /// Converts the supplied MegaBits Per Second value to Kibibits Per Second
-  static double toKibibitsPerSecond(double value) => value * 976.563;
+  static double toKibibitsPerSecond(double value) => value / 0.001024;
 
   /// Converts the supplied MegaBits Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value / 1.04858;
+  static double toMebibitsPerSecond(double value) => value / 1.048576;
+
+  /// Converts the supplied MegaBits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1073.741824;
+
+  /// Converts the supplied MegaBits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1099511.627776;
+
+  /// Converts the supplied MegaBits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1125899906.842624;
+
+  /// Converts the supplied MegaBits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 0.008192;
+
+  /// Converts the supplied MegaBits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 8.388608;
+
+  /// Converts the supplied MegaBits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 8589.934592;
+
+  /// Converts the supplied MegaBits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8796093.022208;
+
+  /// Converts the supplied MegaBits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 9007199254.740992;
 }
 
 /// MegaBytes Per Second conversion functions
@@ -289,7 +790,7 @@ class MegaBytesPerSecond {
   MegaBytesPerSecond._() {}
 
   /// Converts the supplied MegaBytes Per Second value to Bits Per Second
-  static double toBitsPerSecond(double value) => value * 8e+6;
+  static double toBitsPerSecond(double value) => value * 8.0e+6;
 
   /// Converts the supplied MegaBytes Per Second value to KiloBits Per Second
   static double toKiloBitsPerSecond(double value) => value * 8000.0;
@@ -303,6 +804,9 @@ class MegaBytesPerSecond {
   /// Converts the supplied MegaBytes Per Second value to TeraBits Per Second
   static double toTeraBitsPerSecond(double value) => value / 125000.0;
 
+  /// Converts the supplied MegaBytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1.25e+8;
+
   /// Converts the supplied MegaBytes Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value * 1000.0;
 
@@ -310,13 +814,430 @@ class MegaBytesPerSecond {
   static double toGigaBytesPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied MegaBytes Per Second value to TeraBytes Per Second
-  static double toTeraBytesPerSecond(double value) => value / 1e+6;
+  static double toTeraBytesPerSecond(double value) => value / 1.0e+6;
+
+  /// Converts the supplied MegaBytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 1.0e+9;
 
   /// Converts the supplied MegaBytes Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 7812.5;
 
   /// Converts the supplied MegaBytes Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value * 7.62939;
+  static double toMebibitsPerSecond(double value) => value / 0.131072;
+
+  /// Converts the supplied MegaBytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 134.217728;
+
+  /// Converts the supplied MegaBytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 137438.953472;
+
+  /// Converts the supplied MegaBytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 140737488.355328;
+
+  /// Converts the supplied MegaBytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 0.001024;
+
+  /// Converts the supplied MegaBytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 1.048576;
+
+  /// Converts the supplied MegaBytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 1073.741824;
+
+  /// Converts the supplied MegaBytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1099511.627776;
+
+  /// Converts the supplied MegaBytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1125899906.842624;
+}
+
+/// Pebibits Per Second conversion functions
+class PebibitsPerSecond {
+  PebibitsPerSecond._() {}
+
+  /// Converts the supplied Pebibits Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 1125899906842624.0;
+
+  /// Converts the supplied Pebibits Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 1125899906842.624;
+
+  /// Converts the supplied Pebibits Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 1125899906.842624;
+
+  /// Converts the supplied Pebibits Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 1125899.906842624;
+
+  /// Converts the supplied Pebibits Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 1125.899906842624;
+
+  /// Converts the supplied Pebibits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 1.125899906842624;
+
+  /// Converts the supplied Pebibits Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 140737488355.328;
+
+  /// Converts the supplied Pebibits Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 140737488.355328;
+
+  /// Converts the supplied Pebibits Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 140737.488355328;
+
+  /// Converts the supplied Pebibits Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 140.737488355328;
+
+  /// Converts the supplied Pebibits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 0.140737488355328;
+
+  /// Converts the supplied Pebibits Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 1099511627776.0;
+
+  /// Converts the supplied Pebibits Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 1073741824.0;
+
+  /// Converts the supplied Pebibits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value * 1048576.0;
+
+  /// Converts the supplied Pebibits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Pebibits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 137438953472.0;
+
+  /// Converts the supplied Pebibits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value * 134217728.0;
+
+  /// Converts the supplied Pebibits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value * 131072.0;
+
+  /// Converts the supplied Pebibits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value * 128.0;
+
+  /// Converts the supplied Pebibits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 8.0;
+}
+
+/// Pebibytes Per Second conversion functions
+class PebibytesPerSecond {
+  PebibytesPerSecond._() {}
+
+  /// Converts the supplied Pebibytes Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 9007199254740992.0;
+
+  /// Converts the supplied Pebibytes Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 9007199254740.992;
+
+  /// Converts the supplied Pebibytes Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 9007199254.740992;
+
+  /// Converts the supplied Pebibytes Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 9007199.254740992;
+
+  /// Converts the supplied Pebibytes Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 9007.199254740992;
+
+  /// Converts the supplied Pebibytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 9.007199254740992;
+
+  /// Converts the supplied Pebibytes Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1125899906842.624;
+
+  /// Converts the supplied Pebibytes Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 1125899906.842624;
+
+  /// Converts the supplied Pebibytes Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 1125899.906842624;
+
+  /// Converts the supplied Pebibytes Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 1125.899906842624;
+
+  /// Converts the supplied Pebibytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 1.125899906842624;
+
+  /// Converts the supplied Pebibytes Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 8796093022208.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 8589934592.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value * 8388608.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value * 8192.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value * 8.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 1099511627776.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value * 1073741824.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value * 1048576.0;
+
+  /// Converts the supplied Pebibytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value * 1024.0;
+}
+
+/// PetaBits Per Second conversion functions
+class PetaBitsPerSecond {
+  PetaBitsPerSecond._() {}
+
+  /// Converts the supplied PetaBits Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 1.0e+15;
+
+  /// Converts the supplied PetaBits Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 1.0e+12;
+
+  /// Converts the supplied PetaBits Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 1.0e+9;
+
+  /// Converts the supplied PetaBits Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 1.0e+6;
+
+  /// Converts the supplied PetaBits Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 1000.0;
+
+  /// Converts the supplied PetaBits Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1.25e+11;
+
+  /// Converts the supplied PetaBits Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 1.25e+8;
+
+  /// Converts the supplied PetaBits Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 125000.0;
+
+  /// Converts the supplied PetaBits Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 125.0;
+
+  /// Converts the supplied PetaBits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 8.0;
+
+  /// Converts the supplied PetaBits Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 976562500000.0;
+
+  /// Converts the supplied PetaBits Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value / 1.048576e-9;
+
+  /// Converts the supplied PetaBits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 0.000001073741824;
+
+  /// Converts the supplied PetaBits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 0.001099511627776;
+
+  /// Converts the supplied PetaBits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1.125899906842624;
+
+  /// Converts the supplied PetaBits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 122070312500.0;
+
+  /// Converts the supplied PetaBits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 8.388608e-9;
+
+  /// Converts the supplied PetaBits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 0.000008589934592;
+
+  /// Converts the supplied PetaBits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 0.008796093022208;
+
+  /// Converts the supplied PetaBits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 9.007199254740992;
+}
+
+/// PetaBytes Per Second conversion functions
+class PetaBytesPerSecond {
+  PetaBytesPerSecond._() {}
+
+  /// Converts the supplied PetaBytes Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 8.0e+15;
+
+  /// Converts the supplied PetaBytes Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 8.0e+12;
+
+  /// Converts the supplied PetaBytes Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 8.0e+9;
+
+  /// Converts the supplied PetaBytes Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 8.0e+6;
+
+  /// Converts the supplied PetaBytes Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 8000.0;
+
+  /// Converts the supplied PetaBytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 8.0;
+
+  /// Converts the supplied PetaBytes Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1.0e+12;
+
+  /// Converts the supplied PetaBytes Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 1.0e+9;
+
+  /// Converts the supplied PetaBytes Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 1.0e+6;
+
+  /// Converts the supplied PetaBytes Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 1000.0;
+
+  /// Converts the supplied PetaBytes Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 7812500000000.0;
+
+  /// Converts the supplied PetaBytes Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value / 1.31072e-10;
+
+  /// Converts the supplied PetaBytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 1.34217728e-7;
+
+  /// Converts the supplied PetaBytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 0.000137438953472;
+
+  /// Converts the supplied PetaBytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 0.140737488355328;
+
+  /// Converts the supplied PetaBytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 976562500000.0;
+
+  /// Converts the supplied PetaBytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 1.048576e-9;
+
+  /// Converts the supplied PetaBytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 0.000001073741824;
+
+  /// Converts the supplied PetaBytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 0.001099511627776;
+
+  /// Converts the supplied PetaBytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1.125899906842624;
+}
+
+/// Tebibits Per Second conversion functions
+class TebibitsPerSecond {
+  TebibitsPerSecond._() {}
+
+  /// Converts the supplied Tebibits Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 1099511627776.0;
+
+  /// Converts the supplied Tebibits Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 1099511627.776;
+
+  /// Converts the supplied Tebibits Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 1099511.627776;
+
+  /// Converts the supplied Tebibits Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 1099.511627776;
+
+  /// Converts the supplied Tebibits Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 1.099511627776;
+
+  /// Converts the supplied Tebibits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 0.001099511627776;
+
+  /// Converts the supplied Tebibits Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 137438953.472;
+
+  /// Converts the supplied Tebibits Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 137438.953472;
+
+  /// Converts the supplied Tebibits Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 137.438953472;
+
+  /// Converts the supplied Tebibits Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 0.137438953472;
+
+  /// Converts the supplied Tebibits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 0.000137438953472;
+
+  /// Converts the supplied Tebibits Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 1073741824.0;
+
+  /// Converts the supplied Tebibits Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 1048576.0;
+
+  /// Converts the supplied Tebibits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Tebibits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1024.0;
+
+  /// Converts the supplied Tebibits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 134217728.0;
+
+  /// Converts the supplied Tebibits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value * 131072.0;
+
+  /// Converts the supplied Tebibits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value * 128.0;
+
+  /// Converts the supplied Tebibits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8.0;
+
+  /// Converts the supplied Tebibits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 8192.0;
+}
+
+/// Tebibytes Per Second conversion functions
+class TebibytesPerSecond {
+  TebibytesPerSecond._() {}
+
+  /// Converts the supplied Tebibytes Per Second value to Bits Per Second
+  static double toBitsPerSecond(double value) => value * 8796093022208.0;
+
+  /// Converts the supplied Tebibytes Per Second value to KiloBits Per Second
+  static double toKiloBitsPerSecond(double value) => value * 8796093022.208;
+
+  /// Converts the supplied Tebibytes Per Second value to MegaBits Per Second
+  static double toMegaBitsPerSecond(double value) => value * 8796093.022208;
+
+  /// Converts the supplied Tebibytes Per Second value to GigaBits Per Second
+  static double toGigaBitsPerSecond(double value) => value * 8796.093022208;
+
+  /// Converts the supplied Tebibytes Per Second value to TeraBits Per Second
+  static double toTeraBitsPerSecond(double value) => value * 8.796093022208;
+
+  /// Converts the supplied Tebibytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value * 0.008796093022208;
+
+  /// Converts the supplied Tebibytes Per Second value to KiloBytes Per Second
+  static double toKiloBytesPerSecond(double value) => value * 1099511627.776;
+
+  /// Converts the supplied Tebibytes Per Second value to MegaBytes Per Second
+  static double toMegaBytesPerSecond(double value) => value * 1099511.627776;
+
+  /// Converts the supplied Tebibytes Per Second value to GigaBytes Per Second
+  static double toGigaBytesPerSecond(double value) => value * 1099.511627776;
+
+  /// Converts the supplied Tebibytes Per Second value to TeraBytes Per Second
+  static double toTeraBytesPerSecond(double value) => value * 1.099511627776;
+
+  /// Converts the supplied Tebibytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value * 0.001099511627776;
+
+  /// Converts the supplied Tebibytes Per Second value to Kibibits Per Second
+  static double toKibibitsPerSecond(double value) => value * 8589934592.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Mebibits Per Second
+  static double toMebibitsPerSecond(double value) => value * 8388608.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value * 8192.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value * 8.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 128.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 1073741824.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value * 1048576.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value * 1024.0;
+
+  /// Converts the supplied Tebibytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1024.0;
 }
 
 /// TeraBits Per Second conversion functions
@@ -324,16 +1245,19 @@ class TeraBitsPerSecond {
   TeraBitsPerSecond._() {}
 
   /// Converts the supplied TeraBits Per Second value to Bits Per Second
-  static double toBitsPerSecond(double value) => value * 1e+12;
+  static double toBitsPerSecond(double value) => value * 1.0e+12;
 
   /// Converts the supplied TeraBits Per Second value to KiloBits Per Second
-  static double toKiloBitsPerSecond(double value) => value * 1e+9;
+  static double toKiloBitsPerSecond(double value) => value * 1.0e+9;
 
   /// Converts the supplied TeraBits Per Second value to MegaBits Per Second
-  static double toMegaBitsPerSecond(double value) => value * 1e+6;
+  static double toMegaBitsPerSecond(double value) => value * 1.0e+6;
 
   /// Converts the supplied TeraBits Per Second value to GigaBits Per Second
   static double toGigaBitsPerSecond(double value) => value * 1000.0;
+
+  /// Converts the supplied TeraBits Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied TeraBits Per Second value to KiloBytes Per Second
   static double toKiloBytesPerSecond(double value) => value * 1.25e+8;
@@ -347,11 +1271,38 @@ class TeraBitsPerSecond {
   /// Converts the supplied TeraBits Per Second value to TeraBytes Per Second
   static double toTeraBytesPerSecond(double value) => value / 8.0;
 
+  /// Converts the supplied TeraBits Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 8000.0;
+
   /// Converts the supplied TeraBits Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 976562500.0;
 
   /// Converts the supplied TeraBits Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value * 953674.0;
+  static double toMebibitsPerSecond(double value) => value / 0.000001048576;
+
+  /// Converts the supplied TeraBits Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 0.001073741824;
+
+  /// Converts the supplied TeraBits Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 1.099511627776;
+
+  /// Converts the supplied TeraBits Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 1125.899906842624;
+
+  /// Converts the supplied TeraBits Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value / 8.192e-9;
+
+  /// Converts the supplied TeraBits Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 0.000008388608;
+
+  /// Converts the supplied TeraBits Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 0.008589934592;
+
+  /// Converts the supplied TeraBits Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 8.796093022208;
+
+  /// Converts the supplied TeraBits Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 9007.199254740992;
 }
 
 /// TeraBytes Per Second conversion functions
@@ -359,13 +1310,13 @@ class TeraBytesPerSecond {
   TeraBytesPerSecond._() {}
 
   /// Converts the supplied TeraBytes Per Second value to Bits Per Second
-  static double toBitsPerSecond(double value) => value * 8e+12;
+  static double toBitsPerSecond(double value) => value * 8.0e+12;
 
   /// Converts the supplied TeraBytes Per Second value to KiloBits Per Second
-  static double toKiloBitsPerSecond(double value) => value * 8e+9;
+  static double toKiloBitsPerSecond(double value) => value * 8.0e+9;
 
   /// Converts the supplied TeraBytes Per Second value to MegaBits Per Second
-  static double toMegaBitsPerSecond(double value) => value * 8e+6;
+  static double toMegaBitsPerSecond(double value) => value * 8.0e+6;
 
   /// Converts the supplied TeraBytes Per Second value to GigaBits Per Second
   static double toGigaBitsPerSecond(double value) => value * 8000.0;
@@ -373,18 +1324,48 @@ class TeraBytesPerSecond {
   /// Converts the supplied TeraBytes Per Second value to TeraBits Per Second
   static double toTeraBitsPerSecond(double value) => value * 8.0;
 
+  /// Converts the supplied TeraBytes Per Second value to PetaBits Per Second
+  static double toPetaBitsPerSecond(double value) => value / 125.0;
+
   /// Converts the supplied TeraBytes Per Second value to KiloBytes Per Second
-  static double toKiloBytesPerSecond(double value) => value * 1e+9;
+  static double toKiloBytesPerSecond(double value) => value * 1.0e+9;
 
   /// Converts the supplied TeraBytes Per Second value to MegaBytes Per Second
-  static double toMegaBytesPerSecond(double value) => value * 1e+6;
+  static double toMegaBytesPerSecond(double value) => value * 1.0e+6;
 
   /// Converts the supplied TeraBytes Per Second value to GigaBytes Per Second
   static double toGigaBytesPerSecond(double value) => value * 1000.0;
+
+  /// Converts the supplied TeraBytes Per Second value to PetaBytes Per Second
+  static double toPetaBytesPerSecond(double value) => value / 1000.0;
 
   /// Converts the supplied TeraBytes Per Second value to Kibibits Per Second
   static double toKibibitsPerSecond(double value) => value * 7812500000.0;
 
   /// Converts the supplied TeraBytes Per Second value to Mebibits Per Second
-  static double toMebibitsPerSecond(double value) => value / 0.000000131072;
+  static double toMebibitsPerSecond(double value) => value / 1.31072e-7;
+
+  /// Converts the supplied TeraBytes Per Second value to Gibibits Per Second
+  static double toGibibitsPerSecond(double value) => value / 0.000134217728;
+
+  /// Converts the supplied TeraBytes Per Second value to Tebibits Per Second
+  static double toTebibitsPerSecond(double value) => value / 0.137438953472;
+
+  /// Converts the supplied TeraBytes Per Second value to Pebibits Per Second
+  static double toPebibitsPerSecond(double value) => value / 140.737488355328;
+
+  /// Converts the supplied TeraBytes Per Second value to Kibibytes Per Second
+  static double toKibibytesPerSecond(double value) => value * 976562500.0;
+
+  /// Converts the supplied TeraBytes Per Second value to Mebibytes Per Second
+  static double toMebibytesPerSecond(double value) => value / 0.000001048576;
+
+  /// Converts the supplied TeraBytes Per Second value to Gibibytes Per Second
+  static double toGibibytesPerSecond(double value) => value / 0.001073741824;
+
+  /// Converts the supplied TeraBytes Per Second value to Tebibytes Per Second
+  static double toTebibytesPerSecond(double value) => value / 1.099511627776;
+
+  /// Converts the supplied TeraBytes Per Second value to Pebibytes Per Second
+  static double toPebibytesPerSecond(double value) => value / 1125.899906842624;
 }

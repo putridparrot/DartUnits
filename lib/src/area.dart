@@ -113,7 +113,7 @@ class SquareKilometres {
   SquareKilometres._() {}
 
   /// Converts the supplied Square Kilometres value to Square Metres
-  static double toSquareMetres(double value) => value * 1e+6;
+  static double toSquareMetres(double value) => value * 1.0e+6;
 
   /// Converts the supplied Square Kilometres value to Square Miles
   static double toSquareMiles(double value) => value / 2.58999;
@@ -139,7 +139,7 @@ class SquareMetres {
   SquareMetres._() {}
 
   /// Converts the supplied Square Metres value to Square Kilometres
-  static double toSquareKilometres(double value) => value / 1e+6;
+  static double toSquareKilometres(double value) => value / 1.0e+6;
 
   /// Converts the supplied Square Metres value to Square Miles
   static double toSquareMiles(double value) => value / 2589988.10;

@@ -9,6 +9,75 @@ import 'package:conversion_units/conversion_units.dart';
 
 void main() {
   group('Power Tests', () {
+    test('Convert known Btu Per Hour to Mechanical Horse Power', () {
+      expect(BtuPerHour.toMechanicalHorsePower(19990.0),
+          closeTo(7.856365430655, 0.01));
+      expect(BtuPerHour.toMechanicalHorsePower(12000.0),
+          closeTo(4.716177347066, 0.01));
+      expect(BtuPerHour.toMechanicalHorsePower(4219.5),
+          closeTo(1.658325859662, 0.01));
+    });
+
+    test('Convert known Btu Per Hour to Metric Horse Power', () {
+      expect(
+          BtuPerHour.toMetricHorsePower(6400.0), closeTo(2.55018087944, 0.01));
+      expect(
+          BtuPerHour.toMetricHorsePower(4219.5), closeTo(1.6813262845, 0.01));
+      expect(
+          BtuPerHour.toMetricHorsePower(8125.0), closeTo(3.237534319602, 0.01));
+    });
+
+    test('Convert known Btu Per Hour to Watts', () {
+      expect(BtuPerHour.toWatts(7.0), closeTo(2.051497491206, 0.01));
+      expect(BtuPerHour.toWatts(123.4), closeTo(36.16497005925, 0.01));
+      expect(BtuPerHour.toWatts(90.9), closeTo(26.64016027866, 0.01));
+    });
+
+    test('Convert known Btu Per Hour to Kilowatts', () {
+      expect(BtuPerHour.toKilowatts(4219.5), closeTo(1.236613380592, 0.01));
+      expect(BtuPerHour.toKilowatts(7130.0), closeTo(2.089596730328, 0.01));
+      expect(BtuPerHour.toKilowatts(6700.0), closeTo(1.963576170154, 0.01));
+    });
+
+    test('Convert known Btu Per Hour to Megawatts', () {
+      expect(BtuPerHour.toMegawatts(3.66e+6), closeTo(1.07264011683, 0.01));
+      expect(BtuPerHour.toMegawatts(9.876e+6), closeTo(2.894369889021, 0.01));
+      expect(BtuPerHour.toMegawatts(7.13e+6), closeTo(2.089596730328, 0.01));
+    });
+
+    test('Convert known Kilowatts to Mechanical Horse Power', () {
+      expect(
+          Kilowatts.toMechanicalHorsePower(2.5), closeTo(3.352555223988, 0.01));
+      expect(
+          Kilowatts.toMechanicalHorsePower(7.0), closeTo(9.387154627165, 0.01));
+      expect(Kilowatts.toMechanicalHorsePower(90.9),
+          closeTo(121.8989079442, 0.01));
+    });
+
+    test('Convert known Kilowatts to Metric Horse Power', () {
+      expect(Kilowatts.toMetricHorsePower(90.9), closeTo(123.5896050129, 0.01));
+      expect(Kilowatts.toMetricHorsePower(12.0), closeTo(16.31545940765, 0.01));
+      expect(Kilowatts.toMetricHorsePower(71.3), closeTo(96.94102131377, 0.01));
+    });
+
+    test('Convert known Kilowatts to Watts', () {
+      expect(Kilowatts.toWatts(19.99), closeTo(19990.0, 0.01));
+      expect(Kilowatts.toWatts(3.3), closeTo(3300.0, 0.01));
+      expect(Kilowatts.toWatts(2.5), closeTo(2500.0, 0.01));
+    });
+
+    test('Convert known Kilowatts to Megawatts', () {
+      expect(Kilowatts.toMegawatts(3300.0), closeTo(3.3, 0.01));
+      expect(Kilowatts.toMegawatts(1500.0), closeTo(1.5, 0.01));
+      expect(Kilowatts.toMegawatts(5080.0), closeTo(5.08, 0.01));
+    });
+
+    test('Convert known Kilowatts to Btu Per Hour', () {
+      expect(Kilowatts.toBtuPerHour(64.0), closeTo(218377.0645202, 0.01));
+      expect(Kilowatts.toBtuPerHour(36.6), closeTo(124884.3837725, 0.01));
+      expect(Kilowatts.toBtuPerHour(2.5), closeTo(8530.35408282, 0.01));
+    });
+
     test('Convert known Mechanical Horse Power to Metric Horse Power', () {
       expect(MechanicalHorsePower.toMetricHorsePower(65.0971),
           closeTo(65.9999749, 0.01));
@@ -18,6 +87,75 @@ void main() {
           closeTo(88.0, 0.01));
     });
 
+    test('Convert known Mechanical Horse Power to Watts', () {
+      expect(MechanicalHorsePower.toWatts(2.5), closeTo(1864.249678956, 0.01));
+      expect(
+          MechanicalHorsePower.toWatts(150.0), closeTo(111854.9807373, 0.01));
+      expect(MechanicalHorsePower.toWatts(12.0), closeTo(8948.398458987, 0.01));
+    });
+
+    test('Convert known Mechanical Horse Power to Kilowatts', () {
+      expect(
+          MechanicalHorsePower.toKilowatts(6.7), closeTo(4.996189139601, 0.01));
+      expect(MechanicalHorsePower.toKilowatts(333.0),
+          closeTo(248.3180572369, 0.01));
+      expect(MechanicalHorsePower.toKilowatts(55.55),
+          closeTo(41.4236278664, 0.01));
+    });
+
+    test('Convert known Mechanical Horse Power to Megawatts', () {
+      expect(MechanicalHorsePower.toMegawatts(4500.0),
+          closeTo(3.35564942212, 0.01));
+      expect(MechanicalHorsePower.toMegawatts(6400.0),
+          closeTo(4.772479178127, 0.01));
+      expect(MechanicalHorsePower.toMegawatts(1500.0),
+          closeTo(1.118549807373, 0.01));
+    });
+
+    test('Convert known Mechanical Horse Power to Btu Per Hour', () {
+      expect(MechanicalHorsePower.toBtuPerHour(81.25),
+          closeTo(206735.2281836, 0.01));
+      expect(MechanicalHorsePower.toBtuPerHour(150.0),
+          closeTo(381665.0366466, 0.01));
+      expect(MechanicalHorsePower.toBtuPerHour(333.0),
+          closeTo(847296.3813555, 0.01));
+    });
+
+    test('Convert known Megawatts to Mechanical Horse Power', () {
+      expect(
+          Megawatts.toMechanicalHorsePower(7.89), closeTo(10580.6642869, 0.01));
+      expect(
+          Megawatts.toMechanicalHorsePower(8.1), closeTo(10862.27892572, 0.01));
+      expect(Megawatts.toMechanicalHorsePower(90.9),
+          closeTo(121898.9079442, 0.01));
+    });
+
+    test('Convert known Megawatts to Metric Horse Power', () {
+      expect(Megawatts.toMetricHorsePower(12.0), closeTo(16315.45940765, 0.01));
+      expect(
+          Megawatts.toMetricHorsePower(333.0), closeTo(452753.9985622, 0.01));
+      expect(
+          Megawatts.toMetricHorsePower(123.4), closeTo(167777.3075753, 0.01));
+    });
+
+    test('Convert known Megawatts to Watts', () {
+      expect(Megawatts.toWatts(0.45), closeTo(450000.0, 0.01));
+      expect(Megawatts.toWatts(0.17), closeTo(170000.0, 0.01));
+      expect(Megawatts.toWatts(0.8125), closeTo(812500.0, 0.01));
+    });
+
+    test('Convert known Megawatts to Kilowatts', () {
+      expect(Megawatts.toKilowatts(71.3), closeTo(71300.0, 0.01));
+      expect(Megawatts.toKilowatts(90.9), closeTo(90900.0, 0.01));
+      expect(Megawatts.toKilowatts(7.89), closeTo(7890.0, 0.01));
+    });
+
+    test('Convert known Megawatts to Btu Per Hour', () {
+      expect(Megawatts.toBtuPerHour(0.05555), closeTo(189544.4677203, 0.01));
+      expect(Megawatts.toBtuPerHour(0.1999), closeTo(682087.1124623, 0.01));
+      expect(Megawatts.toBtuPerHour(0.081), closeTo(276383.4722834, 0.01));
+    });
+
     test('Convert known Metric Horse Power to Mechanical Horse Power', () {
       expect(MetricHorsePower.toMechanicalHorsePower(126.734),
           closeTo(125.0, 0.01));
@@ -25,6 +163,66 @@ void main() {
           closeTo(90.0, 0.01));
       expect(MetricHorsePower.toMechanicalHorsePower(425.825),
           closeTo(419.9997, 0.01));
+    });
+
+    test('Convert known Metric Horse Power to Watts', () {
+      expect(MetricHorsePower.toWatts(2.5), closeTo(1838.746875, 0.01));
+      expect(MetricHorsePower.toWatts(5.08), closeTo(3736.33365, 0.01));
+      expect(MetricHorsePower.toWatts(42.195), closeTo(31034.36975625, 0.01));
+    });
+
+    test('Convert known Metric Horse Power to Kilowatts', () {
+      expect(MetricHorsePower.toKilowatts(17.0), closeTo(12.50347875, 0.01));
+      expect(MetricHorsePower.toKilowatts(4.5), closeTo(3.309744375, 0.01));
+      expect(MetricHorsePower.toKilowatts(55.55), closeTo(40.8569555625, 0.01));
+    });
+
+    test('Convert known Metric Horse Power to Megawatts', () {
+      expect(MetricHorsePower.toMegawatts(5080.0), closeTo(3.73633365, 0.01));
+      expect(
+          MetricHorsePower.toMegawatts(1999.0), closeTo(1.47026200125, 0.01));
+      expect(MetricHorsePower.toMegawatts(6400.0), closeTo(4.707192, 0.01));
+    });
+
+    test('Convert known Metric Horse Power to Btu Per Hour', () {
+      expect(
+          MetricHorsePower.toBtuPerHour(123.4), closeTo(309687.836799, 0.01));
+      expect(MetricHorsePower.toBtuPerHour(3.3), closeTo(8281.765489762, 0.01));
+      expect(
+          MetricHorsePower.toBtuPerHour(64.0), closeTo(160616.0579833, 0.01));
+    });
+
+    test('Convert known Watts to Mechanical Horse Power', () {
+      expect(
+          Watts.toMechanicalHorsePower(812.5), closeTo(1.089580447796, 0.01));
+      expect(
+          Watts.toMechanicalHorsePower(6400.0), closeTo(8.582541373408, 0.01));
+      expect(
+          Watts.toMechanicalHorsePower(987.6), closeTo(1.324393415684, 0.01));
+    });
+
+    test('Convert known Watts to Metric Horse Power', () {
+      expect(Watts.toMetricHorsePower(1200.0), closeTo(1.631545940765, 0.01));
+      expect(Watts.toMetricHorsePower(5080.0), closeTo(6.906877815904, 0.01));
+      expect(Watts.toMetricHorsePower(3660.0), closeTo(4.976215119332, 0.01));
+    });
+
+    test('Convert known Watts to Kilowatts', () {
+      expect(Watts.toKilowatts(7000.0), closeTo(7.0, 0.01));
+      expect(Watts.toKilowatts(3660.0), closeTo(3.66, 0.01));
+      expect(Watts.toKilowatts(1100.0), closeTo(1.1, 0.01));
+    });
+
+    test('Convert known Watts to Megawatts', () {
+      expect(Watts.toMegawatts(1.2e+6), closeTo(1.2, 0.01));
+      expect(Watts.toMegawatts(6.4e+6), closeTo(6.4, 0.01));
+      expect(Watts.toMegawatts(9.09e+6), closeTo(9.09, 0.01));
+    });
+
+    test('Convert known Watts to Btu Per Hour', () {
+      expect(Watts.toBtuPerHour(150.0), closeTo(511.8212449692, 0.01));
+      expect(Watts.toBtuPerHour(3.3), closeTo(11.26006738932, 0.01));
+      expect(Watts.toBtuPerHour(6.7), closeTo(22.86134894196, 0.01));
     });
   });
 }

@@ -31,6 +31,12 @@ class Centimetres {
 
   /// Converts the supplied Centimetres value to Nautical Miles
   static double toNauticalMiles(double value) => value / 185200.0;
+
+  /// Converts the supplied Centimetres value to Micrometres
+  static double toMicrometres(double value) => value * 10000.0;
+
+  /// Converts the supplied Centimetres value to Nanometres
+  static double toNanometres(double value) => value * 1.0e+7;
 }
 
 /// Feet conversion functions
@@ -60,6 +66,12 @@ class Feet {
 
   /// Converts the supplied Feet value to Nautical Miles
   static double toNauticalMiles(double value) => value / 6076.12;
+
+  /// Converts the supplied Feet value to Micrometres
+  static double toMicrometres(double value) => value * 304800.0;
+
+  /// Converts the supplied Feet value to Nanometres
+  static double toNanometres(double value) => value * 3.048e+8;
 }
 
 /// Inches conversion functions
@@ -89,6 +101,12 @@ class Inches {
 
   /// Converts the supplied Inches value to Nautical Miles
   static double toNauticalMiles(double value) => value / 72913.4;
+
+  /// Converts the supplied Inches value to Micrometres
+  static double toMicrometres(double value) => value * 25400.0;
+
+  /// Converts the supplied Inches value to Nanometres
+  static double toNanometres(double value) => value * 2.54e+7;
 }
 
 /// Kilometres conversion functions
@@ -118,6 +136,12 @@ class Kilometres {
 
   /// Converts the supplied Kilometres value to Nautical Miles
   static double toNauticalMiles(double value) => value / 1.85200;
+
+  /// Converts the supplied Kilometres value to Micrometres
+  static double toMicrometres(double value) => value * 1.0e+9;
+
+  /// Converts the supplied Kilometres value to Nanometres
+  static double toNanometres(double value) => value * 1.0e+12;
 }
 
 /// Metres conversion functions
@@ -147,6 +171,47 @@ class Metres {
 
   /// Converts the supplied Metres value to Nautical Miles
   static double toNauticalMiles(double value) => value / 1852.0;
+
+  /// Converts the supplied Metres value to Micrometres
+  static double toMicrometres(double value) => value * 1.0e+6;
+
+  /// Converts the supplied Metres value to Nanometres
+  static double toNanometres(double value) => value * 1.0e+9;
+}
+
+/// Micrometres conversion functions
+class Micrometres {
+  Micrometres._() {}
+
+  /// Converts the supplied Micrometres value to Millimetres
+  static double toMillimetres(double value) => value / 1000.0;
+
+  /// Converts the supplied Micrometres value to Centimetres
+  static double toCentimetres(double value) => value / 10000.0;
+
+  /// Converts the supplied Micrometres value to Metres
+  static double toMetres(double value) => value / 1.0e+6;
+
+  /// Converts the supplied Micrometres value to Kilometres
+  static double toKilometres(double value) => value / 1.0e+9;
+
+  /// Converts the supplied Micrometres value to Inches
+  static double toInches(double value) => value / 25400.0;
+
+  /// Converts the supplied Micrometres value to Feet
+  static double toFeet(double value) => value / 304800.0;
+
+  /// Converts the supplied Micrometres value to Yards
+  static double toYards(double value) => value / 914400.0;
+
+  /// Converts the supplied Micrometres value to Miles
+  static double toMiles(double value) => value / 1609344000.0;
+
+  /// Converts the supplied Micrometres value to Nautical Miles
+  static double toNauticalMiles(double value) => value / 1.852e+9;
+
+  /// Converts the supplied Micrometres value to Nanometres
+  static double toNanometres(double value) => value * 1000.0;
 }
 
 /// Miles conversion functions
@@ -176,6 +241,12 @@ class Miles {
 
   /// Converts the supplied Miles value to Nautical Miles
   static double toNauticalMiles(double value) => value / 1.15078;
+
+  /// Converts the supplied Miles value to Micrometres
+  static double toMicrometres(double value) => value * 1609344000.0;
+
+  /// Converts the supplied Miles value to Nanometres
+  static double toNanometres(double value) => value * 1609344000000.0;
 }
 
 /// Millimetres conversion functions
@@ -205,6 +276,47 @@ class Millimetres {
 
   /// Converts the supplied Millimetres value to Nautical Miles
   static double toNauticalMiles(double value) => value / 1852000.0;
+
+  /// Converts the supplied Millimetres value to Micrometres
+  static double toMicrometres(double value) => value * 1000.0;
+
+  /// Converts the supplied Millimetres value to Nanometres
+  static double toNanometres(double value) => value * 1.0e+6;
+}
+
+/// Nanometres conversion functions
+class Nanometres {
+  Nanometres._() {}
+
+  /// Converts the supplied Nanometres value to Millimetres
+  static double toMillimetres(double value) => value / 1.0e+6;
+
+  /// Converts the supplied Nanometres value to Centimetres
+  static double toCentimetres(double value) => value / 1.0e+7;
+
+  /// Converts the supplied Nanometres value to Metres
+  static double toMetres(double value) => value / 1.0e+9;
+
+  /// Converts the supplied Nanometres value to Kilometres
+  static double toKilometres(double value) => value / 1.0e+12;
+
+  /// Converts the supplied Nanometres value to Inches
+  static double toInches(double value) => value / 2.54e+7;
+
+  /// Converts the supplied Nanometres value to Feet
+  static double toFeet(double value) => value / 3.048e+8;
+
+  /// Converts the supplied Nanometres value to Yards
+  static double toYards(double value) => value / 9.144e+8;
+
+  /// Converts the supplied Nanometres value to Miles
+  static double toMiles(double value) => value / 1609344000000.0;
+
+  /// Converts the supplied Nanometres value to Nautical Miles
+  static double toNauticalMiles(double value) => value / 1.852e+12;
+
+  /// Converts the supplied Nanometres value to Micrometres
+  static double toMicrometres(double value) => value / 1000.0;
 }
 
 /// Nautical Miles conversion functions
@@ -234,6 +346,12 @@ class NauticalMiles {
 
   /// Converts the supplied Nautical Miles value to Miles
   static double toMiles(double value) => value * 1.15078;
+
+  /// Converts the supplied Nautical Miles value to Micrometres
+  static double toMicrometres(double value) => value * 1.852e+9;
+
+  /// Converts the supplied Nautical Miles value to Nanometres
+  static double toNanometres(double value) => value * 1.852e+12;
 }
 
 /// Yards conversion functions
@@ -263,4 +381,10 @@ class Yards {
 
   /// Converts the supplied Yards value to Nautical Miles
   static double toNauticalMiles(double value) => value / 2025.37;
+
+  /// Converts the supplied Yards value to Micrometres
+  static double toMicrometres(double value) => value * 914400.0;
+
+  /// Converts the supplied Yards value to Nanometres
+  static double toNanometres(double value) => value * 9.144e+8;
 }

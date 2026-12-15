@@ -57,6 +57,18 @@ void main() {
       expect(Centimetres.toNauticalMiles(100200.0), closeTo(0.541036717, 0.01));
     });
 
+    test('Convert known Centimetres to Micrometres', () {
+      expect(Centimetres.toMicrometres(64.0), closeTo(640000.0, 0.01));
+      expect(Centimetres.toMicrometres(12.0), closeTo(120000.0, 0.01));
+      expect(Centimetres.toMicrometres(55.55), closeTo(555500.0, 0.01));
+    });
+
+    test('Convert known Centimetres to Nanometres', () {
+      expect(Centimetres.toNanometres(0.011), closeTo(110000.0, 0.01));
+      expect(Centimetres.toNanometres(0.0789), closeTo(789000.0, 0.01));
+      expect(Centimetres.toNanometres(0.042195), closeTo(421950.0, 0.01));
+    });
+
     test('Convert known Feet to Millimetres', () {
       expect(Feet.toMillimetres(0.3), closeTo(91.44, 0.01));
       expect(Feet.toMillimetres(2.0), closeTo(609.6, 0.01));
@@ -103,6 +115,18 @@ void main() {
       expect(Feet.toNauticalMiles(8765.0), closeTo(1.442533, 0.01));
       expect(Feet.toNauticalMiles(19000.0), closeTo(3.1269978, 0.01));
       expect(Feet.toNauticalMiles(1000.0), closeTo(0.164579, 0.01));
+    });
+
+    test('Convert known Feet to Micrometres', () {
+      expect(Feet.toMicrometres(0.713), closeTo(217322.4, 0.01));
+      expect(Feet.toMicrometres(2.5), closeTo(762000.0, 0.01));
+      expect(Feet.toMicrometres(0.42195), closeTo(128610.36, 0.01));
+    });
+
+    test('Convert known Feet to Nanometres', () {
+      expect(Feet.toNanometres(0.0009876), closeTo(301020.48, 0.01));
+      expect(Feet.toNanometres(0.00067), closeTo(204216.0, 0.01));
+      expect(Feet.toNanometres(0.0005555), closeTo(169316.4, 0.01));
     });
 
     test('Convert known Inches to Millimetres', () {
@@ -153,6 +177,18 @@ void main() {
       expect(Inches.toNauticalMiles(100200.0), closeTo(1.37423326, 0.01));
     });
 
+    test('Convert known Inches to Micrometres', () {
+      expect(Inches.toMicrometres(9.09), closeTo(230886.0, 0.01));
+      expect(Inches.toMicrometres(4.2195), closeTo(107175.3, 0.01));
+      expect(Inches.toMicrometres(17.0), closeTo(431800.0, 0.01));
+    });
+
+    test('Convert known Inches to Nanometres', () {
+      expect(Inches.toNanometres(0.00909), closeTo(230886.0, 0.01));
+      expect(Inches.toNanometres(0.0081), closeTo(205740.0, 0.01));
+      expect(Inches.toNanometres(0.0042195), closeTo(107175.3, 0.01));
+    });
+
     test('Convert known Kilometres to Millimetres', () {
       expect(Kilometres.toMillimetres(0.09), closeTo(90000.0, 0.01));
       expect(Kilometres.toMillimetres(0.12), closeTo(120000.0, 0.01));
@@ -199,6 +235,18 @@ void main() {
       expect(Kilometres.toNauticalMiles(1.2), closeTo(0.647948, 0.01));
       expect(Kilometres.toNauticalMiles(0.2), closeTo(0.107991, 0.01));
       expect(Kilometres.toNauticalMiles(99.9), closeTo(53.94168, 0.01));
+    });
+
+    test('Convert known Kilometres to Micrometres', () {
+      expect(Kilometres.toMicrometres(0.00045), closeTo(450000.0, 0.01));
+      expect(Kilometres.toMicrometres(0.000909), closeTo(909000.0, 0.01));
+      expect(Kilometres.toMicrometres(0.0008125), closeTo(812500.0, 0.01));
+    });
+
+    test('Convert known Kilometres to Nanometres', () {
+      expect(Kilometres.toNanometres(1.1e-7), closeTo(110000.0, 0.01));
+      expect(Kilometres.toNanometres(3.3e-7), closeTo(330000.0, 0.01));
+      expect(Kilometres.toNanometres(3.66e-7), closeTo(366000.0, 0.01));
     });
 
     test('Convert known Metres to Millimetres', () {
@@ -249,6 +297,81 @@ void main() {
       expect(Metres.toNauticalMiles(123456.0), closeTo(66.6609071, 0.01));
     });
 
+    test('Convert known Metres to Micrometres', () {
+      expect(Metres.toMicrometres(0.64), closeTo(640000.0, 0.01));
+      expect(Metres.toMicrometres(0.5555), closeTo(555500.0, 0.01));
+      expect(Metres.toMicrometres(0.909), closeTo(909000.0, 0.01));
+    });
+
+    test('Convert known Metres to Nanometres', () {
+      expect(Metres.toNanometres(0.00017), closeTo(170000.0, 0.01));
+      expect(Metres.toNanometres(0.00033), closeTo(330000.0, 0.01));
+      expect(Metres.toNanometres(0.00015), closeTo(150000.0, 0.01));
+    });
+
+    test('Convert known Micrometres to Millimetres', () {
+      expect(Micrometres.toMillimetres(1200.0), closeTo(1.2, 0.01));
+      expect(Micrometres.toMillimetres(1100.0), closeTo(1.1, 0.01));
+      expect(Micrometres.toMillimetres(4500.0), closeTo(4.5, 0.01));
+    });
+
+    test('Convert known Micrometres to Centimetres', () {
+      expect(Micrometres.toCentimetres(70000.0), closeTo(7.0, 0.01));
+      expect(Micrometres.toCentimetres(12000.0), closeTo(1.2, 0.01));
+      expect(Micrometres.toCentimetres(98760.0), closeTo(9.876, 0.01));
+    });
+
+    test('Convert known Micrometres to Metres', () {
+      expect(Micrometres.toMetres(7.0e+6), closeTo(7.0, 0.01));
+      expect(Micrometres.toMetres(1.234e+6), closeTo(1.234, 0.01));
+      expect(Micrometres.toMetres(6.7e+6), closeTo(6.7, 0.01));
+    });
+
+    test('Convert known Micrometres to Kilometres', () {
+      expect(Micrometres.toKilometres(9.09e+9), closeTo(9.09, 0.01));
+      expect(Micrometres.toKilometres(7.89e+9), closeTo(7.89, 0.01));
+      expect(Micrometres.toKilometres(7.13e+9), closeTo(7.13, 0.01));
+    });
+
+    test('Convert known Micrometres to Inches', () {
+      expect(Micrometres.toInches(55550.0), closeTo(2.187007874016, 0.01));
+      expect(Micrometres.toInches(170000.0), closeTo(6.692913385827, 0.01));
+      expect(Micrometres.toInches(36600.0), closeTo(1.44094488189, 0.01));
+    });
+
+    test('Convert known Micrometres to Feet', () {
+      expect(Micrometres.toFeet(421950.0), closeTo(1.384350393701, 0.01));
+      expect(Micrometres.toFeet(713000.0), closeTo(2.339238845144, 0.01));
+      expect(Micrometres.toFeet(987600.0), closeTo(3.240157480315, 0.01));
+    });
+
+    test('Convert known Micrometres to Yards', () {
+      expect(Micrometres.toYards(7.13e+6), closeTo(7.797462817148, 0.01));
+      expect(Micrometres.toYards(8.125e+6), closeTo(8.885608048994, 0.01));
+      expect(Micrometres.toYards(6.4e+6), closeTo(6.999125109361, 0.01));
+    });
+
+    test('Convert known Micrometres to Miles', () {
+      expect(Micrometres.toMiles(3.3e+9), closeTo(2.050524934383, 0.01));
+      expect(Micrometres.toMiles(1.7e+9), closeTo(1.056331026803, 0.01));
+      expect(Micrometres.toMiles(4219500000.0), closeTo(2.621875745645, 0.01));
+    });
+
+    test('Convert known Micrometres to Nautical Miles', () {
+      expect(
+          Micrometres.toNauticalMiles(2.5e+9), closeTo(1.349892008639, 0.01));
+      expect(
+          Micrometres.toNauticalMiles(6.4e+9), closeTo(3.455723542117, 0.01));
+      expect(
+          Micrometres.toNauticalMiles(8.125e+9), closeTo(4.387149028078, 0.01));
+    });
+
+    test('Convert known Micrometres to Nanometres', () {
+      expect(Micrometres.toNanometres(8.1), closeTo(8100.0, 0.01));
+      expect(Micrometres.toNanometres(7.89), closeTo(7890.0, 0.01));
+      expect(Micrometres.toNanometres(6.7), closeTo(6700.0, 0.01));
+    });
+
     test('Convert known Miles to Millimetres', () {
       expect(Miles.toMillimetres(0.09), closeTo(144840.95999, 0.01));
       expect(Miles.toMillimetres(0.001), closeTo(1609.344, 0.01));
@@ -295,6 +418,18 @@ void main() {
       expect(Miles.toNauticalMiles(8.1), closeTo(7.03871, 0.01));
       expect(Miles.toNauticalMiles(0.8), closeTo(0.695181, 0.01));
       expect(Miles.toNauticalMiles(1.2), closeTo(1.04277, 0.01));
+    });
+
+    test('Convert known Miles to Micrometres', () {
+      expect(Miles.toMicrometres(0.00008125), closeTo(130759.2, 0.01));
+      expect(Miles.toMicrometres(0.0000713), closeTo(114746.2272, 0.01));
+      expect(Miles.toMicrometres(0.00012), closeTo(193121.28, 0.01));
+    });
+
+    test('Convert known Miles to Nanometres', () {
+      expect(Miles.toNanometres(1.234e-7), closeTo(198593.0496, 0.01));
+      expect(Miles.toNanometres(7.0e-8), closeTo(112654.08, 0.01));
+      expect(Miles.toNanometres(5.08e-7), closeTo(817546.752, 0.01));
     });
 
     test('Convert known Millimetres to Centimetres', () {
@@ -347,6 +482,80 @@ void main() {
       expect(Millimetres.toNauticalMiles(926000.0), closeTo(0.5, 0.01));
     });
 
+    test('Convert known Millimetres to Micrometres', () {
+      expect(Millimetres.toMicrometres(6.7), closeTo(6700.0, 0.01));
+      expect(Millimetres.toMicrometres(90.9), closeTo(90900.0, 0.01));
+      expect(Millimetres.toMicrometres(12.0), closeTo(12000.0, 0.01));
+    });
+
+    test('Convert known Millimetres to Nanometres', () {
+      expect(Millimetres.toNanometres(0.713), closeTo(713000.0, 0.01));
+      expect(Millimetres.toNanometres(0.33), closeTo(330000.0, 0.01));
+      expect(Millimetres.toNanometres(0.64), closeTo(640000.0, 0.01));
+    });
+
+    test('Convert known Nanometres to Millimetres', () {
+      expect(Nanometres.toMillimetres(6.4e+6), closeTo(6.4, 0.01));
+      expect(Nanometres.toMillimetres(9.09e+6), closeTo(9.09, 0.01));
+      expect(Nanometres.toMillimetres(3.66e+6), closeTo(3.66, 0.01));
+    });
+
+    test('Convert known Nanometres to Centimetres', () {
+      expect(Nanometres.toCentimetres(8.1e+7), closeTo(8.1, 0.01));
+      expect(Nanometres.toCentimetres(1.7e+7), closeTo(1.7, 0.01));
+      expect(Nanometres.toCentimetres(9.876e+7), closeTo(9.876, 0.01));
+    });
+
+    test('Convert known Nanometres to Metres', () {
+      expect(Nanometres.toMetres(7.89e+9), closeTo(7.89, 0.01));
+      expect(Nanometres.toMetres(5.08e+9), closeTo(5.08, 0.01));
+      expect(Nanometres.toMetres(8.1e+9), closeTo(8.1, 0.01));
+    });
+
+    test('Convert known Nanometres to Kilometres', () {
+      expect(Nanometres.toKilometres(5.555e+12), closeTo(5.555, 0.01));
+      expect(Nanometres.toKilometres(1.2e+12), closeTo(1.2, 0.01));
+      expect(Nanometres.toKilometres(4219500000000.0), closeTo(4.2195, 0.01));
+    });
+
+    test('Convert known Nanometres to Inches', () {
+      expect(Nanometres.toInches(1.234e+8), closeTo(4.858267716535, 0.01));
+      expect(Nanometres.toInches(1.7e+8), closeTo(6.692913385827, 0.01));
+      expect(Nanometres.toInches(6.7e+7), closeTo(2.637795275591, 0.01));
+    });
+
+    test('Convert known Nanometres to Feet', () {
+      expect(Nanometres.toFeet(1.2e+9), closeTo(3.937007874016, 0.01));
+      expect(Nanometres.toFeet(5.555e+8), closeTo(1.82250656168, 0.01));
+      expect(Nanometres.toFeet(2.5e+9), closeTo(8.202099737533, 0.01));
+    });
+
+    test('Convert known Nanometres to Yards', () {
+      expect(Nanometres.toYards(1.1e+9), closeTo(1.202974628171, 0.01));
+      expect(Nanometres.toYards(4219500000.0), closeTo(4.614501312336, 0.01));
+      expect(Nanometres.toYards(3.3e+9), closeTo(3.608923884514, 0.01));
+    });
+
+    test('Convert known Nanometres to Miles', () {
+      expect(Nanometres.toMiles(9.09e+12), closeTo(5.648264137437, 0.01));
+      expect(Nanometres.toMiles(9.876e+12), closeTo(6.136661894536, 0.01));
+      expect(Nanometres.toMiles(8.1e+12), closeTo(5.033106657122, 0.01));
+    });
+
+    test('Convert known Nanometres to Nautical Miles', () {
+      expect(
+          Nanometres.toNauticalMiles(5.08e+12), closeTo(2.742980561555, 0.01));
+      expect(Nanometres.toNauticalMiles(7.0e+12), closeTo(3.77969762419, 0.01));
+      expect(
+          Nanometres.toNauticalMiles(9.876e+12), closeTo(5.332613390929, 0.01));
+    });
+
+    test('Convert known Nanometres to Micrometres', () {
+      expect(Nanometres.toMicrometres(8100.0), closeTo(8.1, 0.01));
+      expect(Nanometres.toMicrometres(7890.0), closeTo(7.89, 0.01));
+      expect(Nanometres.toMicrometres(5555.0), closeTo(5.555, 0.01));
+    });
+
     test('Convert known Nautical Miles to Millimetres', () {
       expect(NauticalMiles.toMillimetres(0.08), closeTo(148160.0, 0.01));
       expect(NauticalMiles.toMillimetres(0.001), closeTo(1852.0, 0.01));
@@ -395,6 +604,18 @@ void main() {
       expect(NauticalMiles.toMiles(8.2), closeTo(9.43639, 0.01));
     });
 
+    test('Convert known Nautical Miles to Micrometres', () {
+      expect(NauticalMiles.toMicrometres(0.00025), closeTo(463000.0, 0.01));
+      expect(NauticalMiles.toMicrometres(0.0001234), closeTo(228536.8, 0.01));
+      expect(NauticalMiles.toMicrometres(0.00012), closeTo(222240.0, 0.01));
+    });
+
+    test('Convert known Nautical Miles to Nanometres', () {
+      expect(NauticalMiles.toNanometres(1.5e-7), closeTo(277800.0, 0.01));
+      expect(NauticalMiles.toNanometres(3.3e-7), closeTo(611160.0, 0.01));
+      expect(NauticalMiles.toNanometres(8.125e-8), closeTo(150475.0, 0.01));
+    });
+
     test('Convert known Yards to Millimetres', () {
       expect(Yards.toMillimetres(34.0), closeTo(31089.6, 0.01));
       expect(Yards.toMillimetres(0.9), closeTo(822.96, 0.01));
@@ -441,6 +662,18 @@ void main() {
       expect(Yards.toNauticalMiles(1000.0), closeTo(0.493737, 0.01));
       expect(Yards.toNauticalMiles(202020.0), closeTo(99.7446479, 0.01));
       expect(Yards.toNauticalMiles(71928.0), closeTo(35.513479, 0.01));
+    });
+
+    test('Convert known Yards to Micrometres', () {
+      expect(Yards.toMicrometres(0.7), closeTo(640080.0, 0.01));
+      expect(Yards.toMicrometres(0.713), closeTo(651967.2, 0.01));
+      expect(Yards.toMicrometres(0.789), closeTo(721461.6, 0.01));
+    });
+
+    test('Convert known Yards to Nanometres', () {
+      expect(Yards.toNanometres(0.00017), closeTo(155448.0, 0.01));
+      expect(Yards.toNanometres(0.00025), closeTo(228600.0, 0.01));
+      expect(Yards.toNanometres(0.000909), closeTo(831189.6, 0.01));
     });
   });
 }
