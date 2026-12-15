@@ -4,12 +4,87 @@
 // Changes to this file will be lost if the code is regenerated
 // </auto-generated>
 
+/// Btu Per Hour conversion functions
+class BtuPerHour {
+  BtuPerHour._() {}
+
+  /// Converts the supplied Btu Per Hour value to Mechanical Horse Power
+  static double toMechanicalHorsePower(double value) =>
+      value / 2544.4335776440241;
+
+  /// Converts the supplied Btu Per Hour value to Metric Horse Power
+  static double toMetricHorsePower(double value) => value / 2509.6259059885599;
+
+  /// Converts the supplied Btu Per Hour value to Watts
+  static double toWatts(double value) => value / 3.4121416331279419;
+
+  /// Converts the supplied Btu Per Hour value to Kilowatts
+  static double toKilowatts(double value) => value / 3412.1416331279419;
+
+  /// Converts the supplied Btu Per Hour value to Megawatts
+  static double toMegawatts(double value) => value / 3412141.6331279419;
+}
+
+/// Kilowatts conversion functions
+class Kilowatts {
+  Kilowatts._() {}
+
+  /// Converts the supplied Kilowatts value to Mechanical Horse Power
+  static double toMechanicalHorsePower(double value) =>
+      value / 0.74569987158227022;
+
+  /// Converts the supplied Kilowatts value to Metric Horse Power
+  static double toMetricHorsePower(double value) => value / 0.73549875;
+
+  /// Converts the supplied Kilowatts value to Watts
+  static double toWatts(double value) => value * 1000.0;
+
+  /// Converts the supplied Kilowatts value to Megawatts
+  static double toMegawatts(double value) => value / 1000.0;
+
+  /// Converts the supplied Kilowatts value to Btu Per Hour
+  static double toBtuPerHour(double value) => value * 3412.1416331279419;
+}
+
 /// Mechanical Horse Power conversion functions
 class MechanicalHorsePower {
   MechanicalHorsePower._() {}
 
   /// Converts the supplied Mechanical Horse Power value to Metric Horse Power
   static double toMetricHorsePower(double value) => value * 1.013869665424;
+
+  /// Converts the supplied Mechanical Horse Power value to Watts
+  static double toWatts(double value) => value * 745.69987158227022;
+
+  /// Converts the supplied Mechanical Horse Power value to Kilowatts
+  static double toKilowatts(double value) => value * 0.74569987158227022;
+
+  /// Converts the supplied Mechanical Horse Power value to Megawatts
+  static double toMegawatts(double value) => value * 0.00074569987158227022;
+
+  /// Converts the supplied Mechanical Horse Power value to Btu Per Hour
+  static double toBtuPerHour(double value) => value * 2544.4335776440241;
+}
+
+/// Megawatts conversion functions
+class Megawatts {
+  Megawatts._() {}
+
+  /// Converts the supplied Megawatts value to Mechanical Horse Power
+  static double toMechanicalHorsePower(double value) =>
+      value / 0.00074569987158227022;
+
+  /// Converts the supplied Megawatts value to Metric Horse Power
+  static double toMetricHorsePower(double value) => value / 0.00073549875;
+
+  /// Converts the supplied Megawatts value to Watts
+  static double toWatts(double value) => value * 1.0e+6;
+
+  /// Converts the supplied Megawatts value to Kilowatts
+  static double toKilowatts(double value) => value * 1000.0;
+
+  /// Converts the supplied Megawatts value to Btu Per Hour
+  static double toBtuPerHour(double value) => value * 3412141.6331279419;
 }
 
 /// Metric Horse Power conversion functions
@@ -18,4 +93,37 @@ class MetricHorsePower {
 
   /// Converts the supplied Metric Horse Power value to Mechanical Horse Power
   static double toMechanicalHorsePower(double value) => value / 1.013869665424;
+
+  /// Converts the supplied Metric Horse Power value to Watts
+  static double toWatts(double value) => value * 735.49875;
+
+  /// Converts the supplied Metric Horse Power value to Kilowatts
+  static double toKilowatts(double value) => value * 0.73549875;
+
+  /// Converts the supplied Metric Horse Power value to Megawatts
+  static double toMegawatts(double value) => value * 0.00073549875;
+
+  /// Converts the supplied Metric Horse Power value to Btu Per Hour
+  static double toBtuPerHour(double value) => value * 2509.6259059885599;
+}
+
+/// Watts conversion functions
+class Watts {
+  Watts._() {}
+
+  /// Converts the supplied Watts value to Mechanical Horse Power
+  static double toMechanicalHorsePower(double value) =>
+      value / 745.69987158227022;
+
+  /// Converts the supplied Watts value to Metric Horse Power
+  static double toMetricHorsePower(double value) => value / 735.49875;
+
+  /// Converts the supplied Watts value to Kilowatts
+  static double toKilowatts(double value) => value / 1000.0;
+
+  /// Converts the supplied Watts value to Megawatts
+  static double toMegawatts(double value) => value / 1.0e+6;
+
+  /// Converts the supplied Watts value to Btu Per Hour
+  static double toBtuPerHour(double value) => value * 3.4121416331279419;
 }

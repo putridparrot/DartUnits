@@ -91,7 +91,7 @@ void main() {
 
     test('Convert known Calories to US Therms', () {
       expect(Calories.toUSTherms(9000000.0), closeTo(0.356995242, 0.01));
-      expect(Calories.toUSTherms(12e6), closeTo(0.475993657, 0.01));
+      expect(Calories.toUSTherms(12.0e6), closeTo(0.475993657, 0.01));
       expect(Calories.toUSTherms(100200300.0), closeTo(3.974558932, 0.01));
     });
 
@@ -114,12 +114,10 @@ void main() {
     });
 
     test('Convert known Calories to Electronvolts', () {
-      expect(Calories.toElectronvolts(0.0000091),
-          closeTo(237800626261534.66, 0.01));
+      expect(Calories.toElectronvolts(7.89e-15), closeTo(206043.1996039, 0.01));
+      expect(Calories.toElectronvolts(4.5e-15), closeTo(117515.1328539, 0.01));
       expect(
-          Calories.toElectronvolts(0.0008), closeTo(20905549561453600.0, 0.01));
-      expect(Calories.toElectronvolts(0.00123),
-          closeTo(32142282450734908.0, 0.01));
+          Calories.toElectronvolts(1.999e-14), closeTo(522028.3346112, 0.01));
     });
 
     test('Convert known Electronvolts to Kilojoules', () {
@@ -132,12 +130,12 @@ void main() {
     });
 
     test('Convert known Electronvolts to Kilocalories', () {
-      expect(Electronvolts.toKilocalories(100200300400.0),
-          closeTo(1.6053857310684e-11, 0.01));
-      expect(Electronvolts.toKilocalories(123456789.0),
-          closeTo(1.9779957413e-14, 0.01));
-      expect(Electronvolts.toKilocalories(900800700600.0),
-          closeTo(1.4432417722369e-10, 0.01));
+      expect(
+          Electronvolts.toKilocalories(1.5e+23), closeTo(5.743941087476, 0.01));
+      expect(
+          Electronvolts.toKilocalories(1.7e+23), closeTo(6.50979989914, 0.01));
+      expect(Electronvolts.toKilocalories(9.09e+22),
+          closeTo(3.480828299011, 0.01));
     });
 
     test('Convert known Electronvolts to Joules', () {
@@ -168,12 +166,9 @@ void main() {
     });
 
     test('Convert known Electronvolts to US Therms', () {
-      expect(Electronvolts.toUSTherms(666333111999.0),
-          closeTo(1.0118737258101e-10, 0.01));
-      expect(Electronvolts.toUSTherms(999888777666555.0),
-          closeTo(1.5184014791308327e-7, 0.01));
-      expect(Electronvolts.toUSTherms(12345678901234.0),
-          closeTo(1.874778227659974e-9, 0.01));
+      expect(Electronvolts.toUSTherms(2.5e+27), closeTo(3.79733257079, 0.01));
+      expect(Electronvolts.toUSTherms(1.7e+27), closeTo(2.582186148137, 0.01));
+      expect(Electronvolts.toUSTherms(6.4e+27), closeTo(9.721171381223, 0.01));
     });
 
     test('Convert known Electronvolts to Watt Hours', () {
@@ -366,12 +361,12 @@ void main() {
     });
 
     test('Convert known Kilocalories to Electronvolts', () {
-      expect(Kilocalories.toElectronvolts(0.0000000666),
-          closeTo(1740388069688132.2, 0.01));
-      expect(Kilocalories.toElectronvolts(0.000002),
-          closeTo(52263905996640608.0, 0.01));
-      expect(Kilocalories.toElectronvolts(0.000000999),
-          closeTo(26105821045321988.0, 0.01));
+      expect(
+          Kilocalories.toElectronvolts(8.1e-18), closeTo(211527.2391371, 0.01));
+      expect(Kilocalories.toElectronvolts(3.33e-17),
+          closeTo(869611.9831192, 0.01));
+      expect(
+          Kilocalories.toElectronvolts(6.7e-18), closeTo(174966.9755825, 0.01));
     });
 
     test('Convert known Kilojoules to Kilocalories', () {
@@ -490,8 +485,8 @@ void main() {
 
     test('Convert known US Therms to Kilojoules', () {
       expect(USTherms.toKilojoules(0.009), closeTo(949.3236, 0.01));
-      expect(USTherms.toKilojoules(3.0), closeTo(316440.12, 0.01));
-      expect(USTherms.toKilojoules(1.9), closeTo(200412.075, 0.01));
+      expect(USTherms.toKilojoules(4.2195), closeTo(445074.5478, 0.01));
+      expect(USTherms.toKilojoules(1.1), closeTo(116028.44, 0.01));
     });
 
     test('Convert known US Therms to Kilocalories', () {
@@ -531,18 +526,16 @@ void main() {
     });
 
     test('Convert known US Therms to Foot Pounds', () {
-      expect(USTherms.toFootPounds(0.009), closeTo(700352.43389267, 0.01));
-      expect(USTherms.toFootPounds(0.02), closeTo(1556338.74198, 0.01));
-      expect(USTherms.toFootPounds(0.0003), closeTo(23345.081129, 0.01));
+      expect(USTherms.toFootPounds(0.0081), closeTo(630166.6392981, 0.01));
+      expect(USTherms.toFootPounds(0.0025), closeTo(194495.8763266, 0.01));
+      expect(USTherms.toFootPounds(0.0015), closeTo(116697.5257959, 0.01));
     });
 
     test('Convert known US Therms to Electronvolts', () {
-      expect(USTherms.toElectronvolts(0.0000009),
-          closeTo(592520940098199000000.0, 0.01));
-      expect(USTherms.toElectronvolts(0.000000001339),
-          closeTo(8.815394875460983E+17, 0.01));
-      expect(USTherms.toElectronvolts(0.0000000000666),
-          closeTo(43846549567266728.0, 0.01));
+      expect(
+          USTherms.toElectronvolts(1.999e-22), closeTo(131605.5390682, 0.01));
+      expect(USTherms.toElectronvolts(9.09e-22), closeTo(598446.398264, 0.01));
+      expect(USTherms.toElectronvolts(1.1e-21), closeTo(724192.5611555, 0.01));
     });
 
     test('Convert known Watt Hours to Kilojoules', () {

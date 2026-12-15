@@ -15,16 +15,34 @@ void main() {
       expect(Bits.toKilobits(9100.0), closeTo(9.1, 0.01));
     });
 
+    test('Convert known Bits to Kibibits', () {
+      expect(Bits.toKibibits(67.0), closeTo(0.0654297, 0.01));
+      expect(Bits.toKibibits(90112.0), closeTo(88.0, 0.01));
+      expect(Bits.toKibibits(900.0), closeTo(0.878906, 0.01));
+    });
+
     test('Convert known Bits to Megabits', () {
       expect(Bits.toMegabits(9000000.0), closeTo(9.0, 0.01));
       expect(Bits.toMegabits(123456.0), closeTo(0.123456, 0.01));
       expect(Bits.toMegabits(1900000.0), closeTo(1.9, 0.01));
     });
 
+    test('Convert known Bits to Mebibits', () {
+      expect(Bits.toMebibits(83886.08), closeTo(0.08, 0.01));
+      expect(Bits.toMebibits(100900.0), closeTo(0.0962257385, 0.01));
+      expect(Bits.toMebibits(9437.184), closeTo(0.009, 0.01));
+    });
+
     test('Convert known Bits to Gigabits', () {
       expect(Bits.toGigabits(190000000.0), closeTo(0.19, 0.01));
       expect(Bits.toGigabits(8009.0), closeTo(8.009e-6, 0.01));
       expect(Bits.toGigabits(987654321.0), closeTo(0.987654321, 0.01));
+    });
+
+    test('Convert known Bits to Gibibits', () {
+      expect(Bits.toGibibits(107374.182), closeTo(0.0001, 0.01));
+      expect(Bits.toGibibits(800900700.0), closeTo(0.745896901935, 0.01));
+      expect(Bits.toGibibits(96636.76416), closeTo(0.00009, 0.01));
     });
 
     test('Convert known Bits to Terabits', () {
@@ -35,10 +53,44 @@ void main() {
           closeTo(999.888777666555029, 0.01));
     });
 
+    test('Convert known Bits to Tebibits', () {
+      expect(Bits.toTebibits(989560465.0), closeTo(0.0009, 0.01));
+      expect(Bits.toTebibits(199000990000.0), closeTo(0.180990346052567, 0.01));
+      expect(Bits.toTebibits(1352399302.0), closeTo(0.00123, 0.01));
+    });
+
+    test('Convert known Bits to Petabits', () {
+      expect(Bits.toPetabits(800900700600.0), closeTo(0.0008009007006, 0.01));
+      expect(Bits.toPetabits(123456789876543.0),
+          closeTo(0.123456789876543002, 0.01));
+      expect(Bits.toPetabits(4219500000000000.0), closeTo(4.2195, 0.01));
+    });
+
+    test('Convert known Bits to Pebibits', () {
+      expect(Bits.toPebibits(123456789800000.0),
+          closeTo(0.109651656465814928, 0.01));
+      expect(Bits.toPebibits(900080007000600.0),
+          closeTo(0.799431638221473451, 0.01));
+      expect(Bits.toPebibits(908012345678890.0),
+          closeTo(0.806476970253283243, 0.01));
+    });
+
+    test('Convert known Bits to Bytes', () {
+      expect(Bits.toBytes(100.0), closeTo(12.5, 0.01));
+      expect(Bits.toBytes(980.0), closeTo(122.5, 0.01));
+      expect(Bits.toBytes(454.4), closeTo(56.8, 0.01));
+    });
+
     test('Convert known Bits to Kilobytes', () {
       expect(Bits.toKilobytes(900.0), closeTo(0.1125, 0.01));
       expect(Bits.toKilobytes(12345.0), closeTo(1.543125, 0.01));
       expect(Bits.toKilobytes(6000.9), closeTo(0.7501125, 0.01));
+    });
+
+    test('Convert known Bits to Kibibytes', () {
+      expect(Bits.toKibibytes(100000.0), closeTo(12.207031, 0.01));
+      expect(Bits.toKibibytes(7372.8), closeTo(0.9, 0.01));
+      expect(Bits.toKibibytes(700.0), closeTo(0.0854492, 0.01));
     });
 
     test('Convert known Bits to Megabytes', () {
@@ -47,10 +99,22 @@ void main() {
       expect(Bits.toMegabytes(999888777.0), closeTo(124.986097125, 0.01));
     });
 
+    test('Convert known Bits to Mebibytes', () {
+      expect(Bits.toMebibytes(800000.0), closeTo(0.0953674316, 0.01));
+      expect(Bits.toMebibytes(83886.08), closeTo(0.01, 0.01));
+      expect(Bits.toMebibytes(123456.0), closeTo(0.0147171021, 0.01));
+    });
+
     test('Convert known Bits to Gigabytes', () {
       expect(Bits.toGigabytes(999888777.0), closeTo(0.124986097125, 0.01));
       expect(Bits.toGigabytes(1.9e+9), closeTo(0.2375, 0.01));
       expect(Bits.toGigabytes(80090077.0), closeTo(0.010011259625, 0.01));
+    });
+
+    test('Convert known Bits to Gibibytes', () {
+      expect(Bits.toGibibytes(800900800.0), closeTo(0.0932371243834, 0.01));
+      expect(Bits.toGibibytes(42949673.0), closeTo(0.005, 0.01));
+      expect(Bits.toGibibytes(201433966.2), closeTo(0.02345, 0.01));
     });
 
     test('Convert known Bits to Terabytes', () {
@@ -61,16 +125,406 @@ void main() {
           closeTo(13.9999028610416243, 0.01));
     });
 
-    test('Convert known Bits to Kibibits', () {
-      expect(Bits.toKibibits(1800.0), closeTo(1.757813, 0.01));
-      expect(Bits.toKibibits(888.0), closeTo(0.867188, 0.01));
-      expect(Bits.toKibibits(7687.0), closeTo(7.506836, 0.01));
+    test('Convert known Bits to Tebibytes', () {
+      expect(
+          Bits.toTebibytes(800999000000.0), closeTo(0.0910630433281767, 0.01));
+      expect(
+          Bits.toTebibytes(1234567890800.0), closeTo(0.1403541194576974, 0.01));
+      expect(Bits.toTebibytes(791648372.0), closeTo(0.00009, 0.01));
     });
 
-    test('Convert known Bits to Mebibits', () {
-      expect(Bits.toMebibits(999888.0), closeTo(0.953567505, 0.01));
-      expect(Bits.toMebibits(1234567.0), closeTo(1.17737484, 0.01));
-      expect(Bits.toMebibits(900800.0), closeTo(0.859069824, 0.01));
+    test('Convert known Bits to Petabytes', () {
+      expect(
+          Bits.toPetabytes(112233445566.0), closeTo(1.402918069575e-5, 0.01));
+      expect(Bits.toPetabytes(7849876480000.0), closeTo(0.00098123456, 0.01));
+      expect(Bits.toPetabytes(123456789109876.0),
+          closeTo(0.0154320986387344993, 0.01));
+    });
+
+    test('Convert known Bits to Pebibytes', () {
+      expect(Bits.toPebibytes(123456789109876.0),
+          closeTo(0.013706456981607662, 0.01));
+      expect(
+          Bits.toPebibytes(100000090000.0), closeTo(1.1102240238259e-5, 0.01));
+      expect(Bits.toPebibytes(810647932.9267), closeTo(0.00000009, 0.01));
+    });
+
+    test('Convert known Bytes to Bits', () {
+      expect(Bytes.toBits(812.5), closeTo(6500.0, 0.01));
+      expect(Bytes.toBits(123.4), closeTo(987.2, 0.01));
+      expect(Bytes.toBits(55.55), closeTo(444.4, 0.01));
+    });
+
+    test('Convert known Bytes to Kilobits', () {
+      expect(Bytes.toKilobits(670.0), closeTo(5.36, 0.01));
+      expect(Bytes.toKilobits(170.0), closeTo(1.36, 0.01));
+      expect(Bytes.toKilobits(987.6), closeTo(7.9008, 0.01));
+    });
+
+    test('Convert known Bytes to Kibibits', () {
+      expect(Bytes.toKibibits(810.0), closeTo(6.328125, 0.01));
+      expect(Bytes.toKibibits(700.0), closeTo(5.46875, 0.01));
+      expect(Bytes.toKibibits(789.0), closeTo(6.1640625, 0.01));
+    });
+
+    test('Convert known Bytes to Megabits', () {
+      expect(Bytes.toMegabits(713000.0), closeTo(5.704, 0.01));
+      expect(Bytes.toMegabits(421950.0), closeTo(3.3756, 0.01));
+      expect(Bytes.toMegabits(450000.0), closeTo(3.6, 0.01));
+    });
+
+    test('Convert known Bytes to Mebibits', () {
+      expect(Bytes.toMebibits(1.234e+6), closeTo(9.414672851563, 0.01));
+      expect(Bytes.toMebibits(555500.0), closeTo(4.238128662109, 0.01));
+      expect(Bytes.toMebibits(1.1e+6), closeTo(8.392333984375, 0.01));
+    });
+
+    test('Convert known Bytes to Gigabits', () {
+      expect(Bytes.toGigabits(1.999e+8), closeTo(1.5992, 0.01));
+      expect(Bytes.toGigabits(7.13e+8), closeTo(5.704, 0.01));
+      expect(Bytes.toGigabits(1.234e+9), closeTo(9.872, 0.01));
+    });
+
+    test('Convert known Bytes to Gibibits', () {
+      expect(Bytes.toGibibits(6.4e+8), closeTo(4.768371582031, 0.01));
+      expect(Bytes.toGibibits(3.66e+8), closeTo(2.726912498474, 0.01));
+      expect(Bytes.toGibibits(2.5e+8), closeTo(1.862645149231, 0.01));
+    });
+
+    test('Convert known Bytes to Terabits', () {
+      expect(Bytes.toTerabits(5.08e+11), closeTo(4.064, 0.01));
+      expect(Bytes.toTerabits(7.13e+11), closeTo(5.704, 0.01));
+      expect(Bytes.toTerabits(8.1e+11), closeTo(6.48, 0.01));
+    });
+
+    test('Convert known Bytes to Tebibits', () {
+      expect(Bytes.toTebibits(1.234e+12), closeTo(8.978531695902, 0.01));
+      expect(Bytes.toTebibits(1.5e+11), closeTo(1.091393642128, 0.01));
+      expect(Bytes.toTebibits(1.999e+11), closeTo(1.454463927075, 0.01));
+    });
+
+    test('Convert known Bytes to Petabits', () {
+      expect(Bytes.toPetabits(5.555e+14), closeTo(4.444, 0.01));
+      expect(Bytes.toPetabits(1.1e+15), closeTo(8.8, 0.01));
+      expect(Bytes.toPetabits(1.234e+15), closeTo(9.872, 0.01));
+    });
+
+    test('Convert known Bytes to Pebibits', () {
+      expect(Bytes.toPebibits(1.234e+15), closeTo(8.76809735928, 0.01));
+      expect(Bytes.toPebibits(1.999e+14), closeTo(1.420374928784, 0.01));
+      expect(Bytes.toPebibits(3.3e+14), closeTo(2.344791028008, 0.01));
+    });
+
+    test('Convert known Bytes to Kilobytes', () {
+      expect(Bytes.toKilobytes(1999.0), closeTo(1.999, 0.01));
+      expect(Bytes.toKilobytes(1500.0), closeTo(1.5, 0.01));
+      expect(Bytes.toKilobytes(6400.0), closeTo(6.4, 0.01));
+    });
+
+    test('Convert known Bytes to Kibibytes', () {
+      expect(Bytes.toKibibytes(8125.0), closeTo(7.9345703125, 0.01));
+      expect(Bytes.toKibibytes(1700.0), closeTo(1.66015625, 0.01));
+      expect(Bytes.toKibibytes(6400.0), closeTo(6.25, 0.01));
+    });
+
+    test('Convert known Bytes to Megabytes', () {
+      expect(Bytes.toMegabytes(8.125e+6), closeTo(8.125, 0.01));
+      expect(Bytes.toMegabytes(7.0e+6), closeTo(7.0, 0.01));
+      expect(Bytes.toMegabytes(5.555e+6), closeTo(5.555, 0.01));
+    });
+
+    test('Convert known Bytes to Mebibytes', () {
+      expect(Bytes.toMebibytes(9.876e+6), closeTo(9.418487548828, 0.01));
+      expect(Bytes.toMebibytes(6.4e+6), closeTo(6.103515625, 0.01));
+      expect(Bytes.toMebibytes(3.3e+6), closeTo(3.147125244141, 0.01));
+    });
+
+    test('Convert known Bytes to Gigabytes', () {
+      expect(Bytes.toGigabytes(1.999e+9), closeTo(1.999, 0.01));
+      expect(Bytes.toGigabytes(2.5e+9), closeTo(2.5, 0.01));
+      expect(Bytes.toGigabytes(4.5e+9), closeTo(4.5, 0.01));
+    });
+
+    test('Convert known Bytes to Gibibytes', () {
+      expect(Bytes.toGibibytes(7.89e+9), closeTo(7.348135113716, 0.01));
+      expect(Bytes.toGibibytes(1.5e+9), closeTo(1.396983861923, 0.01));
+      expect(Bytes.toGibibytes(1.234e+9), closeTo(1.149252057076, 0.01));
+    });
+
+    test('Convert known Bytes to Terabytes', () {
+      expect(Bytes.toTerabytes(3.3e+12), closeTo(3.3, 0.01));
+      expect(Bytes.toTerabytes(5.08e+12), closeTo(5.08, 0.01));
+      expect(Bytes.toTerabytes(1.5e+12), closeTo(1.5, 0.01));
+    });
+
+    test('Convert known Bytes to Tebibytes', () {
+      expect(Bytes.toTebibytes(6.7e+12), closeTo(6.093614501879, 0.01));
+      expect(Bytes.toTebibytes(9.09e+12), closeTo(8.267306839116, 0.01));
+      expect(Bytes.toTebibytes(3.3e+12), closeTo(3.001332515851, 0.01));
+    });
+
+    test('Convert known Bytes to Petabytes', () {
+      expect(Bytes.toPetabytes(5.555e+15), closeTo(5.555, 0.01));
+      expect(Bytes.toPetabytes(9.876e+15), closeTo(9.876, 0.01));
+      expect(Bytes.toPetabytes(1.7e+15), closeTo(1.7, 0.01));
+    });
+
+    test('Convert known Bytes to Pebibytes', () {
+      expect(Bytes.toPebibytes(6.4e+15), closeTo(5.684341886081, 0.01));
+      expect(Bytes.toPebibytes(8.1e+15), closeTo(7.194245199571, 0.01));
+      expect(Bytes.toPebibytes(1.5e+15), closeTo(1.33226762955, 0.01));
+    });
+
+    test('Convert known Gibibits to Bits', () {
+      expect(Gibibits.toBits(0.0001), closeTo(107374.182, 0.01));
+      expect(Gibibits.toBits(0.838936027139), closeTo(900800700.0, 0.01));
+      expect(Gibibits.toBits(0.00033), closeTo(354334.80192, 0.01));
+    });
+
+    test('Convert known Gibibits to Kilobits', () {
+      expect(Gibibits.toKilobits(0.08381912485), closeTo(90000.1, 0.01));
+      expect(Gibibits.toKilobits(0.366), closeTo(392989.507584, 0.01));
+      expect(Gibibits.toKilobits(0.12), closeTo(128849.01888, 0.01));
+    });
+
+    test('Convert known Gibibits to Kibibits', () {
+      expect(Gibibits.toKibibits(0.07), closeTo(73400.32, 0.01));
+      expect(Gibibits.toKibibits(0.25), closeTo(262144.0, 0.01));
+      expect(Gibibits.toKibibits(0.333), closeTo(349175.808, 0.01));
+    });
+
+    test('Convert known Gibibits to Megabits', () {
+      expect(Gibibits.toMegabits(0.7), closeTo(751.619, 0.01));
+      expect(Gibibits.toMegabits(0.09), closeTo(96.63676, 0.01));
+      expect(Gibibits.toMegabits(6.7), closeTo(7194.0702208, 0.01));
+    });
+
+    test('Convert known Gibibits to Mebibits', () {
+      expect(Gibibits.toMebibits(0.1), closeTo(102.4, 0.01));
+      expect(Gibibits.toMebibits(2.9), closeTo(2969.6, 0.01));
+      expect(Gibibits.toMebibits(17.1), closeTo(17510.4, 0.01));
+    });
+
+    test('Convert known Gibibits to Gigabits', () {
+      expect(Gibibits.toGigabits(17.1), closeTo(18.36099, 0.01));
+      expect(Gibibits.toGigabits(1.2), closeTo(1.28849, 0.01));
+      expect(Gibibits.toGigabits(10.0), closeTo(10.7374, 0.01));
+    });
+
+    test('Convert known Gibibits to Terabits', () {
+      expect(Gibibits.toTerabits(900.0), closeTo(0.966368, 0.01));
+      expect(Gibibits.toTerabits(7357.45), closeTo(7.9, 0.01));
+      expect(Gibibits.toTerabits(80.9), closeTo(0.08686571, 0.01));
+    });
+
+    test('Convert known Gibibits to Tebibits', () {
+      expect(Gibibits.toTebibits(80.0), closeTo(0.078125, 0.01));
+      expect(Gibibits.toTebibits(100900.0), closeTo(98.5351563, 0.01));
+      expect(Gibibits.toTebibits(34304.0), closeTo(33.5, 0.01));
+    });
+
+    test('Convert known Gibibits to Petabits', () {
+      expect(Gibibits.toPetabits(34304.0), closeTo(0.03683364, 0.01));
+      expect(Gibibits.toPetabits(20000.1), closeTo(0.02147494385, 0.01));
+      expect(Gibibits.toPetabits(745058.0), closeTo(0.8, 0.01));
+    });
+
+    test('Convert known Gibibits to Pebibits', () {
+      expect(Gibibits.toPebibits(745058.0), closeTo(0.710542679, 0.01));
+      expect(Gibibits.toPebibits(2.202e+6), closeTo(2.1, 0.01));
+      expect(Gibibits.toPebibits(134900.0), closeTo(0.128650665, 0.01));
+    });
+
+    test('Convert known Gibibits to Bytes', () {
+      expect(Gibibits.toBytes(0.812790609896), closeTo(109090909.0, 0.01));
+      expect(Gibibits.toBytes(0.06705522537), closeTo(9000000.0, 0.01));
+      expect(Gibibits.toBytes(0.00081), closeTo(108716.35968, 0.01));
+    });
+
+    test('Convert known Gibibits to Kilobytes', () {
+      expect(Gibibits.toKilobytes(0.789), closeTo(105897.787392, 0.01));
+      expect(Gibibits.toKilobytes(4.2195), closeTo(566331.703296, 0.01));
+      expect(Gibibits.toKilobytes(1.7), closeTo(228170.1376, 0.01));
+    });
+
+    test('Convert known Gibibits to Kibibytes', () {
+      expect(Gibibits.toKibibytes(0.76981277466), closeTo(100900.9, 0.01));
+      expect(Gibibits.toKibibytes(0.5), closeTo(65536.0, 0.01));
+      expect(Gibibits.toKibibytes(1.5), closeTo(196608.0, 0.01));
+    });
+
+    test('Convert known Gibibits to Megabytes', () {
+      expect(Gibibits.toMegabytes(0.5), closeTo(67.1089, 0.01));
+      expect(Gibibits.toMegabytes(2.9), closeTo(389.231, 0.01));
+      expect(Gibibits.toMegabytes(0.09611249), closeTo(12.9, 0.01));
+    });
+
+    test('Convert known Gibibits to Mebibytes', () {
+      expect(Gibibits.toMebibytes(6.7), closeTo(857.6, 0.01));
+      expect(Gibibits.toMebibytes(90.9), closeTo(11635.2, 0.01));
+      expect(Gibibits.toMebibytes(98.76), closeTo(12641.28, 0.01));
+    });
+
+    test('Convert known Gibibits to Gigabytes', () {
+      expect(Gibibits.toGigabytes(17.0), closeTo(2.281701376, 0.01));
+      expect(Gibibits.toGigabytes(42.195), closeTo(5.66331703296, 0.01));
+      expect(Gibibits.toGigabytes(25.0), closeTo(3.3554432, 0.01));
+    });
+
+    test('Convert known Gibibits to Gibibytes', () {
+      expect(Gibibits.toGibibytes(90.9), closeTo(11.3625, 0.01));
+      expect(Gibibits.toGibibytes(42.195), closeTo(5.274375, 0.01));
+      expect(Gibibits.toGibibytes(98.76), closeTo(12.345, 0.01));
+    });
+
+    test('Convert known Gibibits to Terabytes', () {
+      expect(Gibibits.toTerabytes(33000.0), closeTo(4.429185024, 0.01));
+      expect(Gibibits.toTerabytes(15000.0), closeTo(2.01326592, 0.01));
+      expect(Gibibits.toTerabytes(11000.0), closeTo(1.476395008, 0.01));
+    });
+
+    test('Convert known Gibibits to Tebibytes', () {
+      expect(Gibibits.toTebibytes(71300.0), closeTo(8.70361328125, 0.01));
+      expect(Gibibits.toTebibytes(19990.0), closeTo(2.440185546875, 0.01));
+      expect(Gibibits.toTebibytes(81250.0), closeTo(9.918212890625, 0.01));
+    });
+
+    test('Convert known Gibibits to Petabytes', () {
+      expect(Gibibits.toPetabytes(2.5e+7), closeTo(3.3554432, 0.01));
+      expect(Gibibits.toPetabytes(7.0e+7), closeTo(9.39524096, 0.01));
+      expect(Gibibits.toPetabytes(1.2e+7), closeTo(1.610612736, 0.01));
+    });
+
+    test('Convert known Gibibits to Pebibytes', () {
+      expect(Gibibits.toPebibytes(6.4e+7), closeTo(7.62939453125, 0.01));
+      expect(Gibibits.toPebibytes(7.13e+7), closeTo(8.499622344971, 0.01));
+      expect(Gibibits.toPebibytes(42195000.0), closeTo(5.030035972595, 0.01));
+    });
+
+    test('Convert known Gibibytes to Bits', () {
+      expect(Gibibytes.toBits(0.0000789), closeTo(677745.8393088, 0.01));
+      expect(Gibibytes.toBits(0.000042195), closeTo(362452.2901094, 0.01));
+      expect(Gibibytes.toBits(0.000012), closeTo(103079.215104, 0.01));
+    });
+
+    test('Convert known Gibibytes to Kilobits', () {
+      expect(Gibibytes.toKilobits(0.067), closeTo(575525.617664, 0.01));
+      expect(Gibibytes.toKilobits(0.0508), closeTo(436368.6772736, 0.01));
+      expect(Gibibytes.toKilobits(0.017), closeTo(146028.888064, 0.01));
+    });
+
+    test('Convert known Gibibytes to Kibibits', () {
+      expect(Gibibytes.toKibibits(0.01999), closeTo(167688.27392, 0.01));
+      expect(Gibibytes.toKibibits(0.01234), closeTo(103515.42272, 0.01));
+      expect(Gibibytes.toKibibits(0.08125), closeTo(681574.4, 0.01));
+    });
+
+    test('Convert known Gibibytes to Megabits', () {
+      expect(Gibibytes.toMegabits(0.7), closeTo(6012.9542144, 0.01));
+      expect(Gibibytes.toMegabits(36.6), closeTo(314391.6060672, 0.01));
+      expect(Gibibytes.toMegabits(55.55), closeTo(477170.8665856, 0.01));
+    });
+
+    test('Convert known Gibibytes to Mebibits', () {
+      expect(Gibibytes.toMebibits(7.89), closeTo(64634.88, 0.01));
+      expect(Gibibytes.toMebibits(3.3), closeTo(27033.6, 0.01));
+      expect(Gibibytes.toMebibits(55.55), closeTo(455065.6, 0.01));
+    });
+
+    test('Convert known Gibibytes to Gigabits', () {
+      expect(Gibibytes.toGigabits(2.5), closeTo(21.47483648, 0.01));
+      expect(Gibibytes.toGigabits(812.5), closeTo(6979.321856, 0.01));
+      expect(Gibibytes.toGigabits(8.1), closeTo(69.5784701952, 0.01));
+    });
+
+    test('Convert known Gibibytes to Gibibits', () {
+      expect(Gibibytes.toGibibits(123.4), closeTo(987.2, 0.01));
+      expect(Gibibytes.toGibibits(4.5), closeTo(36.0, 0.01));
+      expect(Gibibytes.toGibibits(0.7), closeTo(5.6, 0.01));
+    });
+
+    test('Convert known Gibibytes to Terabits', () {
+      expect(Gibibytes.toTerabits(508.0), closeTo(4.363686772736, 0.01));
+      expect(Gibibytes.toTerabits(700.0), closeTo(6.0129542144, 0.01));
+      expect(Gibibytes.toTerabits(789.0), closeTo(6.777458393088, 0.01));
+    });
+
+    test('Convert known Gibibytes to Tebibits', () {
+      expect(Gibibytes.toTebibits(1200.0), closeTo(9.375, 0.01));
+      expect(Gibibytes.toTebibits(713.0), closeTo(5.5703125, 0.01));
+      expect(Gibibytes.toTebibits(150.0), closeTo(1.171875, 0.01));
+    });
+
+    test('Convert known Gibibytes to Petabits', () {
+      expect(Gibibytes.toPetabits(555500.0), closeTo(4.771708665856, 0.01));
+      expect(Gibibytes.toPetabits(909000.0), closeTo(7.808250544128, 0.01));
+      expect(Gibibytes.toPetabits(812500.0), closeTo(6.979321856, 0.01));
+    });
+
+    test('Convert known Gibibytes to Pebibits', () {
+      expect(Gibibytes.toPebibits(508000.0), closeTo(3.875732421875, 0.01));
+      expect(Gibibytes.toPebibits(909000.0), closeTo(6.935119628906, 0.01));
+      expect(Gibibytes.toPebibits(1.1e+6), closeTo(8.392333984375, 0.01));
+    });
+
+    test('Convert known Gibibytes to Bytes', () {
+      expect(Gibibytes.toBytes(0.000713), closeTo(765577.920512, 0.01));
+      expect(Gibibytes.toBytes(0.00025), closeTo(268435.456, 0.01));
+      expect(Gibibytes.toBytes(0.00015), closeTo(161061.2736, 0.01));
+    });
+
+    test('Convert known Gibibytes to Kilobytes', () {
+      expect(Gibibytes.toKilobytes(0.81), closeTo(869730.87744, 0.01));
+      expect(Gibibytes.toKilobytes(0.1999), closeTo(214640.9906176, 0.01));
+      expect(Gibibytes.toKilobytes(0.909), closeTo(976031.318016, 0.01));
+    });
+
+    test('Convert known Gibibytes to Kibibytes', () {
+      expect(Gibibytes.toKibibytes(0.17), closeTo(178257.92, 0.01));
+      expect(Gibibytes.toKibibytes(0.25), closeTo(262144.0, 0.01));
+      expect(Gibibytes.toKibibytes(0.09876), closeTo(103557.36576, 0.01));
+    });
+
+    test('Convert known Gibibytes to Megabytes', () {
+      expect(Gibibytes.toMegabytes(19.99), closeTo(21464.09906176, 0.01));
+      expect(Gibibytes.toMegabytes(3.3), closeTo(3543.3480192, 0.01));
+      expect(Gibibytes.toMegabytes(42.195), closeTo(45306.53626368, 0.01));
+    });
+
+    test('Convert known Gibibytes to Mebibytes', () {
+      expect(Gibibytes.toMebibytes(6.7), closeTo(6860.8, 0.01));
+      expect(Gibibytes.toMebibytes(8.1), closeTo(8294.4, 0.01));
+      expect(Gibibytes.toMebibytes(17.0), closeTo(17408.0, 0.01));
+    });
+
+    test('Convert known Gibibytes to Gigabytes', () {
+      expect(Gibibytes.toGigabytes(1.1), closeTo(1.1811160064, 0.01));
+      expect(Gibibytes.toGigabytes(17.0), closeTo(18.253611008, 0.01));
+      expect(Gibibytes.toGigabytes(19.99), closeTo(21.46409906176, 0.01));
+    });
+
+    test('Convert known Gibibytes to Terabytes', () {
+      expect(Gibibytes.toTerabytes(3660.0), closeTo(3.92989507584, 0.01));
+      expect(Gibibytes.toTerabytes(9090.0), closeTo(9.76031318016, 0.01));
+      expect(Gibibytes.toTerabytes(4500.0), closeTo(4.831838208, 0.01));
+    });
+
+    test('Convert known Gibibytes to Tebibytes', () {
+      expect(Gibibytes.toTebibytes(9876.0), closeTo(9.64453125, 0.01));
+      expect(Gibibytes.toTebibytes(6400.0), closeTo(6.25, 0.01));
+      expect(Gibibytes.toTebibytes(1999.0), closeTo(1.9521484375, 0.01));
+    });
+
+    test('Convert known Gibibytes to Petabytes', () {
+      expect(Gibibytes.toPetabytes(9.09e+6), closeTo(9.76031318016, 0.01));
+      expect(Gibibytes.toPetabytes(6.7e+6), closeTo(7.1940702208, 0.01));
+      expect(Gibibytes.toPetabytes(2.5e+6), closeTo(2.68435456, 0.01));
+    });
+
+    test('Convert known Gibibytes to Pebibytes', () {
+      expect(Gibibytes.toPebibytes(6.7e+6), closeTo(6.389617919922, 0.01));
+      expect(Gibibytes.toPebibytes(1.7e+6), closeTo(1.621246337891, 0.01));
+      expect(Gibibytes.toPebibytes(8.1e+6), closeTo(7.724761962891, 0.01));
     });
 
     test('Convert known Gigabits to Bits', () {
@@ -85,46 +539,17 @@ void main() {
       expect(Gigabits.toKilobits(6.1), closeTo(6.1e+6, 0.01));
     });
 
+    test('Convert known Gigabits to Kibibits', () {
+      expect(Gigabits.toKibibits(0.1026048), closeTo(100200.0, 0.01));
+      expect(Gigabits.toKibibits(0.8), closeTo(781250.0, 0.01));
+      expect(Gigabits.toKibibits(0.012), closeTo(11718.75, 0.01));
+      expect(Gigabits.toKibibits(0.002), closeTo(1953.125, 0.01));
+    });
+
     test('Convert known Gigabits to Megabits', () {
       expect(Gigabits.toMegabits(6.1), closeTo(6100.0, 0.01));
       expect(Gigabits.toMegabits(0.961), closeTo(961.0, 0.01));
       expect(Gigabits.toMegabits(1.2e-3), closeTo(1.2, 0.01));
-    });
-
-    test('Convert known Gigabits to Terabits', () {
-      expect(Gigabits.toTerabits(1200.0), closeTo(1.2, 0.01));
-      expect(Gigabits.toTerabits(90012.0), closeTo(90.012, 0.01));
-      expect(Gigabits.toTerabits(8000.0), closeTo(8.0, 0.01));
-    });
-
-    test('Convert known Gigabits to Kilobytes', () {
-      expect(Gigabits.toKilobytes(1.2), closeTo(150000.0, 0.01));
-      expect(Gigabits.toKilobytes(0.9), closeTo(112500.0, 0.01));
-      expect(Gigabits.toKilobytes(0.001), closeTo(125.0, 0.01));
-    });
-
-    test('Convert known Gigabits to Megabytes', () {
-      expect(Gigabits.toMegabytes(0.9), closeTo(112.5, 0.01));
-      expect(Gigabits.toMegabytes(1.2), closeTo(150.0, 0.01));
-      expect(Gigabits.toMegabytes(80.1), closeTo(10012.5, 0.01));
-    });
-
-    test('Convert known Gigabits to Gigabytes', () {
-      expect(Gigabits.toGigabytes(99.0), closeTo(12.375, 0.01));
-      expect(Gigabits.toGigabytes(123.123), closeTo(15.390375, 0.01));
-      expect(Gigabits.toGigabytes(8000.9), closeTo(1000.1125, 0.01));
-    });
-
-    test('Convert known Gigabits to Terabytes', () {
-      expect(Gigabits.toTerabytes(9000.0), closeTo(1.125, 0.01));
-      expect(Gigabits.toTerabytes(1234567.0), closeTo(154.320875, 0.01));
-      expect(Gigabits.toTerabytes(613.0), closeTo(0.076625, 0.01));
-    });
-
-    test('Convert known Gigabits to Kibibits', () {
-      expect(Gigabits.toKibibits(0.8), closeTo(781250.0, 0.01));
-      expect(Gigabits.toKibibits(0.012), closeTo(11718.75, 0.01));
-      expect(Gigabits.toKibibits(0.002), closeTo(1953.125, 0.01));
     });
 
     test('Convert known Gigabits to Mebibits', () {
@@ -133,10 +558,106 @@ void main() {
       expect(Gigabits.toMebibits(6.1), closeTo(5817.413330078125, 0.01));
     });
 
+    test('Convert known Gigabits to Gibibits', () {
+      expect(Gigabits.toGibibits(4.5), closeTo(4.19095158577, 0.01));
+      expect(Gigabits.toGibibits(98.76), closeTo(91.97741746902, 0.01));
+      expect(Gigabits.toGibibits(333.0), closeTo(310.130417347, 0.01));
+    });
+
+    test('Convert known Gigabits to Terabits', () {
+      expect(Gigabits.toTerabits(1200.0), closeTo(1.2, 0.01));
+      expect(Gigabits.toTerabits(90012.0), closeTo(90.012, 0.01));
+      expect(Gigabits.toTerabits(8000.0), closeTo(8.0, 0.01));
+    });
+
+    test('Convert known Gigabits to Tebibits', () {
+      expect(Gigabits.toTebibits(600.5), closeTo(0.54615157, 0.01));
+      expect(Gigabits.toTebibits(1319.41), closeTo(1.2, 0.01));
+      expect(Gigabits.toTebibits(900.0), closeTo(0.818545, 0.01));
+    });
+
+    test('Convert known Gigabits to Petabits', () {
+      expect(Gigabits.toPetabits(90000.0), closeTo(0.09, 0.01));
+      expect(Gigabits.toPetabits(1234567.0), closeTo(1.234567, 0.01));
+      expect(Gigabits.toPetabits(2.4e+6), closeTo(2.4, 0.01));
+    });
+
+    test('Convert known Gigabits to Pebibits', () {
+      expect(Gigabits.toPebibits(4000099.0), closeTo(3.552801608, 0.01));
+      expect(Gigabits.toPebibits(123456.0), closeTo(0.109650955, 0.01));
+      expect(Gigabits.toPebibits(1.7e+6), closeTo(1.50990331349, 0.01));
+    });
+
+    test('Convert known Gigabits to Bytes', () {
+      expect(Gigabits.toBytes(1.44e-8), closeTo(1.8, 0.01));
+      expect(Gigabits.toBytes(0.98765), closeTo(123456250.0, 0.01));
+      expect(Gigabits.toBytes(11.1), closeTo(1.3875e+9, 0.01));
+    });
+
+    test('Convert known Gigabits to Kilobytes', () {
+      expect(Gigabits.toKilobytes(1.2), closeTo(150000.0, 0.01));
+      expect(Gigabits.toKilobytes(0.9), closeTo(112500.0, 0.01));
+      expect(Gigabits.toKilobytes(0.001), closeTo(125.0, 0.01));
+    });
+
+    test('Convert known Gigabits to Kibibytes', () {
+      expect(Gigabits.toKibibytes(2.5), closeTo(305175.78125, 0.01));
+      expect(Gigabits.toKibibytes(3.66), closeTo(446777.34375, 0.01));
+      expect(Gigabits.toKibibytes(6.4), closeTo(781250.0, 0.01));
+    });
+
+    test('Convert known Gigabits to Megabytes', () {
+      expect(Gigabits.toMegabytes(0.9), closeTo(112.5, 0.01));
+      expect(Gigabits.toMegabytes(1.2), closeTo(150.0, 0.01));
+      expect(Gigabits.toMegabytes(80.1), closeTo(10012.5, 0.01));
+    });
+
+    test('Convert known Gigabits to Mebibytes', () {
+      expect(Gigabits.toMebibytes(0.0562037), closeTo(6.7, 0.01));
+      expect(Gigabits.toMebibytes(2.3), closeTo(274.181, 0.01));
+      expect(Gigabits.toMebibytes(14.8), closeTo(1764.297, 0.01));
+    });
+
+    test('Convert known Gigabits to Gigabytes', () {
+      expect(Gigabits.toGigabytes(99.0), closeTo(12.375, 0.01));
+      expect(Gigabits.toGigabytes(123.123), closeTo(15.390375, 0.01));
+      expect(Gigabits.toGigabytes(8000.9), closeTo(1000.1125, 0.01));
+    });
+
+    test('Convert known Gigabits to Gibibytes', () {
+      expect(Gigabits.toGibibytes(56.9), closeTo(6.624032, 0.01));
+      expect(Gigabits.toGibibytes(123.0), closeTo(14.3191, 0.01));
+      expect(Gigabits.toGibibytes(7730.94), closeTo(900.0, 0.01));
+    });
+
+    test('Convert known Gigabits to Terabytes', () {
+      expect(Gigabits.toTerabytes(9000.0), closeTo(1.125, 0.01));
+      expect(Gigabits.toTerabytes(1234567.0), closeTo(154.320875, 0.01));
+      expect(Gigabits.toTerabytes(613.0), closeTo(0.076625, 0.01));
+    });
+
+    test('Convert known Gigabits to Tebibytes', () {
+      expect(Gigabits.toTebibytes(7730.0), closeTo(0.8787993, 0.01));
+      expect(Gigabits.toTebibytes(800.0), closeTo(0.0909495, 0.01));
+      expect(Gigabits.toTebibytes(10555.3), closeTo(1.2, 0.01));
+    });
+
+    test('Convert known Gigabits to Petabytes', () {
+      expect(Gigabits.toPetabytes(1.6e+6), closeTo(0.2, 0.01));
+      expect(Gigabits.toPetabytes(480909.5), closeTo(0.0601136875, 0.01));
+      expect(Gigabits.toPetabytes(900890.0), closeTo(0.11261125, 0.01));
+    });
+
+    test('Convert known Gigabits to Pebibytes', () {
+      expect(Gigabits.toPebibytes(900890.0), closeTo(0.100018882, 0.01));
+      expect(Gigabits.toPebibytes(100200300.0), closeTo(11.1244680134, 0.01));
+      expect(Gigabits.toPebibytes(810648.0), closeTo(0.09, 0.01));
+    });
+
     test('Convert known Gigabytes to Bits', () {
       expect(Gigabytes.toBits(0.004), closeTo(32000000.0, 0.01));
       expect(Gigabytes.toBits(0.012), closeTo(96000000.0, 0.01));
-      expect(Gigabytes.toBits(3e-9), closeTo(24.0, 0.01));
+      expect(Gigabytes.toBits(3.0e-9), closeTo(24.0, 0.01));
     });
 
     test('Convert known Gigabytes to Kilobits', () {
@@ -145,10 +666,22 @@ void main() {
       expect(Gigabytes.toKilobits(0.0078), closeTo(62400.0, 0.01));
     });
 
+    test('Convert known Gigabytes to Kibibits', () {
+      expect(Gigabytes.toKibibits(0.05), closeTo(390625.0, 0.01));
+      expect(Gigabytes.toKibibits(0.008), closeTo(62500.0, 0.01));
+      expect(Gigabytes.toKibibits(0.00123), closeTo(9609.375, 0.01));
+    });
+
     test('Convert known Gigabytes to Megabits', () {
       expect(Gigabytes.toMegabits(0.0078), closeTo(62.4, 0.01));
       expect(Gigabytes.toMegabits(0.01), closeTo(80.0, 0.01));
       expect(Gigabytes.toMegabits(0.001234), closeTo(9.872, 0.01));
+    });
+
+    test('Convert known Gigabytes to Mebibits', () {
+      expect(Gigabytes.toMebibits(0.009), closeTo(68.66451, 0.01));
+      expect(Gigabytes.toMebibits(15.0), closeTo(114440.9179688, 0.01));
+      expect(Gigabytes.toMebibits(5.08), closeTo(38757.32421875, 0.01));
     });
 
     test('Convert known Gigabytes to Gigabits', () {
@@ -157,10 +690,40 @@ void main() {
       expect(Gigabytes.toGigabits(0.01), closeTo(0.08, 0.01));
     });
 
+    test('Convert known Gigabytes to Gibibits', () {
+      expect(Gigabytes.toGibibits(3.3), closeTo(24.58691596985, 0.01));
+      expect(Gigabytes.toGibibits(5.08), closeTo(37.84894943237, 0.01));
+      expect(Gigabytes.toGibibits(7.89), closeTo(58.78508090973, 0.01));
+    });
+
     test('Convert known Gigabytes to Terabits', () {
       expect(Gigabytes.toTerabits(70.0), closeTo(0.56, 0.01));
       expect(Gigabytes.toTerabits(9001.0), closeTo(72.008, 0.01));
       expect(Gigabytes.toTerabits(768123.9), closeTo(6144.9912, 0.01));
+    });
+
+    test('Convert known Gigabytes to Tebibits', () {
+      expect(Gigabytes.toTebibits(713.0), closeTo(5.187757778913, 0.01));
+      expect(Gigabytes.toTebibits(909.0), closeTo(6.613845471293, 0.01));
+      expect(Gigabytes.toTebibits(1200.0), closeTo(8.73114913702, 0.01));
+    });
+
+    test('Convert known Gigabytes to Petabits', () {
+      expect(Gigabytes.toPetabits(250000.0), closeTo(2.0, 0.01));
+      expect(Gigabytes.toPetabits(366000.0), closeTo(2.928, 0.01));
+      expect(Gigabytes.toPetabits(421950.0), closeTo(3.3756, 0.01));
+    });
+
+    test('Convert known Gigabytes to Pebibits', () {
+      expect(Gigabytes.toPebibits(713000.0), closeTo(5.06616970597, 0.01));
+      expect(Gigabytes.toPebibits(508000.0), closeTo(3.609557097661, 0.01));
+      expect(Gigabytes.toPebibits(670000.0), closeTo(4.760636329593, 0.01));
+    });
+
+    test('Convert known Gigabytes to Bytes', () {
+      expect(Gigabytes.toBytes(0.00012), closeTo(120000.0, 0.01));
+      expect(Gigabytes.toBytes(0.000333), closeTo(333000.0, 0.01));
+      expect(Gigabytes.toBytes(0.000508), closeTo(508000.0, 0.01));
     });
 
     test('Convert known Gigabytes to Kilobytes', () {
@@ -169,10 +732,28 @@ void main() {
       expect(Gigabytes.toKilobytes(0.00123), closeTo(1230.0, 0.01));
     });
 
+    test('Convert known Gigabytes to Kibibytes', () {
+      expect(Gigabytes.toKibibytes(0.15), closeTo(146484.375, 0.01));
+      expect(Gigabytes.toKibibytes(0.17), closeTo(166015.625, 0.01));
+      expect(Gigabytes.toKibibytes(0.789), closeTo(770507.8125, 0.01));
+    });
+
     test('Convert known Gigabytes to Megabytes', () {
       expect(Gigabytes.toMegabytes(0.9), closeTo(900.0, 0.01));
       expect(Gigabytes.toMegabytes(12.0), closeTo(12000.0, 0.01));
       expect(Gigabytes.toMegabytes(35.6), closeTo(35600.0, 0.01));
+    });
+
+    test('Convert known Gigabytes to Mebibytes', () {
+      expect(Gigabytes.toMebibytes(2.5), closeTo(2384.185791016, 0.01));
+      expect(Gigabytes.toMebibytes(17.0), closeTo(16212.46337891, 0.01));
+      expect(Gigabytes.toMebibytes(8.1), closeTo(7724.761962891, 0.01));
+    });
+
+    test('Convert known Gigabytes to Gibibytes', () {
+      expect(Gigabytes.toGibibytes(812.5), closeTo(756.6995918751, 0.01));
+      expect(Gigabytes.toGibibytes(55.55), closeTo(51.73496901989, 0.01));
+      expect(Gigabytes.toGibibytes(90.9), closeTo(84.65722203255, 0.01));
     });
 
     test('Convert known Gigabytes to Terabytes', () {
@@ -181,16 +762,22 @@ void main() {
       expect(Gigabytes.toTerabytes(900100.0), closeTo(900.1, 0.01));
     });
 
-    test('Convert known Gigabytes to Kibibits', () {
-      expect(Gigabytes.toKibibits(0.05), closeTo(390625.0, 0.01));
-      expect(Gigabytes.toKibibits(0.008), closeTo(62500.0, 0.01));
-      expect(Gigabytes.toKibibits(0.00123), closeTo(9609.375, 0.01));
+    test('Convert known Gigabytes to Tebibytes', () {
+      expect(Gigabytes.toTebibytes(7000.0), closeTo(6.36646291241, 0.01));
+      expect(Gigabytes.toTebibytes(3330.0), closeTo(3.028617356904, 0.01));
+      expect(Gigabytes.toTebibytes(4219.5), closeTo(3.837612894131, 0.01));
     });
 
-    test('Convert known Gigabytes to Mebibits', () {
-      expect(Gigabytes.toMebibits(0.009), closeTo(68.66451, 0.01));
-      expect(Gigabytes.toMebibits(1.2), closeTo(9155.268, 0.01));
-      expect(Gigabytes.toMebibits(19.2), closeTo(146484.288, 0.01));
+    test('Convert known Gigabytes to Petabytes', () {
+      expect(Gigabytes.toPetabytes(3.3e+6), closeTo(3.3, 0.01));
+      expect(Gigabytes.toPetabytes(1.5e+6), closeTo(1.5, 0.01));
+      expect(Gigabytes.toPetabytes(1.7e+6), closeTo(1.7, 0.01));
+    });
+
+    test('Convert known Gigabytes to Pebibytes', () {
+      expect(Gigabytes.toPebibytes(5.555e+6), closeTo(4.933831121434, 0.01));
+      expect(Gigabytes.toPebibytes(3.3e+6), closeTo(2.93098878501, 0.01));
+      expect(Gigabytes.toPebibytes(7.0e+6), closeTo(6.217248937901, 0.01));
     });
 
     test('Convert known Kibibits to Bits', () {
@@ -211,10 +798,22 @@ void main() {
       expect(Kibibits.toMegabits(123456.0), closeTo(126.418879, 0.01));
     });
 
+    test('Convert known Kibibits to Mebibits', () {
+      expect(Kibibits.toMebibits(454.4), closeTo(0.44375, 0.01));
+      expect(Kibibits.toMebibits(90.1), closeTo(0.08798828, 0.01));
+      expect(Kibibits.toMebibits(2969.6), closeTo(2.9, 0.01));
+    });
+
     test('Convert known Kibibits to Gigabits', () {
       expect(Kibibits.toGigabits(123456.0), closeTo(0.126418944, 0.01));
       expect(Kibibits.toGigabits(8000000.0), closeTo(8.192, 0.01));
       expect(Kibibits.toGigabits(1276876.0), closeTo(1.307521024, 0.01));
+    });
+
+    test('Convert known Kibibits to Gibibits', () {
+      expect(Kibibits.toGibibits(900900.0), closeTo(0.859165192, 0.01));
+      expect(Kibibits.toGibibits(838861.0), closeTo(0.8, 0.01));
+      expect(Kibibits.toGibibits(1020304.0), closeTo(0.9730377197, 0.01));
     });
 
     test('Convert known Kibibits to Terabits', () {
@@ -223,10 +822,44 @@ void main() {
       expect(Kibibits.toTerabits(9999999.0), closeTo(0.01023999898, 0.01));
     });
 
+    test('Convert known Kibibits to Tebibits', () {
+      expect(Kibibits.toTebibits(23456789.0), closeTo(0.021845837124, 0.01));
+      expect(Kibibits.toTebibits(9.6637e+7), closeTo(0.09, 0.01));
+      expect(Kibibits.toTebibits(123456789.0), closeTo(0.114978094585, 0.01));
+    });
+
+    test('Convert known Kibibits to Petabits', () {
+      expect(
+          Kibibits.toPetabits(100200300400.0), closeTo(0.1026051076096, 0.01));
+      expect(Kibibits.toPetabits(9988776.0), closeTo(1.02285066e-5, 0.01));
+      expect(
+          Kibibits.toPetabits(986190828767.0), closeTo(1.00985940865741, 0.01));
+    });
+
+    test('Convert known Kibibits to Pebibits', () {
+      expect(Kibibits.toPebibits(986190828767.0),
+          closeTo(0.896935333700643, 0.01));
+      expect(Kibibits.toPebibits(50090010.0), closeTo(4.555659871e-5, 0.01));
+      expect(Kibibits.toPebibits(123490087657.0),
+          closeTo(0.112313580445516, 0.01));
+    });
+
+    test('Convert known Kibibits to Bytes', () {
+      expect(Kibibits.toBytes(900.0), closeTo(115200.0, 0.01));
+      expect(Kibibits.toBytes(8.9), closeTo(1139.2, 0.01));
+      expect(Kibibits.toBytes(1.6), closeTo(204.8, 0.01));
+    });
+
     test('Convert known Kibibits to Kilobytes', () {
       expect(Kibibits.toKilobytes(919.0), closeTo(117.632, 0.01));
       expect(Kibibits.toKilobytes(77.4), closeTo(9.9072, 0.01));
       expect(Kibibits.toKilobytes(109.109), closeTo(13.965952, 0.01));
+    });
+
+    test('Convert known Kibibits to Kibibytes', () {
+      expect(Kibibits.toKibibytes(90.12), closeTo(11.265, 0.01));
+      expect(Kibibits.toKibibytes(45.6), closeTo(5.7, 0.01));
+      expect(Kibibits.toKibibytes(900.0), closeTo(112.5, 0.01));
     });
 
     test('Convert known Kibibits to Megabytes', () {
@@ -235,22 +868,176 @@ void main() {
       expect(Kibibits.toMegabytes(123456.0), closeTo(15.802368, 0.01));
     });
 
+    test('Convert known Kibibits to Mebibytes', () {
+      expect(Kibibits.toMebibytes(900.0), closeTo(0.109863, 0.01));
+      expect(Kibibits.toMebibytes(500.9), closeTo(0.06114502, 0.01));
+      expect(Kibibits.toMebibytes(8000.8), closeTo(0.976660156, 0.01));
+    });
+
     test('Convert known Kibibits to Gigabytes', () {
       expect(Kibibits.toGigabytes(12345678.0), closeTo(1.580347926, 0.01));
-      expect(Kibibits.toGigabytes(8e12), closeTo(1024000.00, 0.01));
+      expect(Kibibits.toGigabytes(8.0e12), closeTo(1024000.00, 0.01));
       expect(Kibibits.toGigabytes(1.2e5), closeTo(0.01536, 0.01));
+    });
+
+    test('Convert known Kibibits to Gibibytes', () {
+      expect(Kibibits.toGibibytes(900000.0), closeTo(0.107288361, 0.01));
+      expect(Kibibits.toGibibytes(5.872e+6), closeTo(0.7, 0.01));
+      expect(Kibibits.toGibibytes(1234567.0), closeTo(0.147171855, 0.01));
     });
 
     test('Convert known Kibibits to Terabytes', () {
       expect(Kibibits.toTerabytes(120000000.0), closeTo(0.01536, 0.01));
-      expect(Kibibits.toTerabytes(88e12), closeTo(11264.0, 0.01));
+      expect(Kibibits.toTerabytes(88.0e12), closeTo(11264.0, 0.01));
       expect(Kibibits.toTerabytes(9000000.0), closeTo(0.001152, 0.01));
     });
 
-    test('Convert known Kibibits to Mebibits', () {
-      expect(Kibibits.toMebibits(600.0), closeTo(0.5859375, 0.01));
-      expect(Kibibits.toMebibits(12345.0), closeTo(12.055664, 0.01));
-      expect(Kibibits.toMebibits(101.0), closeTo(0.0986328, 0.01));
+    test('Convert known Kibibits to Tebibytes', () {
+      expect(Kibibits.toTebibytes(90000000.0), closeTo(0.010477378964, 0.01));
+      expect(Kibibits.toTebibytes(77309411.0), closeTo(0.009, 0.01));
+      expect(Kibibits.toTebibytes(123456.0), closeTo(1.437217e-5, 0.01));
+    });
+
+    test('Convert known Kibibits to Petabytes', () {
+      expect(
+          Kibibits.toPetabytes(900080007000.0), closeTo(0.115210240896, 0.01));
+      expect(Kibibits.toPetabytes(90001000888.0),
+          closeTo(0.011520128113664, 0.01));
+      expect(Kibibits.toPetabytes(5.08e+13), closeTo(6.5024, 0.01));
+    });
+
+    test('Convert known Kibibits to Pebibytes', () {
+      expect(Kibibits.toPebibytes(90001000888.0),
+          closeTo(0.010231929182737, 0.01));
+      expect(Kibibits.toPebibytes(7.036874e+9), closeTo(0.0008, 0.01));
+      expect(Kibibits.toPebibytes(5679183278655678.0),
+          closeTo(645.6483877918433336, 0.01));
+    });
+
+    test('Convert known Kibibytes to Bits', () {
+      expect(Kibibytes.toBits(12.0), closeTo(98304.0, 0.01));
+      expect(Kibibytes.toBits(15.0), closeTo(122880.0, 0.01));
+      expect(Kibibytes.toBits(1.1), closeTo(9011.2, 0.01));
+    });
+
+    test('Convert known Kibibytes to Kilobits', () {
+      expect(Kibibytes.toKilobits(333.0), closeTo(2727.936, 0.01));
+      expect(Kibibytes.toKilobits(36.6), closeTo(299.8272, 0.01));
+      expect(Kibibytes.toKilobits(150.0), closeTo(1228.8, 0.01));
+    });
+
+    test('Convert known Kibibytes to Kibibits', () {
+      expect(Kibibytes.toKibibits(12.0), closeTo(96.0, 0.01));
+      expect(Kibibytes.toKibibits(8.1), closeTo(64.8, 0.01));
+      expect(Kibibytes.toKibibits(150.0), closeTo(1200.0, 0.01));
+    });
+
+    test('Convert known Kibibytes to Megabits', () {
+      expect(Kibibytes.toMegabits(1100.0), closeTo(9.0112, 0.01));
+      expect(Kibibytes.toMegabits(450.0), closeTo(3.6864, 0.01));
+      expect(Kibibytes.toMegabits(640.0), closeTo(5.24288, 0.01));
+    });
+
+    test('Convert known Kibibytes to Mebibits', () {
+      expect(Kibibytes.toMebibits(508.0), closeTo(3.96875, 0.01));
+      expect(Kibibytes.toMebibits(450.0), closeTo(3.515625, 0.01));
+      expect(Kibibytes.toMebibits(199.9), closeTo(1.56171875, 0.01));
+    });
+
+    test('Convert known Kibibytes to Gigabits', () {
+      expect(Kibibytes.toGigabits(150000.0), closeTo(1.2288, 0.01));
+      expect(Kibibytes.toGigabits(250000.0), closeTo(2.048, 0.01));
+      expect(Kibibytes.toGigabits(330000.0), closeTo(2.70336, 0.01));
+    });
+
+    test('Convert known Kibibytes to Gibibits', () {
+      expect(Kibibytes.toGibibits(450000.0), closeTo(3.433227539063, 0.01));
+      expect(Kibibytes.toGibibits(150000.0), closeTo(1.144409179688, 0.01));
+      expect(Kibibytes.toGibibits(1.234e+6), closeTo(9.414672851563, 0.01));
+    });
+
+    test('Convert known Kibibytes to Terabits', () {
+      expect(Kibibytes.toTerabits(9.876e+8), closeTo(8.0904192, 0.01));
+      expect(Kibibytes.toTerabits(3.33e+8), closeTo(2.727936, 0.01));
+      expect(Kibibytes.toTerabits(3.3e+8), closeTo(2.70336, 0.01));
+    });
+
+    test('Convert known Kibibytes to Tebibits', () {
+      expect(Kibibytes.toTebibits(1.7e+8), closeTo(1.266598701477, 0.01));
+      expect(Kibibytes.toTebibits(6.7e+8), closeTo(4.991888999939, 0.01));
+      expect(Kibibytes.toTebibits(1.234e+9), closeTo(9.194016456604, 0.01));
+    });
+
+    test('Convert known Kibibytes to Petabits', () {
+      expect(Kibibytes.toPetabits(421950000000.0), closeTo(3.4566144, 0.01));
+      expect(Kibibytes.toPetabits(6.7e+11), closeTo(5.48864, 0.01));
+      expect(Kibibytes.toPetabits(9.09e+11), closeTo(7.446528, 0.01));
+    });
+
+    test('Convert known Kibibytes to Pebibits', () {
+      expect(Kibibytes.toPebibits(8.1e+11), closeTo(5.893525667489, 0.01));
+      expect(Kibibytes.toPebibits(7.0e+11), closeTo(5.093170329928, 0.01));
+      expect(Kibibytes.toPebibits(2.5e+11), closeTo(1.818989403546, 0.01));
+    });
+
+    test('Convert known Kibibytes to Bytes', () {
+      expect(Kibibytes.toBytes(19.99), closeTo(20469.76, 0.01));
+      expect(Kibibytes.toBytes(12.0), closeTo(12288.0, 0.01));
+      expect(Kibibytes.toBytes(98.76), closeTo(101130.24, 0.01));
+    });
+
+    test('Convert known Kibibytes to Kilobytes', () {
+      expect(Kibibytes.toKilobytes(7.0), closeTo(7.168, 0.01));
+      expect(Kibibytes.toKilobytes(64.0), closeTo(65.536, 0.01));
+      expect(Kibibytes.toKilobytes(333.0), closeTo(340.992, 0.01));
+    });
+
+    test('Convert known Kibibytes to Megabytes', () {
+      expect(Kibibytes.toMegabytes(5555.0), closeTo(5.68832, 0.01));
+      expect(Kibibytes.toMegabytes(4500.0), closeTo(4.608, 0.01));
+      expect(Kibibytes.toMegabytes(987.6), closeTo(1.0113024, 0.01));
+    });
+
+    test('Convert known Kibibytes to Mebibytes', () {
+      expect(Kibibytes.toMebibytes(3300.0), closeTo(3.22265625, 0.01));
+      expect(Kibibytes.toMebibytes(7000.0), closeTo(6.8359375, 0.01));
+      expect(Kibibytes.toMebibytes(1700.0), closeTo(1.66015625, 0.01));
+    });
+
+    test('Convert known Kibibytes to Gigabytes', () {
+      expect(Kibibytes.toGigabytes(3.33e+6), closeTo(3.40992, 0.01));
+      expect(Kibibytes.toGigabytes(5.555e+6), closeTo(5.68832, 0.01));
+      expect(Kibibytes.toGigabytes(7.89e+6), closeTo(8.07936, 0.01));
+    });
+
+    test('Convert known Kibibytes to Gibibytes', () {
+      expect(Kibibytes.toGibibytes(7.0e+6), closeTo(6.675720214844, 0.01));
+      expect(Kibibytes.toGibibytes(9.09e+6), closeTo(8.668899536133, 0.01));
+      expect(Kibibytes.toGibibytes(4219500.0), closeTo(4.024028778076, 0.01));
+    });
+
+    test('Convert known Kibibytes to Terabytes', () {
+      expect(Kibibytes.toTerabytes(1.7e+9), closeTo(1.7408, 0.01));
+      expect(Kibibytes.toTerabytes(9.876e+8), closeTo(1.0113024, 0.01));
+      expect(Kibibytes.toTerabytes(1.234e+9), closeTo(1.263616, 0.01));
+    });
+
+    test('Convert known Kibibytes to Tebibytes', () {
+      expect(Kibibytes.toTebibytes(6.4e+9), closeTo(5.960464477539, 0.01));
+      expect(Kibibytes.toTebibytes(4219500000.0), closeTo(3.92971560359, 0.01));
+      expect(Kibibytes.toTebibytes(3.33e+9), closeTo(3.10130417347, 0.01));
+    });
+
+    test('Convert known Kibibytes to Petabytes', () {
+      expect(Kibibytes.toPetabytes(5.08e+12), closeTo(5.20192, 0.01));
+      expect(Kibibytes.toPetabytes(2.5e+12), closeTo(2.56, 0.01));
+      expect(Kibibytes.toPetabytes(1.5e+12), closeTo(1.536, 0.01));
+    });
+
+    test('Convert known Kibibytes to Pebibytes', () {
+      expect(Kibibytes.toPebibytes(9.09e+12), closeTo(8.267306839116, 0.01));
+      expect(Kibibytes.toPebibytes(3.3e+12), closeTo(3.001332515851, 0.01));
+      expect(Kibibytes.toPebibytes(7.0e+12), closeTo(6.36646291241, 0.01));
     });
 
     test('Convert known Kilobits to Bits', () {
@@ -259,10 +1046,22 @@ void main() {
       expect(Kilobits.toBits(1.2345), closeTo(1234.5, 0.01));
     });
 
+    test('Convert known Kilobits to Kibibits', () {
+      expect(Kilobits.toKibibits(6.0), closeTo(5.85938, 0.01));
+      expect(Kilobits.toKibibits(0.9), closeTo(0.878906, 0.01));
+      expect(Kilobits.toKibibits(1.23), closeTo(1.201172, 0.01));
+    });
+
     test('Convert known Kilobits to Megabits', () {
       expect(Kilobits.toMegabits(900.0), closeTo(0.9, 0.01));
       expect(Kilobits.toMegabits(12345.0), closeTo(12.345, 0.01));
       expect(Kilobits.toMegabits(9988.0), closeTo(9.988, 0.01));
+    });
+
+    test('Convert known Kilobits to Mebibits', () {
+      expect(Kilobits.toMebibits(1234.0), closeTo(1.176834, 0.01));
+      expect(Kilobits.toMebibits(943.718), closeTo(0.9, 0.01));
+      expect(Kilobits.toMebibits(80.0), closeTo(0.0762939, 0.01));
     });
 
     test('Convert known Kilobits to Gigabits', () {
@@ -271,10 +1070,43 @@ void main() {
       expect(Kilobits.toGigabits(191987578.0), closeTo(191.987578, 0.01));
     });
 
+    test('Convert known Kilobits to Gibibits', () {
+      expect(Kilobits.toGibibits(128849.0), closeTo(0.12, 0.01));
+      expect(Kilobits.toGibibits(800900.0), closeTo(0.74589625, 0.01));
+      expect(Kilobits.toGibibits(837.5186227), closeTo(0.00078, 0.01));
+    });
+
     test('Convert known Kilobits to Terabits', () {
       expect(Kilobits.toTerabits(191987578.0), closeTo(0.191987578, 0.01));
       expect(Kilobits.toTerabits(9010081903.0), closeTo(9.010081903, 0.01));
       expect(Kilobits.toTerabits(123456789.0), closeTo(0.123456789, 0.01));
+    });
+
+    test('Convert known Kilobits to Tebibits', () {
+      expect(Kilobits.toTebibits(989560.465), closeTo(0.0009, 0.01));
+      expect(Kilobits.toTebibits(123456789.123),
+          closeTo(0.1122832956052662, 0.01));
+      expect(Kilobits.toTebibits(135679735.0), closeTo(0.1234, 0.01));
+    });
+
+    test('Convert known Kilobits to Petabits', () {
+      expect(Kilobits.toPetabits(900800700600.0), closeTo(0.9008007006, 0.01));
+      expect(Kilobits.toPetabits(12345678900.0), closeTo(0.0123456789, 0.01));
+      expect(Kilobits.toPetabits(90000000.0), closeTo(0.00009, 0.01));
+    });
+
+    test('Convert known Kilobits to Pebibits', () {
+      expect(Kilobits.toPebibits(900900900900.0),
+          closeTo(0.800160738467784, 0.01));
+      expect(Kilobits.toPebibits(100000999001.0),
+          closeTo(0.0888187292611423, 0.01));
+      expect(Kilobits.toPebibits(50090060.0), closeTo(4.448891033e-5, 0.01));
+    });
+
+    test('Convert known Kilobits to Bytes', () {
+      expect(Kilobits.toBytes(8.0), closeTo(1000.0, 0.01));
+      expect(Kilobits.toBytes(0.9), closeTo(112.5, 0.01));
+      expect(Kilobits.toBytes(77.9), closeTo(9737.5, 0.01));
     });
 
     test('Convert known Kilobits to Kilobytes', () {
@@ -283,16 +1115,34 @@ void main() {
       expect(Kilobits.toKilobytes(8007.09), closeTo(1000.88625, 0.01));
     });
 
+    test('Convert known Kilobits to Kibibytes', () {
+      expect(Kilobits.toKibibytes(100.0), closeTo(12.207, 0.01));
+      expect(Kilobits.toKibibytes(1.2), closeTo(0.146484, 0.01));
+      expect(Kilobits.toKibibytes(7.3728), closeTo(0.9, 0.01));
+    });
+
     test('Convert known Kilobits to Megabytes', () {
       expect(Kilobits.toMegabytes(123456.0), closeTo(15.432, 0.01));
       expect(Kilobits.toMegabytes(998877.0), closeTo(124.859625, 0.01));
       expect(Kilobits.toMegabytes(10090.0), closeTo(1.26125, 0.01));
     });
 
+    test('Convert known Kilobits to Mebibytes', () {
+      expect(Kilobits.toMebibytes(600.6), closeTo(0.071597099, 0.01));
+      expect(Kilobits.toMebibytes(6710.89), closeTo(0.8, 0.01));
+      expect(Kilobits.toMebibytes(24327.0), closeTo(2.9, 0.01));
+    });
+
     test('Convert known Kilobits to Gigabytes', () {
       expect(Kilobits.toGigabytes(1828972.0), closeTo(0.2286215, 0.01));
       expect(Kilobits.toGigabytes(879860.8), closeTo(0.1099826, 0.01));
       expect(Kilobits.toGigabytes(78178971.0), closeTo(9.772371375, 0.01));
+    });
+
+    test('Convert known Kilobits to Gibibytes', () {
+      expect(Kilobits.toGibibytes(24326.0), closeTo(0.00283191910, 0.01));
+      expect(Kilobits.toGibibytes(687194.8), closeTo(0.08, 0.01));
+      expect(Kilobits.toGibibytes(60009.0), closeTo(0.006985967, 0.01));
     });
 
     test('Convert known Kilobits to Terabytes', () {
@@ -302,16 +1152,23 @@ void main() {
           Kilobits.toTerabytes(84618364142.0), closeTo(10.57729551775, 0.01));
     });
 
-    test('Convert known Kilobits to Kibibits', () {
-      expect(Kilobits.toKibibits(89.1), closeTo(87.01172, 0.01));
-      expect(Kilobits.toKibibits(7.1), closeTo(6.93359, 0.01));
-      expect(Kilobits.toKibibits(438.0), closeTo(427.734, 0.01));
+    test('Convert known Kilobits to Tebibytes', () {
+      expect(Kilobits.toTebibytes(79164837.0), closeTo(0.009, 0.01));
+      expect(Kilobits.toTebibytes(900000000.0), closeTo(0.102318153949, 0.01));
+      expect(Kilobits.toTebibytes(8796093.0), closeTo(0.001, 0.01));
     });
 
-    test('Convert known Kilobits to Mebibits', () {
-      expect(Kilobits.toMebibits(77790.0), closeTo(74.186325, 0.01));
-      expect(Kilobits.toMebibits(123456.0), closeTo(117.736816, 0.01));
-      expect(Kilobits.toMebibits(23972.0), closeTo(22.861481, 0.01));
+    test('Convert known Kilobits to Petabytes', () {
+      expect(Kilobits.toPetabytes(100900700800.0), closeTo(0.0126125876, 0.01));
+      expect(Kilobits.toPetabytes(7920000000.0), closeTo(0.00099, 0.01));
+      expect(Kilobits.toPetabytes(112233445566.0),
+          closeTo(0.01402918069575, 0.01));
+    });
+
+    test('Convert known Kilobits to Pebibytes', () {
+      expect(Kilobits.toPebibytes(7.0e+13), closeTo(7.771561172376, 0.01));
+      expect(Kilobits.toPebibytes(1.999e+13), closeTo(2.219335826226, 0.01));
+      expect(Kilobits.toPebibytes(2.5e+13), closeTo(2.775557561563, 0.01));
     });
 
     test('Convert known Kilobytes to Bits', () {
@@ -326,10 +1183,22 @@ void main() {
       expect(Kilobytes.toKilobits(88.1), closeTo(704.8, 0.01));
     });
 
+    test('Convert known Kilobytes to Kibibits', () {
+      expect(Kilobytes.toKibibits(0.009), closeTo(0.0703125, 0.01));
+      expect(Kilobytes.toKibibits(6.0e+3), closeTo(46875.0, 0.01));
+      expect(Kilobytes.toKibibits(1.23), closeTo(9.609375, 0.01));
+    });
+
     test('Convert known Kilobytes to Megabits', () {
       expect(Kilobytes.toMegabits(88.1), closeTo(0.7048, 0.01));
       expect(Kilobytes.toMegabits(7.1), closeTo(0.0568, 0.01));
       expect(Kilobytes.toMegabits(12.8), closeTo(0.1024, 0.01));
+    });
+
+    test('Convert known Kilobytes to Mebibits', () {
+      expect(Kilobytes.toMebibits(70.0), closeTo(0.534058, 0.01));
+      expect(Kilobytes.toMebibits(9.0), closeTo(0.0686646, 0.01));
+      expect(Kilobytes.toMebibits(10022.0), closeTo(76.461792, 0.01));
     });
 
     test('Convert known Kilobytes to Gigabits', () {
@@ -338,10 +1207,46 @@ void main() {
       expect(Kilobytes.toGigabits(271279.0), closeTo(2.170232, 0.01));
     });
 
+    test('Convert known Kilobytes to Gibibits', () {
+      expect(Kilobytes.toGibibits(812500.0), closeTo(6.053596735001, 0.01));
+      expect(Kilobytes.toGibibits(987600.0), closeTo(7.358193397522, 0.01));
+      expect(Kilobytes.toGibibits(250000.0), closeTo(1.862645149231, 0.01));
+    });
+
     test('Convert known Kilobytes to Terabits', () {
       expect(Kilobytes.toTerabits(9009000.0), closeTo(0.072072, 0.01));
       expect(Kilobytes.toTerabits(7.2e9), closeTo(57.6, 0.01));
       expect(Kilobytes.toTerabits(100100100900.0), closeTo(800.8008072, 0.01));
+    });
+
+    test('Convert known Kilobytes to Tebibits', () {
+      expect(Kilobytes.toTebibits(9.876e+8), closeTo(7.185735739768, 0.01));
+      expect(Kilobytes.toTebibits(7.13e+8), closeTo(5.187757778913, 0.01));
+      expect(Kilobytes.toTebibits(1.2e+9), closeTo(8.73114913702, 0.01));
+    });
+
+    test('Convert known Kilobytes to Petabits', () {
+      expect(Kilobytes.toPetabits(2.5e+11), closeTo(2.0, 0.01));
+      expect(Kilobytes.toPetabits(3.33e+11), closeTo(2.664, 0.01));
+      expect(Kilobytes.toPetabits(8.1e+11), closeTo(6.48, 0.01));
+    });
+
+    test('Convert known Kilobytes to Pebibits', () {
+      expect(Kilobytes.toPebibits(9.09e+11), closeTo(6.458833468059, 0.01));
+      expect(Kilobytes.toPebibits(3.66e+11), closeTo(2.600586412882, 0.01));
+      expect(Kilobytes.toPebibits(9.876e+11), closeTo(7.017320058367, 0.01));
+    });
+
+    test('Convert known Kilobytes to Bytes', () {
+      expect(Kilobytes.toBytes(64.0), closeTo(64000.0, 0.01));
+      expect(Kilobytes.toBytes(812.5), closeTo(812500.0, 0.01));
+      expect(Kilobytes.toBytes(36.6), closeTo(36600.0, 0.01));
+    });
+
+    test('Convert known Kilobytes to Kibibytes', () {
+      expect(Kilobytes.toKibibytes(71.3), closeTo(69.62890625, 0.01));
+      expect(Kilobytes.toKibibytes(123.4), closeTo(120.5078125, 0.01));
+      expect(Kilobytes.toKibibytes(8.1), closeTo(7.91015625, 0.01));
     });
 
     test('Convert known Kilobytes to Megabytes', () {
@@ -350,28 +1255,46 @@ void main() {
       expect(Kilobytes.toMegabytes(619.0), closeTo(0.619, 0.01));
     });
 
+    test('Convert known Kilobytes to Mebibytes', () {
+      expect(Kilobytes.toMebibytes(1100.0), closeTo(1.049041748047, 0.01));
+      expect(Kilobytes.toMebibytes(3660.0), closeTo(3.490447998047, 0.01));
+      expect(Kilobytes.toMebibytes(1700.0), closeTo(1.621246337891, 0.01));
+    });
+
     test('Convert known Kilobytes to Gigabytes', () {
       expect(Kilobytes.toGigabytes(900800.0), closeTo(0.9008, 0.01));
       expect(Kilobytes.toGigabytes(1234567.0), closeTo(1.234567, 0.01));
       expect(Kilobytes.toGigabytes(7.9e9), closeTo(7900.0, 0.01));
     });
 
+    test('Convert known Kilobytes to Gibibytes', () {
+      expect(Kilobytes.toGibibytes(6.7e+6), closeTo(6.239861249924, 0.01));
+      expect(Kilobytes.toGibibytes(3.33e+6), closeTo(3.10130417347, 0.01));
+      expect(Kilobytes.toGibibytes(5.08e+6), closeTo(4.731118679047, 0.01));
+    });
+
     test('Convert known Kilobytes to Terabytes', () {
-      expect(Kilobytes.toTerabytes(0.9), closeTo(9e-10, 0.01));
+      expect(Kilobytes.toTerabytes(0.9), closeTo(9.0e-10, 0.01));
       expect(Kilobytes.toTerabytes(140000000.0), closeTo(0.14, 0.01));
-      expect(Kilobytes.toTerabytes(7.0), closeTo(7e-9, 0.01));
+      expect(Kilobytes.toTerabytes(7.0), closeTo(7.0e-9, 0.01));
     });
 
-    test('Convert known Kilobytes to Kibibits', () {
-      expect(Kilobytes.toKibibits(0.009), closeTo(0.0703125, 0.01));
-      expect(Kilobytes.toKibibits(6e+3), closeTo(46875.0, 0.01));
-      expect(Kilobytes.toKibibits(1.23), closeTo(9.609375, 0.01));
+    test('Convert known Kilobytes to Tebibytes', () {
+      expect(Kilobytes.toTebibytes(3.33e+9), closeTo(3.028617356904, 0.01));
+      expect(Kilobytes.toTebibytes(4.5e+9), closeTo(4.092726157978, 0.01));
+      expect(Kilobytes.toTebibytes(1.2e+9), closeTo(1.091393642128, 0.01));
     });
 
-    test('Convert known Kilobytes to Mebibits', () {
-      expect(Kilobytes.toMebibits(70.0), closeTo(0.534058, 0.01));
-      expect(Kilobytes.toMebibits(9.0), closeTo(0.0686646, 0.01));
-      expect(Kilobytes.toMebibits(10022.0), closeTo(76.461792, 0.01));
+    test('Convert known Kilobytes to Petabytes', () {
+      expect(Kilobytes.toPetabytes(8.1e+12), closeTo(8.1, 0.01));
+      expect(Kilobytes.toPetabytes(2.5e+12), closeTo(2.5, 0.01));
+      expect(Kilobytes.toPetabytes(8.125e+12), closeTo(8.125, 0.01));
+    });
+
+    test('Convert known Kilobytes to Pebibytes', () {
+      expect(Kilobytes.toPebibytes(1.234e+12), closeTo(1.09601216991, 0.01));
+      expect(Kilobytes.toPebibytes(5.08e+12), closeTo(4.511946372077, 0.01));
+      expect(Kilobytes.toPebibytes(8.1e+12), closeTo(7.194245199571, 0.01));
     });
 
     test('Convert known Mebibits to Bits', () {
@@ -386,6 +1309,12 @@ void main() {
       expect(Mebibits.toKilobits(0.23), closeTo(241.1725, 0.01));
     });
 
+    test('Convert known Mebibits to Kibibits', () {
+      expect(Mebibits.toKibibits(0.9), closeTo(921.6, 0.01));
+      expect(Mebibits.toKibibits(67.1), closeTo(68710.4, 0.01));
+      expect(Mebibits.toKibibits(7.625977), closeTo(7809.0, 0.01));
+    });
+
     test('Convert known Mebibits to Megabits', () {
       expect(Mebibits.toMegabits(0.9), closeTo(0.943718, 0.01));
       expect(Mebibits.toMegabits(12.3), closeTo(12.89748, 0.01));
@@ -398,10 +1327,40 @@ void main() {
       expect(Mebibits.toGigabits(999.9), closeTo(1.0484711, 0.01));
     });
 
+    test('Convert known Mebibits to Gibibits', () {
+      expect(Mebibits.toGibibits(7270.4), closeTo(7.1, 0.01));
+      expect(Mebibits.toGibibits(800.0), closeTo(0.78125, 0.01));
+      expect(Mebibits.toGibibits(9318.4), closeTo(9.1, 0.01));
+    });
+
     test('Convert known Mebibits to Terabits', () {
       expect(Mebibits.toTerabits(100009.0), closeTo(0.104867037, 0.01));
       expect(Mebibits.toTerabits(9876543.0), closeTo(10.35630595, 0.01));
       expect(Mebibits.toTerabits(1000900.0), closeTo(1.049519718, 0.01));
+    });
+
+    test('Convert known Mebibits to Tebibits', () {
+      expect(Mebibits.toTebibits(943718.0), closeTo(0.9, 0.01));
+      expect(Mebibits.toTebibits(900100.0), closeTo(0.858402252, 0.01));
+      expect(Mebibits.toTebibits(1234567.0), closeTo(1.17737484, 0.01));
+    });
+
+    test('Convert known Mebibits to Petabits', () {
+      expect(Mebibits.toPetabits(900100900.0), closeTo(0.943824201318, 0.01));
+      expect(Mebibits.toPetabits(8583068.8), closeTo(0.009, 0.01));
+      expect(Mebibits.toPetabits(5.555e+9), closeTo(5.82483968, 0.01));
+    });
+
+    test('Convert known Mebibits to Pebibits', () {
+      expect(Mebibits.toPebibits(900100900.0), closeTo(0.838284287602, 0.01));
+      expect(Mebibits.toPebibits(8589934.6), closeTo(0.008, 0.01));
+      expect(Mebibits.toPebibits(98765432.0), closeTo(0.091982476413, 0.01));
+    });
+
+    test('Convert known Mebibits to Bytes', () {
+      expect(Mebibits.toBytes(6.87332153), closeTo(900900.0, 0.01));
+      expect(Mebibits.toBytes(5.08), closeTo(665845.76, 0.01));
+      expect(Mebibits.toBytes(0.9876), closeTo(129446.7072, 0.01));
     });
 
     test('Convert known Mebibits to Kilobytes', () {
@@ -410,10 +1369,22 @@ void main() {
       expect(Mebibits.toKilobytes(88.11), closeTo(11548.754, 0.01));
     });
 
+    test('Convert known Mebibits to Kibibytes', () {
+      expect(Mebibits.toKibibytes(1.2), closeTo(153.6, 0.01));
+      expect(Mebibits.toKibibytes(0.8), closeTo(102.4, 0.01));
+      expect(Mebibits.toKibibytes(109.0), closeTo(13952.0, 0.01));
+    });
+
     test('Convert known Mebibits to Megabytes', () {
       expect(Mebibits.toMegabytes(109.0), closeTo(14.2868, 0.01));
       expect(Mebibits.toMegabytes(55.67), closeTo(7.2967782, 0.01));
       expect(Mebibits.toMegabytes(45678.0), closeTo(5987.1068, 0.01));
+    });
+
+    test('Convert known Mebibits to Mebibytes', () {
+      expect(Mebibits.toMebibytes(109.0), closeTo(13.625, 0.01));
+      expect(Mebibits.toMebibytes(8001.0), closeTo(1000.125, 0.01));
+      expect(Mebibits.toMebibytes(123.456), closeTo(15.432, 0.01));
     });
 
     test('Convert known Mebibits to Gigabytes', () {
@@ -422,16 +1393,162 @@ void main() {
       expect(Mebibits.toGigabytes(1009.0), closeTo(0.132251727, 0.01));
     });
 
+    test('Convert known Mebibits to Gibibytes', () {
+      expect(Mebibits.toGibibytes(9000.0), closeTo(1.098633, 0.01));
+      expect(Mebibits.toGibibytes(49152.0), closeTo(6.0, 0.01));
+      expect(Mebibits.toGibibytes(80123.0), closeTo(9.7806396, 0.01));
+    });
+
     test('Convert known Mebibits to Terabytes', () {
       expect(Mebibits.toTerabytes(1000009.0), closeTo(0.1310731796, 0.01));
       expect(Mebibits.toTerabytes(90808080.0), closeTo(11.902396662, 0.01));
       expect(Mebibits.toTerabytes(5.2e12), closeTo(681574.4, 0.01));
     });
 
-    test('Convert known Mebibits to Kibibits', () {
-      expect(Mebibits.toKibibits(5.0), closeTo(5120.0, 0.01));
-      expect(Mebibits.toKibibits(1234.56), closeTo(1264189.44, 0.01));
-      expect(Mebibits.toKibibits(505.0), closeTo(517120.0, 0.01));
+    test('Convert known Mebibits to Tebibytes', () {
+      expect(Mebibits.toTebibytes(754974.7), closeTo(0.09, 0.01));
+      expect(Mebibits.toTebibytes(910839.1), closeTo(0.10858048201, 0.01));
+      expect(Mebibits.toTebibytes(11223344.0), closeTo(1.3379268646, 0.01));
+    });
+
+    test('Convert known Mebibits to Petabytes', () {
+      expect(Mebibits.toPetabytes(68664551.0), closeTo(0.009, 0.01));
+      expect(
+          Mebibits.toPetabytes(12345678.9), closeTo(0.001618172824781, 0.01));
+      expect(Mebibits.toPetabytes(7.6294e+7), closeTo(0.01, 0.01));
+    });
+
+    test('Convert known Mebibits to Pebibytes', () {
+      expect(
+          Mebibits.toPebibytes(1009009987.0), closeTo(0.1174642223632, 0.01));
+      expect(Mebibits.toPebibytes(999888777.0), closeTo(0.116402373766, 0.01));
+      expect(Mebibits.toPebibytes(1.718e+9), closeTo(0.2, 0.01));
+    });
+
+    test('Convert known Mebibytes to Bits', () {
+      expect(Mebibytes.toBits(0.033), closeTo(276824.064, 0.01));
+      expect(Mebibytes.toBits(0.0909), closeTo(762524.4672, 0.01));
+      expect(Mebibytes.toBits(0.09876), closeTo(828458.92608, 0.01));
+    });
+
+    test('Convert known Mebibytes to Kilobits', () {
+      expect(Mebibytes.toKilobits(55.55), closeTo(465987.1744, 0.01));
+      expect(Mebibytes.toKilobits(12.34), closeTo(103515.42272, 0.01));
+      expect(Mebibytes.toKilobits(71.3), closeTo(598107.7504, 0.01));
+    });
+
+    test('Convert known Mebibytes to Kibibits', () {
+      expect(Mebibytes.toKibibits(90.9), closeTo(744652.8, 0.01));
+      expect(Mebibytes.toKibibits(55.55), closeTo(455065.6, 0.01));
+      expect(Mebibytes.toKibibits(19.99), closeTo(163758.08, 0.01));
+    });
+
+    test('Convert known Mebibytes to Megabits', () {
+      expect(Mebibytes.toMegabits(8.1), closeTo(67.9477248, 0.01));
+      expect(Mebibytes.toMegabits(90.9), closeTo(762.5244672, 0.01));
+      expect(Mebibytes.toMegabits(98.76), closeTo(828.45892608, 0.01));
+    });
+
+    test('Convert known Mebibytes to Mebibits', () {
+      expect(Mebibytes.toMebibits(98.76), closeTo(790.08, 0.01));
+      expect(Mebibytes.toMebibits(7.89), closeTo(63.12, 0.01));
+      expect(Mebibytes.toMebibits(71.3), closeTo(570.4, 0.01));
+    });
+
+    test('Convert known Mebibytes to Gigabits', () {
+      expect(Mebibytes.toGigabits(150.0), closeTo(1.2582912, 0.01));
+      expect(Mebibytes.toGigabits(909.0), closeTo(7.625244672, 0.01));
+      expect(Mebibytes.toGigabits(700.0), closeTo(5.8720256, 0.01));
+    });
+
+    test('Convert known Mebibytes to Gibibits', () {
+      expect(Mebibytes.toGibibits(670.0), closeTo(5.234375, 0.01));
+      expect(Mebibytes.toGibibits(700.0), closeTo(5.46875, 0.01));
+      expect(Mebibytes.toGibibits(199.9), closeTo(1.56171875, 0.01));
+    });
+
+    test('Convert known Mebibytes to Terabits', () {
+      expect(Mebibytes.toTerabits(555500.0), closeTo(4.659871744, 0.01));
+      expect(Mebibytes.toTerabits(508000.0), closeTo(4.261412864, 0.01));
+      expect(Mebibytes.toTerabits(812500.0), closeTo(6.815744, 0.01));
+    });
+
+    test('Convert known Mebibytes to Tebibits', () {
+      expect(Mebibytes.toTebibits(909000.0), closeTo(6.935119628906, 0.01));
+      expect(Mebibytes.toTebibits(1.2e+6), closeTo(9.1552734375, 0.01));
+      expect(Mebibytes.toTebibits(366000.0), closeTo(2.792358398438, 0.01));
+    });
+
+    test('Convert known Mebibytes to Petabits', () {
+      expect(Mebibytes.toPetabits(1.234e+8), closeTo(1.0351542272, 0.01));
+      expect(Mebibytes.toPetabits(9.876e+8), closeTo(8.2845892608, 0.01));
+      expect(Mebibytes.toPetabits(2.5e+8), closeTo(2.097152, 0.01));
+    });
+
+    test('Convert known Mebibytes to Pebibits', () {
+      expect(Mebibytes.toPebibits(6.4e+8), closeTo(4.768371582031, 0.01));
+      expect(Mebibytes.toPebibits(3.66e+8), closeTo(2.726912498474, 0.01));
+      expect(Mebibytes.toPebibits(1.1e+9), closeTo(8.195638656616, 0.01));
+    });
+
+    test('Convert known Mebibytes to Bytes', () {
+      expect(Mebibytes.toBytes(0.67), closeTo(702545.92, 0.01));
+      expect(Mebibytes.toBytes(0.09876), closeTo(103557.36576, 0.01));
+      expect(Mebibytes.toBytes(0.15), closeTo(157286.4, 0.01));
+    });
+
+    test('Convert known Mebibytes to Kilobytes', () {
+      expect(Mebibytes.toKilobytes(1.1), closeTo(1153.4336, 0.01));
+      expect(Mebibytes.toKilobytes(6.7), closeTo(7025.4592, 0.01));
+      expect(Mebibytes.toKilobytes(36.6), closeTo(38377.8816, 0.01));
+    });
+
+    test('Convert known Mebibytes to Kibibytes', () {
+      expect(Mebibytes.toKibibytes(98.76), closeTo(101130.24, 0.01));
+      expect(Mebibytes.toKibibytes(7.89), closeTo(8079.36, 0.01));
+      expect(Mebibytes.toKibibytes(71.3), closeTo(73011.2, 0.01));
+    });
+
+    test('Convert known Mebibytes to Megabytes', () {
+      expect(Mebibytes.toMegabytes(3.3), closeTo(3.4603008, 0.01));
+      expect(Mebibytes.toMegabytes(8.1), closeTo(8.4934656, 0.01));
+      expect(Mebibytes.toMegabytes(42.195), closeTo(44.24466432, 0.01));
+    });
+
+    test('Convert known Mebibytes to Gigabytes', () {
+      expect(Mebibytes.toGigabytes(6700.0), closeTo(7.0254592, 0.01));
+      expect(Mebibytes.toGigabytes(1999.0), closeTo(2.096103424, 0.01));
+      expect(Mebibytes.toGigabytes(9090.0), closeTo(9.53155584, 0.01));
+    });
+
+    test('Convert known Mebibytes to Gibibytes', () {
+      expect(Mebibytes.toGibibytes(9876.0), closeTo(9.64453125, 0.01));
+      expect(Mebibytes.toGibibytes(1500.0), closeTo(1.46484375, 0.01));
+      expect(Mebibytes.toGibibytes(4500.0), closeTo(4.39453125, 0.01));
+    });
+
+    test('Convert known Mebibytes to Terabytes', () {
+      expect(Mebibytes.toTerabytes(2.5e+6), closeTo(2.62144, 0.01));
+      expect(Mebibytes.toTerabytes(5.555e+6), closeTo(5.82483968, 0.01));
+      expect(Mebibytes.toTerabytes(7.0e+6), closeTo(7.340032, 0.01));
+    });
+
+    test('Convert known Mebibytes to Tebibytes', () {
+      expect(Mebibytes.toTebibytes(4.5e+6), closeTo(4.291534423828, 0.01));
+      expect(Mebibytes.toTebibytes(5.08e+6), closeTo(4.844665527344, 0.01));
+      expect(Mebibytes.toTebibytes(1.7e+6), closeTo(1.621246337891, 0.01));
+    });
+
+    test('Convert known Mebibytes to Petabytes', () {
+      expect(Mebibytes.toPetabytes(9.09e+9), closeTo(9.53155584, 0.01));
+      expect(Mebibytes.toPetabytes(1.999e+9), closeTo(2.096103424, 0.01));
+      expect(Mebibytes.toPetabytes(9.876e+8), closeTo(1.0355736576, 0.01));
+    });
+
+    test('Convert known Mebibytes to Pebibytes', () {
+      expect(Mebibytes.toPebibytes(5.08e+9), closeTo(4.731118679047, 0.01));
+      expect(Mebibytes.toPebibytes(4.5e+9), closeTo(4.19095158577, 0.01));
+      expect(Mebibytes.toPebibytes(2.5e+9), closeTo(2.328306436539, 0.01));
     });
 
     test('Convert known Megabits to Bits', () {
@@ -446,10 +1563,28 @@ void main() {
       expect(Megabits.toKilobits(0.987), closeTo(987.0, 0.01));
     });
 
+    test('Convert known Megabits to Kibibits', () {
+      expect(Megabits.toKibibits(150.0), closeTo(146484.375, 0.01));
+      expect(Megabits.toKibibits(17.0), closeTo(16601.5625, 0.01));
+      expect(Megabits.toKibibits(5.08), closeTo(4960.9375, 0.01));
+    });
+
+    test('Convert known Megabits to Mebibits', () {
+      expect(Megabits.toMebibits(80.9), closeTo(77.15225, 0.01));
+      expect(Megabits.toMebibits(12.34), closeTo(11.768341, 0.01));
+      expect(Megabits.toMebibits(900.0), closeTo(858.307, 0.01));
+    });
+
     test('Convert known Megabits to Gigabits', () {
       expect(Megabits.toGigabits(900.0), closeTo(0.9, 0.01));
       expect(Megabits.toGigabits(12345.0), closeTo(12.345, 0.01));
       expect(Megabits.toGigabits(189.1), closeTo(0.1891, 0.01));
+    });
+
+    test('Convert known Megabits to Gibibits', () {
+      expect(Megabits.toGibibits(90.0), closeTo(0.083819, 0.01));
+      expect(Megabits.toGibibits(100.4), closeTo(0.093504786, 0.01));
+      expect(Megabits.toGibibits(1288.49), closeTo(1.2, 0.01));
     });
 
     test('Convert known Megabits to Terabits', () {
@@ -458,10 +1593,41 @@ void main() {
       expect(Megabits.toTerabits(80009.0), closeTo(0.080009, 0.01));
     });
 
+    test('Convert known Megabits to Tebibits', () {
+      expect(Megabits.toTebibits(18990.0), closeTo(0.017271304, 0.01));
+      expect(Megabits.toTebibits(600900.0), closeTo(0.546515366, 0.01));
+      expect(Megabits.toTebibits(989560.0), closeTo(0.9, 0.01));
+    });
+
+    test('Convert known Megabits to Petabits', () {
+      expect(Megabits.toPetabits(10090000.0), closeTo(0.01009, 0.01));
+      expect(Megabits.toPetabits(100900666.0), closeTo(0.100900666, 0.01));
+      expect(Megabits.toPetabits(8.1e+9), closeTo(8.1, 0.01));
+    });
+
+    test('Convert known Megabits to Pebibits', () {
+      expect(Megabits.toPebibits(100900666.0), closeTo(0.0896177940746, 0.01));
+      expect(Megabits.toPebibits(50012345.0), closeTo(0.044419885548, 0.01));
+      expect(Megabits.toPebibits(3.33e+9), closeTo(2.957634137601, 0.01));
+    });
+
+    test('Convert known Megabits to Bytes', () {
+      expect(Megabits.toBytes(1.2), closeTo(150000.0, 0.01));
+      expect(Megabits.toBytes(0.3), closeTo(37500.0, 0.01));
+      expect(Megabits.toBytes(0.0987664), closeTo(12345.8, 0.01));
+    });
+
     test('Convert known Megabits to Kilobytes', () {
       expect(Megabits.toKilobytes(9.0), closeTo(1125.0, 0.01));
       expect(Megabits.toKilobytes(1.23), closeTo(153.75, 0.01));
       expect(Megabits.toKilobytes(98.1), closeTo(12262.5, 0.01));
+    });
+
+    test('Convert known Megabits to Kibibytes', () {
+      expect(Megabits.toKibibytes(0.09876639999999999),
+          closeTo(12.0564453125, 0.01));
+      expect(Megabits.toKibibytes(3.2), closeTo(390.625, 0.01));
+      expect(Megabits.toKibibytes(5.08), closeTo(620.1171875, 0.01));
     });
 
     test('Convert known Megabits to Megabytes', () {
@@ -470,10 +1636,22 @@ void main() {
       expect(Megabits.toMegabytes(888.123), closeTo(111.015375, 0.01));
     });
 
+    test('Convert known Megabits to Mebibytes', () {
+      expect(Megabits.toMebibytes(90.1), closeTo(10.74076, 0.01));
+      expect(Megabits.toMebibytes(123.0), closeTo(14.6627, 0.01));
+      expect(Megabits.toMebibytes(800.0), closeTo(95.3674, 0.01));
+    });
+
     test('Convert known Megabits to Gigabytes', () {
       expect(Megabits.toGigabytes(900.0), closeTo(0.1125, 0.01));
       expect(Megabits.toGigabytes(10123.0), closeTo(1.265375, 0.01));
       expect(Megabits.toGigabytes(9988.0), closeTo(1.2485, 0.01));
+    });
+
+    test('Convert known Megabits to Gibibytes', () {
+      expect(Megabits.toGibibytes(1002.0), closeTo(0.1166482, 0.01));
+      expect(Megabits.toGibibytes(1717.99), closeTo(0.2, 0.01));
+      expect(Megabits.toGibibytes(900.0), closeTo(0.104774, 0.01));
     });
 
     test('Convert known Megabits to Terabytes', () {
@@ -482,22 +1660,28 @@ void main() {
       expect(Megabits.toTerabytes(9008877.0), closeTo(1.126109625, 0.01));
     });
 
-    test('Convert known Megabits to Kibibits', () {
-      expect(Megabits.toKibibits(12.0), closeTo(11718.756, 0.01));
-      expect(Megabits.toKibibits(0.9), closeTo(878.906, 0.01));
-      expect(Megabits.toKibibits(1.23), closeTo(1201.172, 0.01));
+    test('Convert known Megabits to Tebibytes', () {
+      expect(Megabits.toTebibytes(100900.0), closeTo(0.0114710019, 0.01));
+      expect(Megabits.toTebibytes(90.0), closeTo(1.0232e-5, 0.01));
+      expect(Megabits.toTebibytes(703687.4), closeTo(0.08, 0.01));
     });
 
-    test('Convert known Megabits to Mebibits', () {
-      expect(Megabits.toMebibits(4.5), closeTo(4.29153, 0.01));
-      expect(Megabits.toMebibits(0.8), closeTo(0.762939, 0.01));
-      expect(Megabits.toMebibits(900.0), closeTo(858.307, 0.01));
+    test('Convert known Megabits to Petabytes', () {
+      expect(Megabits.toPetabytes(90000800.0), closeTo(0.0112501, 0.01));
+      expect(Megabits.toPetabytes(123456789.0), closeTo(0.015432098625, 0.01));
+      expect(Megabits.toPetabytes(64000000.0), closeTo(0.008, 0.01));
+    });
+
+    test('Convert known Megabits to Pebibytes', () {
+      expect(Megabits.toPebibytes(640000000.0), closeTo(0.071054273576, 0.01));
+      expect(Megabits.toPebibytes(81064793.0), closeTo(0.009, 0.01));
+      expect(Megabits.toPebibytes(9201232876.0), closeTo(1.021542059387, 0.01));
     });
 
     test('Convert known Megabytes to Bits', () {
       expect(Megabytes.toBits(0.04), closeTo(320000.0, 0.01));
       expect(Megabytes.toBits(0.0091), closeTo(72800.0, 0.01));
-      expect(Megabytes.toBits(3e-5), closeTo(240.0, 0.01));
+      expect(Megabytes.toBits(3.0e-5), closeTo(240.0, 0.01));
     });
 
     test('Convert known Megabytes to Kilobits', () {
@@ -506,10 +1690,22 @@ void main() {
       expect(Megabytes.toKilobits(0.009), closeTo(72.0, 0.01));
     });
 
+    test('Convert known Megabytes to Kibibits', () {
+      expect(Megabytes.toKibibits(6.0), closeTo(46875.0, 0.01));
+      expect(Megabytes.toKibibits(0.9), closeTo(7031.25, 0.01));
+      expect(Megabytes.toKibibits(0.03), closeTo(234.375, 0.01));
+    });
+
     test('Convert known Megabytes to Megabits', () {
       expect(Megabytes.toMegabits(3.0), closeTo(24.0, 0.01));
       expect(Megabytes.toMegabits(0.9), closeTo(7.2, 0.01));
       expect(Megabytes.toMegabits(13.0), closeTo(104.0, 0.01));
+    });
+
+    test('Convert known Megabytes to Mebibits', () {
+      expect(Megabytes.toMebibits(0.03), closeTo(0.2288818, 0.01));
+      expect(Megabytes.toMebibits(4.5), closeTo(34.3323, 0.01));
+      expect(Megabytes.toMebibits(80.1), closeTo(611.1145, 0.01));
     });
 
     test('Convert known Megabytes to Gigabits', () {
@@ -518,10 +1714,40 @@ void main() {
       expect(Megabytes.toGigabits(18000.0), closeTo(144.0, 0.01));
     });
 
+    test('Convert known Megabytes to Gibibits', () {
+      expect(Megabytes.toGibibits(250.0), closeTo(1.862645149231, 0.01));
+      expect(Megabytes.toGibibits(987.6), closeTo(7.358193397522, 0.01));
+      expect(Megabytes.toGibibits(330.0), closeTo(2.458691596985, 0.01));
+    });
+
     test('Convert known Megabytes to Terabits', () {
       expect(Megabytes.toTerabits(18000.0), closeTo(0.144, 0.01));
       expect(Megabytes.toTerabits(9718290.0), closeTo(77.74632, 0.01));
-      expect(Megabytes.toTerabits(9e12), closeTo(72000000.0, 0.01));
+      expect(Megabytes.toTerabits(9.0e12), closeTo(72000000.0, 0.01));
+    });
+
+    test('Convert known Megabytes to Tebibits', () {
+      expect(Megabytes.toTebibits(700000.0), closeTo(5.093170329928, 0.01));
+      expect(Megabytes.toTebibits(1.234e+6), closeTo(8.978531695902, 0.01));
+      expect(Megabytes.toTebibits(1.2e+6), closeTo(8.73114913702, 0.01));
+    });
+
+    test('Convert known Megabytes to Petabits', () {
+      expect(Megabytes.toPetabits(7.89e+8), closeTo(6.312, 0.01));
+      expect(Megabytes.toPetabits(2.5e+8), closeTo(2.0, 0.01));
+      expect(Megabytes.toPetabits(7.0e+8), closeTo(5.6, 0.01));
+    });
+
+    test('Convert known Megabytes to Pebibits', () {
+      expect(Megabytes.toPebibits(9.876e+8), closeTo(7.017320058367, 0.01));
+      expect(Megabytes.toPebibits(8.1e+8), closeTo(5.755396159657, 0.01));
+      expect(Megabytes.toPebibits(8.125e+8), closeTo(5.773159728051, 0.01));
+    });
+
+    test('Convert known Megabytes to Bytes', () {
+      expect(Megabytes.toBytes(0.64), closeTo(640000.0, 0.01));
+      expect(Megabytes.toBytes(0.1234), closeTo(123400.0, 0.01));
+      expect(Megabytes.toBytes(0.5555), closeTo(555500.0, 0.01));
     });
 
     test('Convert known Megabytes to Kilobytes', () {
@@ -530,10 +1756,28 @@ void main() {
       expect(Megabytes.toKilobytes(123.4), closeTo(123400.0, 0.01));
     });
 
+    test('Convert known Megabytes to Kibibytes', () {
+      expect(Megabytes.toKibibytes(36.6), closeTo(35742.1875, 0.01));
+      expect(Megabytes.toKibibytes(8.1), closeTo(7910.15625, 0.01));
+      expect(Megabytes.toKibibytes(90.9), closeTo(88769.53125, 0.01));
+    });
+
+    test('Convert known Megabytes to Mebibytes', () {
+      expect(Megabytes.toMebibytes(7.89), closeTo(7.524490356445, 0.01));
+      expect(Megabytes.toMebibytes(333.0), closeTo(317.5735473633, 0.01));
+      expect(Megabytes.toMebibytes(7.0), closeTo(6.675720214844, 0.01));
+    });
+
     test('Convert known Megabytes to Gigabytes', () {
       expect(Megabytes.toGigabytes(123.4), closeTo(0.1234, 0.01));
       expect(Megabytes.toGigabytes(900.0), closeTo(0.9, 0.01));
-      expect(Megabytes.toGigabytes(8e6), closeTo(8000.0, 0.01));
+      expect(Megabytes.toGigabytes(8.0e6), closeTo(8000.0, 0.01));
+    });
+
+    test('Convert known Megabytes to Gibibytes', () {
+      expect(Megabytes.toGibibytes(1700.0), closeTo(1.583248376846, 0.01));
+      expect(Megabytes.toGibibytes(1500.0), closeTo(1.396983861923, 0.01));
+      expect(Megabytes.toGibibytes(4219.5), closeTo(3.92971560359, 0.01));
     });
 
     test('Convert known Megabytes to Terabytes', () {
@@ -542,16 +1786,779 @@ void main() {
       expect(Megabytes.toTerabytes(900800.0), closeTo(0.9008, 0.01));
     });
 
-    test('Convert known Megabytes to Kibibits', () {
-      expect(Megabytes.toKibibits(6.0), closeTo(46875.0, 0.01));
-      expect(Megabytes.toKibibits(0.9), closeTo(7031.25, 0.01));
-      expect(Megabytes.toKibibits(0.03), closeTo(234.375, 0.01));
+    test('Convert known Megabytes to Tebibytes', () {
+      expect(Megabytes.toTebibytes(7.89e+6), closeTo(7.175913196988, 0.01));
+      expect(Megabytes.toTebibytes(5.08e+6), closeTo(4.620233085006, 0.01));
+      expect(Megabytes.toTebibytes(1.7e+6), closeTo(1.546140993014, 0.01));
     });
 
-    test('Convert known Megabytes to Mebibits', () {
-      expect(Megabytes.toMebibits(0.03), closeTo(0.2288818, 0.01));
-      expect(Megabytes.toMebibits(4.5), closeTo(34.3323, 0.01));
-      expect(Megabytes.toMebibits(80.1), closeTo(611.1145, 0.01));
+    test('Convert known Megabytes to Petabytes', () {
+      expect(Megabytes.toPetabytes(4.5e+9), closeTo(4.5, 0.01));
+      expect(Megabytes.toPetabytes(3.33e+9), closeTo(3.33, 0.01));
+      expect(Megabytes.toPetabytes(1.5e+9), closeTo(1.5, 0.01));
+    });
+
+    test('Convert known Megabytes to Pebibytes', () {
+      expect(Megabytes.toPebibytes(3.66e+9), closeTo(3.250733016102, 0.01));
+      expect(Megabytes.toPebibytes(1.1e+10), closeTo(9.769962616701, 0.01));
+      expect(Megabytes.toPebibytes(1.234e+9), closeTo(1.09601216991, 0.01));
+    });
+
+    test('Convert known Pebibits to Bits', () {
+      expect(Pebibits.toBits(8.125e-10), closeTo(914793.6743096, 0.01));
+      expect(Pebibits.toBits(9.09e-11), closeTo(102344.301532, 0.01));
+      expect(Pebibits.toBits(3.33e-10), closeTo(374924.6689786, 0.01));
+    });
+
+    test('Convert known Pebibits to Kilobits', () {
+      expect(Pebibits.toKilobits(5.555e-7), closeTo(625437.3982511, 0.01));
+      expect(Pebibits.toKilobits(1.999e-7), closeTo(225067.3913778, 0.01));
+      expect(Pebibits.toKilobits(1.2e-7), closeTo(135107.9888211, 0.01));
+    });
+
+    test('Convert known Pebibits to Kibibits', () {
+      expect(Pebibits.toKibibits(5.555e-7), closeTo(610778.7092296, 0.01));
+      expect(Pebibits.toKibibits(4.2195e-7), closeTo(463938.9313401, 0.01));
+      expect(Pebibits.toKibibits(7.13e-7), closeTo(783951.7906043, 0.01));
+    });
+
+    test('Convert known Pebibits to Megabits', () {
+      expect(Pebibits.toMegabits(0.0001999), closeTo(225067.3913778, 0.01));
+      expect(Pebibits.toMegabits(0.00025), closeTo(281474.9767107, 0.01));
+      expect(Pebibits.toMegabits(0.0007), closeTo(788129.9347898, 0.01));
+    });
+
+    test('Convert known Pebibits to Mebibits', () {
+      expect(Pebibits.toMebibits(0.00009876), closeTo(106042.7425382, 0.01));
+      expect(Pebibits.toMebibits(0.0008125), closeTo(872415.232, 0.01));
+      expect(Pebibits.toMebibits(0.00025), closeTo(268435.456, 0.01));
+    });
+
+    test('Convert known Pebibits to Gigabits', () {
+      expect(Pebibits.toGigabits(0.366), closeTo(412079.3659044, 0.01));
+      expect(Pebibits.toGigabits(0.25), closeTo(281474.9767107, 0.01));
+      expect(Pebibits.toGigabits(0.67), closeTo(754352.9375846, 0.01));
+    });
+
+    test('Convert known Pebibits to Gibibits', () {
+      expect(Pebibits.toGibibits(0.5555), closeTo(582483.968, 0.01));
+      expect(Pebibits.toGibibits(0.508), closeTo(532676.608, 0.01));
+      expect(Pebibits.toGibibits(0.789), closeTo(827326.464, 0.01));
+    });
+
+    test('Convert known Pebibits to Terabits', () {
+      expect(Pebibits.toTerabits(6.7), closeTo(7543.529375846, 0.01));
+      expect(Pebibits.toTerabits(12.0), closeTo(13510.79888211, 0.01));
+      expect(Pebibits.toTerabits(71.3), closeTo(80276.66335788, 0.01));
+    });
+
+    test('Convert known Pebibits to Tebibits', () {
+      expect(Pebibits.toTebibits(5.08), closeTo(5201.92, 0.01));
+      expect(Pebibits.toTebibits(7.89), closeTo(8079.36, 0.01));
+      expect(Pebibits.toTebibits(71.3), closeTo(73011.2, 0.01));
+    });
+
+    test('Convert known Pebibits to Petabits', () {
+      expect(Pebibits.toPetabits(4.5), closeTo(5.066549580792, 0.01));
+      expect(Pebibits.toPetabits(55.55), closeTo(62.54373982511, 0.01));
+      expect(Pebibits.toPetabits(98.76), closeTo(111.1938747998, 0.01));
+    });
+
+    test('Convert known Pebibits to Bytes', () {
+      expect(Pebibits.toBytes(1.5e-9), closeTo(211106.232533, 0.01));
+      expect(Pebibits.toBytes(2.5e-9), closeTo(351843.7208883, 0.01));
+      expect(Pebibits.toBytes(9.09e-10), closeTo(127930.376915, 0.01));
+    });
+
+    test('Convert known Pebibits to Kilobytes', () {
+      expect(Pebibits.toKilobytes(0.000001234), closeTo(173670.0606305, 0.01));
+      expect(Pebibits.toKilobytes(0.0000042195), closeTo(593841.8321153, 0.01));
+      expect(Pebibits.toKilobytes(7.13e-7), closeTo(100345.8291973, 0.01));
+    });
+
+    test('Convert known Pebibits to Kibibytes', () {
+      expect(Pebibits.toKibibytes(0.00000333), closeTo(457671.7150618, 0.01));
+      expect(Pebibits.toKibibytes(0.0000012), closeTo(164926.7441664, 0.01));
+      expect(Pebibits.toKibibytes(0.0000064), closeTo(879609.3022208, 0.01));
+    });
+
+    test('Convert known Pebibits to Megabytes', () {
+      expect(Pebibits.toMegabytes(0.007), closeTo(985162.4184873, 0.01));
+      expect(Pebibits.toMegabytes(0.0017), closeTo(239253.7302041, 0.01));
+      expect(Pebibits.toMegabytes(0.0025), closeTo(351843.7208883, 0.01));
+    });
+
+    test('Convert known Pebibits to Mebibytes', () {
+      expect(Pebibits.toMebibytes(0.00081), closeTo(108716.35968, 0.01));
+      expect(Pebibits.toMebibytes(0.0045), closeTo(603979.776, 0.01));
+      expect(Pebibits.toMebibytes(0.0064), closeTo(858993.4592, 0.01));
+    });
+
+    test('Convert known Pebibits to Gigabytes', () {
+      expect(Pebibits.toGigabytes(6.4), closeTo(900719.9254741, 0.01));
+      expect(Pebibits.toGigabytes(2.5), closeTo(351843.7208883, 0.01));
+      expect(Pebibits.toGigabytes(4.5), closeTo(633318.697599, 0.01));
+    });
+
+    test('Convert known Pebibits to Gibibytes', () {
+      expect(Pebibits.toGibibytes(1.5), closeTo(196608.0, 0.01));
+      expect(Pebibits.toGibibytes(3.66), closeTo(479723.52, 0.01));
+      expect(Pebibits.toGibibytes(0.7), closeTo(91750.4, 0.01));
+    });
+
+    test('Convert known Pebibits to Terabytes', () {
+      expect(Pebibits.toTerabytes(42.195), closeTo(5938.418321153, 0.01));
+      expect(Pebibits.toTerabytes(0.7), closeTo(98.51624184873, 0.01));
+      expect(Pebibits.toTerabytes(17.0), closeTo(2392.537302041, 0.01));
+    });
+
+    test('Convert known Pebibits to Tebibytes', () {
+      expect(Pebibits.toTebibytes(6.7), closeTo(857.6, 0.01));
+      expect(Pebibits.toTebibytes(812.5), closeTo(104000.0, 0.01));
+      expect(Pebibits.toTebibytes(333.0), closeTo(42624.0, 0.01));
+    });
+
+    test('Convert known Pebibits to Petabytes', () {
+      expect(Pebibits.toPetabytes(17.0), closeTo(2.392537302041, 0.01));
+      expect(Pebibits.toPetabytes(25.0), closeTo(3.518437208883, 0.01));
+      expect(Pebibits.toPetabytes(150.0), closeTo(21.1106232533, 0.01));
+    });
+
+    test('Convert known Pebibits to Pebibytes', () {
+      expect(Pebibits.toPebibytes(50.8), closeTo(6.35, 0.01));
+      expect(Pebibits.toPebibytes(33.0), closeTo(4.125, 0.01));
+      expect(Pebibits.toPebibytes(45.0), closeTo(5.625, 0.01));
+    });
+
+    test('Convert known Pebibytes to Bits', () {
+      expect(Pebibytes.toBits(9.876e-11), closeTo(889550.9983982, 0.01));
+      expect(Pebibytes.toBits(1.999e-11), closeTo(180053.9131023, 0.01));
+      expect(Pebibytes.toBits(5.08e-11), closeTo(457565.7221408, 0.01));
+    });
+
+    test('Convert known Pebibytes to Kilobits', () {
+      expect(Pebibytes.toKilobits(9.09e-8), closeTo(818754.412256, 0.01));
+      expect(Pebibytes.toKilobits(9.876e-8), closeTo(889550.9983982, 0.01));
+      expect(Pebibytes.toKilobits(4.2195e-8), closeTo(380058.7725538, 0.01));
+    });
+
+    test('Convert known Pebibytes to Kibibits', () {
+      expect(Pebibytes.toKibibits(7.13e-8), closeTo(627161.4324834, 0.01));
+      expect(Pebibytes.toKibibits(2.5e-8), closeTo(219902.3255552, 0.01));
+      expect(Pebibytes.toKibibits(3.66e-8), closeTo(321937.0046128, 0.01));
+    });
+
+    test('Convert known Pebibytes to Megabits', () {
+      expect(Pebibytes.toMegabits(0.00005555), closeTo(500349.9186009, 0.01));
+      expect(Pebibytes.toMegabits(0.0000713), closeTo(642213.306863, 0.01));
+      expect(Pebibytes.toMegabits(0.0000909), closeTo(818754.412256, 0.01));
+    });
+
+    test('Convert known Pebibytes to Mebibits', () {
+      expect(Pebibytes.toMebibits(0.0000789), closeTo(677745.8393088, 0.01));
+      expect(Pebibytes.toMebibits(0.0000713), closeTo(612462.3364096, 0.01));
+      expect(Pebibytes.toMebibits(0.000025), closeTo(214748.3648, 0.01));
+    });
+
+    test('Convert known Pebibytes to Gigabits', () {
+      expect(Pebibytes.toGigabits(0.0713), closeTo(642213.306863, 0.01));
+      expect(Pebibytes.toGigabits(0.042195), closeTo(380058.7725538, 0.01));
+      expect(Pebibytes.toGigabits(0.08125), closeTo(731834.9394477, 0.01));
+    });
+
+    test('Convert known Pebibytes to Gibibits', () {
+      expect(Pebibytes.toGibibits(0.012), closeTo(100663.296, 0.01));
+      expect(Pebibytes.toGibibits(0.017), closeTo(142606.336, 0.01));
+      expect(Pebibytes.toGibibits(0.033), closeTo(276824.064, 0.01));
+    });
+
+    test('Convert known Pebibytes to Terabits', () {
+      expect(Pebibytes.toTerabits(3.3), closeTo(29723.75754065, 0.01));
+      expect(Pebibytes.toTerabits(0.7), closeTo(6305.039478319, 0.01));
+      expect(Pebibytes.toTerabits(8.1), closeTo(72958.3139634, 0.01));
+    });
+
+    test('Convert known Pebibytes to Tebibits', () {
+      expect(Pebibytes.toTebibits(6.7), closeTo(54886.4, 0.01));
+      expect(Pebibytes.toTebibits(33.3), closeTo(272793.6, 0.01));
+      expect(Pebibytes.toTebibits(5.08), closeTo(41615.36, 0.01));
+    });
+
+    test('Convert known Pebibytes to Petabits', () {
+      expect(Pebibytes.toPetabits(333.0), closeTo(2999.397351829, 0.01));
+      expect(Pebibytes.toPetabits(98.76), closeTo(889.5509983982, 0.01));
+      expect(Pebibytes.toPetabits(17.0), closeTo(153.1223873306, 0.01));
+    });
+
+    test('Convert known Pebibytes to Pebibits', () {
+      expect(Pebibytes.toPebibits(98.76), closeTo(790.08, 0.01));
+      expect(Pebibytes.toPebibits(55.55), closeTo(444.4, 0.01));
+      expect(Pebibytes.toPebibits(90.9), closeTo(727.2, 0.01));
+    });
+
+    test('Convert known Pebibytes to Bytes', () {
+      expect(Pebibytes.toBytes(4.2195e-10), closeTo(475073.4656922, 0.01));
+      expect(Pebibytes.toBytes(8.125e-10), closeTo(914793.6743096, 0.01));
+      expect(Pebibytes.toBytes(3.3e-10), closeTo(371546.9692581, 0.01));
+    });
+
+    test('Convert known Pebibytes to Kilobytes', () {
+      expect(Pebibytes.toKilobytes(2.5e-7), closeTo(281474.9767107, 0.01));
+      expect(Pebibytes.toKilobytes(1.2e-7), closeTo(135107.9888211, 0.01));
+      expect(Pebibytes.toKilobytes(6.7e-7), closeTo(754352.9375846, 0.01));
+    });
+
+    test('Convert known Pebibytes to Kibibytes', () {
+      expect(Pebibytes.toKibibytes(2.5e-7), closeTo(274877.906944, 0.01));
+      expect(Pebibytes.toKibibytes(9.876e-8), closeTo(108587.7683592, 0.01));
+      expect(Pebibytes.toKibibytes(5.555e-7), closeTo(610778.7092296, 0.01));
+    });
+
+    test('Convert known Pebibytes to Megabytes', () {
+      expect(Pebibytes.toMegabytes(0.000713), closeTo(802766.6335788, 0.01));
+      expect(Pebibytes.toMegabytes(0.000366), closeTo(412079.3659044, 0.01));
+      expect(Pebibytes.toMegabytes(0.000508), closeTo(571957.1526761, 0.01));
+    });
+
+    test('Convert known Pebibytes to Mebibytes', () {
+      expect(Pebibytes.toMebibytes(0.00025), closeTo(268435.456, 0.01));
+      expect(Pebibytes.toMebibytes(0.00011), closeTo(118111.60064, 0.01));
+      expect(Pebibytes.toMebibytes(0.00012), closeTo(128849.01888, 0.01));
+    });
+
+    test('Convert known Pebibytes to Gigabytes', () {
+      expect(Pebibytes.toGigabytes(0.17), closeTo(191402.9841632, 0.01));
+      expect(Pebibytes.toGigabytes(0.1234), closeTo(138936.0485044, 0.01));
+      expect(Pebibytes.toGigabytes(0.508), closeTo(571957.1526761, 0.01));
+    });
+
+    test('Convert known Pebibytes to Gibibytes', () {
+      expect(Pebibytes.toGibibytes(0.64), closeTo(671088.64, 0.01));
+      expect(Pebibytes.toGibibytes(0.17), closeTo(178257.92, 0.01));
+      expect(Pebibytes.toGibibytes(0.25), closeTo(262144.0, 0.01));
+    });
+
+    test('Convert known Pebibytes to Terabytes', () {
+      expect(Pebibytes.toTerabytes(12.0), closeTo(13510.79888211, 0.01));
+      expect(Pebibytes.toTerabytes(64.0), closeTo(72057.59403793, 0.01));
+      expect(Pebibytes.toTerabytes(6.7), closeTo(7543.529375846, 0.01));
+    });
+
+    test('Convert known Pebibytes to Tebibytes', () {
+      expect(Pebibytes.toTebibytes(7.89), closeTo(8079.36, 0.01));
+      expect(Pebibytes.toTebibytes(0.7), closeTo(716.8, 0.01));
+      expect(Pebibytes.toTebibytes(333.0), closeTo(340992.0, 0.01));
+    });
+
+    test('Convert known Pebibytes to Petabytes', () {
+      expect(Pebibytes.toPetabytes(333.0), closeTo(374.9246689786, 0.01));
+      expect(Pebibytes.toPetabytes(4.5), closeTo(5.066549580792, 0.01));
+      expect(Pebibytes.toPetabytes(17.0), closeTo(19.14029841632, 0.01));
+    });
+
+    test('Convert known Petabits to Bits', () {
+      expect(Petabits.toBits(5.08e-10), closeTo(508000.0, 0.01));
+      expect(Petabits.toBits(4.2195e-10), closeTo(421950.0, 0.01));
+      expect(Petabits.toBits(1.5e-10), closeTo(150000.0, 0.01));
+    });
+
+    test('Convert known Petabits to Kilobits', () {
+      expect(Petabits.toKilobits(1.1e-7), closeTo(110000.0, 0.01));
+      expect(Petabits.toKilobits(8.1e-7), closeTo(810000.0, 0.01));
+      expect(Petabits.toKilobits(5.555e-7), closeTo(555500.0, 0.01));
+    });
+
+    test('Convert known Petabits to Kibibits', () {
+      expect(Petabits.toKibibits(3.33e-7), closeTo(325195.3125, 0.01));
+      expect(Petabits.toKibibits(9.876e-7), closeTo(964453.125, 0.01));
+      expect(Petabits.toKibibits(3.3e-7), closeTo(322265.625, 0.01));
+    });
+
+    test('Convert known Petabits to Megabits', () {
+      expect(Petabits.toMegabits(0.00025), closeTo(250000.0, 0.01));
+      expect(Petabits.toMegabits(0.00081), closeTo(810000.0, 0.01));
+      expect(Petabits.toMegabits(0.00017), closeTo(170000.0, 0.01));
+    });
+
+    test('Convert known Petabits to Mebibits', () {
+      expect(Petabits.toMebibits(0.0001234), closeTo(117683.4106445, 0.01));
+      expect(Petabits.toMebibits(0.00025), closeTo(238418.5791016, 0.01));
+      expect(Petabits.toMebibits(0.000333), closeTo(317573.5473633, 0.01));
+    });
+
+    test('Convert known Petabits to Gigabits', () {
+      expect(Petabits.toGigabits(0.909), closeTo(909000.0, 0.01));
+      expect(Petabits.toGigabits(0.33), closeTo(330000.0, 0.01));
+      expect(Petabits.toGigabits(0.1999), closeTo(199900.0, 0.01));
+    });
+
+    test('Convert known Petabits to Gibibits', () {
+      expect(Petabits.toGibibits(0.1234), closeTo(114925.2057076, 0.01));
+      expect(Petabits.toGibibits(0.333), closeTo(310130.417347, 0.01));
+      expect(Petabits.toGibibits(0.42195), closeTo(392971.560359, 0.01));
+    });
+
+    test('Convert known Petabits to Terabits', () {
+      expect(Petabits.toTerabits(0.7), closeTo(700.0, 0.01));
+      expect(Petabits.toTerabits(71.3), closeTo(71300.0, 0.01));
+      expect(Petabits.toTerabits(55.55), closeTo(55550.0, 0.01));
+    });
+
+    test('Convert known Petabits to Tebibits', () {
+      expect(Petabits.toTebibits(71.3), closeTo(64846.97223641, 0.01));
+      expect(Petabits.toTebibits(90.9), closeTo(82673.06839116, 0.01));
+      expect(Petabits.toTebibits(12.0), closeTo(10913.93642128, 0.01));
+    });
+
+    test('Convert known Petabits to Pebibits', () {
+      expect(Petabits.toPebibits(333.0), closeTo(295.7634137601, 0.01));
+      expect(Petabits.toPebibits(4.5), closeTo(3.996802888651, 0.01));
+      expect(Petabits.toPebibits(98.76), closeTo(87.71650072958, 0.01));
+    });
+
+    test('Convert known Petabits to Bytes', () {
+      expect(Petabits.toBytes(3.33e-9), closeTo(416250.0, 0.01));
+      expect(Petabits.toBytes(1.7e-9), closeTo(212500.0, 0.01));
+      expect(Petabits.toBytes(3.3e-9), closeTo(412500.0, 0.01));
+    });
+
+    test('Convert known Petabits to Kilobytes', () {
+      expect(Petabits.toKilobytes(0.00000366), closeTo(457500.0, 0.01));
+      expect(Petabits.toKilobytes(0.0000015), closeTo(187500.0, 0.01));
+      expect(Petabits.toKilobytes(0.0000067), closeTo(837500.0, 0.01));
+    });
+
+    test('Convert known Petabits to Kibibytes', () {
+      expect(Petabits.toKibibytes(0.0000081), closeTo(988769.53125, 0.01));
+      expect(Petabits.toKibibytes(0.0000017), closeTo(207519.53125, 0.01));
+      expect(Petabits.toKibibytes(9.09e-7), closeTo(110961.9140625, 0.01));
+    });
+
+    test('Convert known Petabits to Megabytes', () {
+      expect(Petabits.toMegabytes(0.0025), closeTo(312500.0, 0.01));
+      expect(Petabits.toMegabytes(0.007), closeTo(875000.0, 0.01));
+      expect(Petabits.toMegabytes(0.0042195), closeTo(527437.5, 0.01));
+    });
+
+    test('Convert known Petabits to Mebibytes', () {
+      expect(Petabits.toMebibytes(0.001234), closeTo(147104.2633057, 0.01));
+      expect(Petabits.toMebibytes(0.0009876), closeTo(117731.0943604, 0.01));
+      expect(Petabits.toMebibytes(0.0081), closeTo(965595.2453613, 0.01));
+    });
+
+    test('Convert known Petabits to Gigabytes', () {
+      expect(Petabits.toGigabytes(0.81), closeTo(101250.0, 0.01));
+      expect(Petabits.toGigabytes(1.2), closeTo(150000.0, 0.01));
+      expect(Petabits.toGigabytes(4.5), closeTo(562500.0, 0.01));
+    });
+
+    test('Convert known Petabits to Gibibytes', () {
+      expect(Petabits.toGibibytes(5.08), closeTo(591389.8348808, 0.01));
+      expect(Petabits.toGibibytes(2.5), closeTo(291038.3045673, 0.01));
+      expect(Petabits.toGibibytes(1.999), closeTo(232714.228332, 0.01));
+    });
+
+    test('Convert known Petabits to Terabytes', () {
+      expect(Petabits.toTerabytes(19.99), closeTo(2498.75, 0.01));
+      expect(Petabits.toTerabytes(150.0), closeTo(18750.0, 0.01));
+      expect(Petabits.toTerabytes(17.0), closeTo(2125.0, 0.01));
+    });
+
+    test('Convert known Petabits to Tebibytes', () {
+      expect(Petabits.toTebibytes(0.7), closeTo(79.58078640513, 0.01));
+      expect(Petabits.toTebibytes(7.89), closeTo(896.9891496236, 0.01));
+      expect(Petabits.toTebibytes(1.1), closeTo(125.0555214938, 0.01));
+    });
+
+    test('Convert known Petabits to Petabytes', () {
+      expect(Petabits.toPetabytes(19.99), closeTo(2.49875, 0.01));
+      expect(Petabits.toPetabytes(333.0), closeTo(41.625, 0.01));
+      expect(Petabits.toPetabytes(71.3), closeTo(8.9125, 0.01));
+    });
+
+    test('Convert known Petabits to Pebibytes', () {
+      expect(Petabits.toPebibytes(90.9), closeTo(10.09192729384, 0.01));
+      expect(Petabits.toPebibytes(70.0), closeTo(7.771561172376, 0.01));
+      expect(Petabits.toPebibytes(17.0), closeTo(1.887379141863, 0.01));
+    });
+
+    test('Convert known Petabytes to Bits', () {
+      expect(Petabytes.toBits(1.1e-10), closeTo(880000.0, 0.01));
+      expect(Petabytes.toBits(8.125e-11), closeTo(650000.0, 0.01));
+      expect(Petabytes.toBits(3.33e-11), closeTo(266400.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Kilobits', () {
+      expect(Petabytes.toKilobits(9.876e-8), closeTo(790080.0, 0.01));
+      expect(Petabytes.toKilobits(7.0e-8), closeTo(560000.0, 0.01));
+      expect(Petabytes.toKilobits(8.125e-8), closeTo(650000.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Kibibits', () {
+      expect(Petabytes.toKibibits(3.66e-8), closeTo(285937.5, 0.01));
+      expect(Petabytes.toKibibits(6.4e-8), closeTo(500000.0, 0.01));
+      expect(Petabytes.toKibibits(2.5e-8), closeTo(195312.5, 0.01));
+    });
+
+    test('Convert known Petabytes to Megabits', () {
+      expect(Petabytes.toMegabits(0.00011), closeTo(880000.0, 0.01));
+      expect(Petabytes.toMegabits(0.0000333), closeTo(266400.0, 0.01));
+      expect(Petabytes.toMegabits(0.000025), closeTo(200000.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Mebibits', () {
+      expect(Petabytes.toMebibits(0.00005555), closeTo(423812.8662109, 0.01));
+      expect(Petabytes.toMebibits(0.000017), closeTo(129699.7070313, 0.01));
+      expect(Petabytes.toMebibits(0.0000713), closeTo(543975.8300781, 0.01));
+    });
+
+    test('Convert known Petabytes to Gigabits', () {
+      expect(Petabytes.toGigabits(0.12), closeTo(960000.0, 0.01));
+      expect(Petabytes.toGigabits(0.081), closeTo(648000.0, 0.01));
+      expect(Petabytes.toGigabits(0.042195), closeTo(337560.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Gibibits', () {
+      expect(Petabytes.toGibibits(0.081), closeTo(603497.0283508, 0.01));
+      expect(Petabytes.toGibibits(0.045), closeTo(335276.1268616, 0.01));
+      expect(Petabytes.toGibibits(0.017), closeTo(126659.8701477, 0.01));
+    });
+
+    test('Convert known Petabytes to Terabits', () {
+      expect(Petabytes.toTerabits(8.1), closeTo(64800.0, 0.01));
+      expect(Petabytes.toTerabits(5.08), closeTo(40640.0, 0.01));
+      expect(Petabytes.toTerabits(7.89), closeTo(63120.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Tebibits', () {
+      expect(Petabytes.toTebibits(12.0), closeTo(87311.4913702, 0.01));
+      expect(Petabytes.toTebibits(0.7), closeTo(5093.170329928, 0.01));
+      expect(Petabytes.toTebibits(55.55), closeTo(404179.4454679, 0.01));
+    });
+
+    test('Convert known Petabytes to Petabits', () {
+      expect(Petabytes.toPetabits(0.7), closeTo(5.6, 0.01));
+      expect(Petabytes.toPetabits(333.0), closeTo(2664.0, 0.01));
+      expect(Petabytes.toPetabits(98.76), closeTo(790.08, 0.01));
+    });
+
+    test('Convert known Petabytes to Pebibits', () {
+      expect(Petabytes.toPebibits(98.76), closeTo(701.7320058367, 0.01));
+      expect(Petabytes.toPebibits(812.5), closeTo(5773.159728051, 0.01));
+      expect(Petabytes.toPebibits(17.0), closeTo(120.7922650792, 0.01));
+    });
+
+    test('Convert known Petabytes to Bytes', () {
+      expect(Petabytes.toBytes(1.999e-10), closeTo(199900.0, 0.01));
+      expect(Petabytes.toBytes(7.0e-10), closeTo(700000.0, 0.01));
+      expect(Petabytes.toBytes(3.3e-10), closeTo(330000.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Kilobytes', () {
+      expect(Petabytes.toKilobytes(8.125e-7), closeTo(812500.0, 0.01));
+      expect(Petabytes.toKilobytes(6.4e-7), closeTo(640000.0, 0.01));
+      expect(Petabytes.toKilobytes(3.33e-7), closeTo(333000.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Kibibytes', () {
+      expect(Petabytes.toKibibytes(7.89e-7), closeTo(770507.8125, 0.01));
+      expect(Petabytes.toKibibytes(1.999e-7), closeTo(195214.84375, 0.01));
+      expect(Petabytes.toKibibytes(8.125e-7), closeTo(793457.03125, 0.01));
+    });
+
+    test('Convert known Petabytes to Megabytes', () {
+      expect(Petabytes.toMegabytes(0.0001999), closeTo(199900.0, 0.01));
+      expect(Petabytes.toMegabytes(0.000333), closeTo(333000.0, 0.01));
+      expect(Petabytes.toMegabytes(0.0008125), closeTo(812500.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Mebibytes', () {
+      expect(Petabytes.toMebibytes(0.00045), closeTo(429153.4423828, 0.01));
+      expect(Petabytes.toMebibytes(0.000366), closeTo(349044.7998047, 0.01));
+      expect(Petabytes.toMebibytes(0.00033), closeTo(314712.5244141, 0.01));
+    });
+
+    test('Convert known Petabytes to Gigabytes', () {
+      expect(Petabytes.toGigabytes(0.11), closeTo(110000.0, 0.01));
+      expect(Petabytes.toGigabytes(0.789), closeTo(789000.0, 0.01));
+      expect(Petabytes.toGigabytes(0.366), closeTo(366000.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Gibibytes', () {
+      expect(Petabytes.toGibibytes(0.366), closeTo(340864.0623093, 0.01));
+      expect(Petabytes.toGibibytes(0.8125), closeTo(756699.5918751, 0.01));
+      expect(Petabytes.toGibibytes(0.909), closeTo(846572.2203255, 0.01));
+    });
+
+    test('Convert known Petabytes to Terabytes', () {
+      expect(Petabytes.toTerabytes(2.5), closeTo(2500.0, 0.01));
+      expect(Petabytes.toTerabytes(8.1), closeTo(8100.0, 0.01));
+      expect(Petabytes.toTerabytes(90.9), closeTo(90900.0, 0.01));
+    });
+
+    test('Convert known Petabytes to Tebibytes', () {
+      expect(Petabytes.toTebibytes(98.76), closeTo(89821.69674709, 0.01));
+      expect(Petabytes.toTebibytes(4.5), closeTo(4092.726157978, 0.01));
+      expect(Petabytes.toTebibytes(1.1), closeTo(1000.44417195, 0.01));
+    });
+
+    test('Convert known Petabytes to Pebibytes', () {
+      expect(Petabytes.toPebibytes(333.0), closeTo(295.7634137601, 0.01));
+      expect(Petabytes.toPebibytes(5.08), closeTo(4.511946372077, 0.01));
+      expect(Petabytes.toPebibytes(55.55), closeTo(49.33831121434, 0.01));
+    });
+
+    test('Convert known Tebibits to Bits', () {
+      expect(
+          Tebibits.toBits(0.0917687439132351), closeTo(100900800999.0, 0.01));
+      expect(Tebibits.toBits(0.00001), closeTo(10995116.28, 0.01));
+      expect(Tebibits.toBits(0.455293685081415), closeTo(500600700800.0, 0.01));
+    });
+
+    test('Convert known Tebibits to Kilobits', () {
+      expect(Tebibits.toKilobits(0.0006), closeTo(659706.977, 0.01));
+      expect(Tebibits.toKilobits(0.000333), closeTo(366137.3720494, 0.01));
+      expect(Tebibits.toKilobits(0.0001999), closeTo(219792.3743924, 0.01));
+    });
+
+    test('Convert known Tebibits to Kibibits', () {
+      expect(Tebibits.toKibibits(0.00123), closeTo(1320702.444, 0.01));
+      expect(Tebibits.toKibibits(0.0006), closeTo(644245.094, 0.01));
+      expect(Tebibits.toKibibits(0.00012), closeTo(128849.01888, 0.01));
+    });
+
+    test('Convert known Tebibits to Megabits', () {
+      expect(Tebibits.toMegabits(0.07), closeTo(76965.81, 0.01));
+      expect(Tebibits.toMegabits(0.0023), closeTo(2528.87674, 0.01));
+      expect(Tebibits.toMegabits(0.1234), closeTo(135679.7348676, 0.01));
+    });
+
+    test('Convert known Tebibits to Mebibits', () {
+      expect(Tebibits.toMebibits(0.09), closeTo(94371.84, 0.01));
+      expect(Tebibits.toMebibits(0.333), closeTo(349175.808, 0.01));
+      expect(Tebibits.toMebibits(0.909), closeTo(953155.584, 0.01));
+    });
+
+    test('Convert known Tebibits to Gigabits', () {
+      expect(Tebibits.toGigabits(0.3), closeTo(329.853, 0.01));
+      expect(Tebibits.toGigabits(0.01), closeTo(10.99512, 0.01));
+      expect(Tebibits.toGigabits(2.3), closeTo(2528.88, 0.01));
+    });
+
+    test('Convert known Tebibits to Gibibits', () {
+      expect(Tebibits.toGibibits(5.6), closeTo(5734.4, 0.01));
+      expect(Tebibits.toGibibits(0.8), closeTo(819.2, 0.01));
+      expect(Tebibits.toGibibits(12.4), closeTo(12697.6, 0.01));
+    });
+
+    test('Convert known Tebibits to Terabits', () {
+      expect(Tebibits.toTerabits(23.0), closeTo(25.2888, 0.01));
+      expect(Tebibits.toTerabits(1.9), closeTo(2.08907, 0.01));
+      expect(Tebibits.toTerabits(2090.8), closeTo(2298.85891, 0.01));
+    });
+
+    test('Convert known Tebibits to Petabits', () {
+      expect(Tebibits.toPetabits(6700.0), closeTo(7.366728, 0.01));
+      expect(Tebibits.toPetabits(1234.5), closeTo(1.3573471, 0.01));
+      expect(Tebibits.toPetabits(900.900), closeTo(0.99055003, 0.01));
+    });
+
+    test('Convert known Tebibits to Pebibits', () {
+      expect(Tebibits.toPebibits(100.0), closeTo(0.0976563, 0.01));
+      expect(Tebibits.toPebibits(2048.0), closeTo(2.0, 0.01));
+      expect(Tebibits.toPebibits(199.3), closeTo(0.19462891, 0.01));
+    });
+
+    test('Convert known Tebibits to Bytes', () {
+      expect(Tebibits.toBytes(0.0000011), closeTo(151182.8488192, 0.01));
+      expect(Tebibits.toBytes(9.09e-7), closeTo(124932.008706, 0.01));
+      expect(Tebibits.toBytes(0.0000025), closeTo(343597.38368, 0.01));
+    });
+
+    test('Convert known Tebibits to Kilobytes', () {
+      expect(Tebibits.toKilobytes(0.001), closeTo(137438.95, 0.01));
+      expect(Tebibits.toKilobytes(0.0078), closeTo(1072023.84, 0.01));
+      expect(Tebibits.toKilobytes(0.00988), closeTo(1357896.86, 0.01));
+    });
+
+    test('Convert known Tebibits to Kibibytes', () {
+      expect(Tebibits.toKibibytes(0.001234), closeTo(165624.676352, 0.01));
+      expect(Tebibits.toKibibytes(0.00366), closeTo(491236.88448, 0.01));
+      expect(Tebibits.toKibibytes(0.0011), closeTo(147639.5008, 0.01));
+    });
+
+    test('Convert known Tebibits to Megabytes', () {
+      expect(Tebibits.toMegabytes(1.234), closeTo(169599.6685844, 0.01));
+      expect(Tebibits.toMegabytes(0.81), closeTo(111325.5523123, 0.01));
+      expect(Tebibits.toMegabytes(6.7), closeTo(920840.9882624, 0.01));
+    });
+
+    test('Convert known Tebibits to Mebibytes', () {
+      expect(Tebibits.toMebibytes(0.08), closeTo(10485.76, 0.01));
+      expect(Tebibits.toMebibytes(0.0002), closeTo(26.2144, 0.01));
+      expect(Tebibits.toMebibytes(2.5), closeTo(327680.0, 0.01));
+    });
+
+    test('Convert known Tebibits to Gigabytes', () {
+      expect(Tebibits.toGigabytes(0.0002), closeTo(0.0274877907, 0.01));
+      expect(Tebibits.toGigabytes(3.4), closeTo(467.292, 0.01));
+      expect(Tebibits.toGigabytes(1.9), closeTo(261.134, 0.01));
+    });
+
+    test('Convert known Tebibits to Gibibytes', () {
+      expect(Tebibits.toGibibytes(12.0), closeTo(1536.0, 0.01));
+      expect(Tebibits.toGibibytes(900.1), closeTo(115212.8, 0.01));
+      expect(Tebibits.toGibibytes(78.3), closeTo(10022.4, 0.01));
+    });
+
+    test('Convert known Tebibits to Terabytes', () {
+      expect(Tebibits.toTerabytes(78.3), closeTo(10.76147, 0.01));
+      expect(Tebibits.toTerabytes(7.1), closeTo(0.975817, 0.01));
+      expect(Tebibits.toTerabytes(12.9), closeTo(1.772962, 0.01));
+    });
+
+    test('Convert known Tebibits to Tebibytes', () {
+      expect(Tebibits.toTebibytes(233.0), closeTo(29.125, 0.01));
+      expect(Tebibits.toTebibytes(9.1), closeTo(1.1375, 0.01));
+      expect(Tebibits.toTebibytes(17.92), closeTo(2.24, 0.01));
+    });
+
+    test('Convert known Tebibits to Petabytes', () {
+      expect(Tebibits.toPetabytes(178.0), closeTo(0.0244641, 0.01));
+      expect(Tebibits.toPetabytes(100.8), closeTo(0.013853847, 0.01));
+      expect(Tebibits.toPetabytes(90000.7), closeTo(12.36960202, 0.01));
+    });
+
+    test('Convert known Tebibits to Pebibytes', () {
+      expect(Tebibits.toPebibytes(900.1), closeTo(0.10987549, 0.01));
+      expect(Tebibits.toPebibytes(56000.0), closeTo(6.8359375, 0.01));
+      expect(Tebibits.toPebibytes(1234.56), closeTo(0.150703125, 0.01));
+    });
+
+    test('Convert known Tebibytes to Bits', () {
+      expect(Tebibytes.toBits(7.89e-8), closeTo(694011.7394522, 0.01));
+      expect(Tebibytes.toBits(7.0e-8), closeTo(615726.5115546, 0.01));
+      expect(Tebibytes.toBits(5.08e-8), closeTo(446841.5255282, 0.01));
+    });
+
+    test('Convert known Tebibytes to Kilobits', () {
+      expect(Tebibytes.toKilobits(0.00001234), closeTo(108543.787894, 0.01));
+      expect(Tebibytes.toKilobits(0.000012), closeTo(105553.1162665, 0.01));
+      expect(Tebibytes.toKilobits(0.0000713), closeTo(627161.4324834, 0.01));
+    });
+
+    test('Convert known Tebibytes to Kibibits', () {
+      expect(Tebibytes.toKibibits(0.000012), closeTo(103079.215104, 0.01));
+      expect(Tebibytes.toKibibits(0.00001234), closeTo(105999.7928653, 0.01));
+      expect(Tebibytes.toKibibits(0.0000333), closeTo(286044.8219136, 0.01));
+    });
+
+    test('Convert known Tebibytes to Megabits', () {
+      expect(Tebibytes.toMegabits(0.045), closeTo(395824.1859994, 0.01));
+      expect(Tebibytes.toMegabits(0.07), closeTo(615726.5115546, 0.01));
+      expect(Tebibytes.toMegabits(0.081), closeTo(712483.5347988, 0.01));
+    });
+
+    test('Convert known Tebibytes to Mebibits', () {
+      expect(Tebibytes.toMebibits(0.0909), closeTo(762524.4672, 0.01));
+      expect(Tebibytes.toMebibits(0.01234), closeTo(103515.42272, 0.01));
+      expect(Tebibytes.toMebibits(0.0789), closeTo(661861.1712, 0.01));
+    });
+
+    test('Convert known Tebibytes to Gigabits', () {
+      expect(Tebibytes.toGigabits(4.5), closeTo(39582.41859994, 0.01));
+      expect(Tebibytes.toGigabits(71.3), closeTo(627161.4324834, 0.01));
+      expect(Tebibytes.toGigabits(55.55), closeTo(488622.9673837, 0.01));
+    });
+
+    test('Convert known Tebibytes to Gibibits', () {
+      expect(Tebibytes.toGibibits(55.55), closeTo(455065.6, 0.01));
+      expect(Tebibytes.toGibibits(81.25), closeTo(665600.0, 0.01));
+      expect(Tebibytes.toGibibits(0.7), closeTo(5734.4, 0.01));
+    });
+
+    test('Convert known Tebibytes to Terabits', () {
+      expect(Tebibytes.toTerabits(0.7), closeTo(6.157265115546, 0.01));
+      expect(Tebibytes.toTerabits(98.76), closeTo(868.7021468733, 0.01));
+      expect(Tebibytes.toTerabits(12.0), closeTo(105.5531162665, 0.01));
+    });
+
+    test('Convert known Tebibytes to Tebibits', () {
+      expect(Tebibytes.toTebibits(333.0), closeTo(2664.0, 0.01));
+      expect(Tebibytes.toTebibits(5.08), closeTo(40.64, 0.01));
+      expect(Tebibytes.toTebibits(6.7), closeTo(53.6, 0.01));
+    });
+
+    test('Convert known Tebibytes to Petabits', () {
+      expect(Tebibytes.toPetabits(987.6), closeTo(8.687021468733, 0.01));
+      expect(Tebibytes.toPetabits(713.0), closeTo(6.271614324834, 0.01));
+      expect(Tebibytes.toPetabits(199.9), closeTo(1.758338995139, 0.01));
+    });
+
+    test('Convert known Tebibytes to Pebibits', () {
+      expect(Tebibytes.toPebibits(670.0), closeTo(5.234375, 0.01));
+      expect(Tebibytes.toPebibits(1234.0), closeTo(9.640625, 0.01));
+      expect(Tebibytes.toPebibits(250.0), closeTo(1.953125, 0.01));
+    });
+
+    test('Convert known Tebibytes to Bytes', () {
+      expect(Tebibytes.toBytes(2.5e-7), closeTo(274877.906944, 0.01));
+      expect(Tebibytes.toBytes(7.0e-7), closeTo(769658.1394432, 0.01));
+      expect(Tebibytes.toBytes(9.09e-7), closeTo(999456.0696484, 0.01));
+    });
+
+    test('Convert known Tebibytes to Kilobytes', () {
+      expect(Tebibytes.toKilobytes(0.000909), closeTo(999456.0696484, 0.01));
+      expect(Tebibytes.toKilobytes(0.00015), closeTo(164926.7441664, 0.01));
+      expect(Tebibytes.toKilobytes(0.000713), closeTo(783951.7906043, 0.01));
+    });
+
+    test('Convert known Tebibytes to Kibibytes', () {
+      expect(Tebibytes.toKibibytes(0.00012), closeTo(128849.01888, 0.01));
+      expect(Tebibytes.toKibibytes(0.0001234), closeTo(132499.7410816, 0.01));
+      expect(Tebibytes.toKibibytes(0.00067), closeTo(719407.02208, 0.01));
+    });
+
+    test('Convert known Tebibytes to Megabytes', () {
+      expect(Tebibytes.toMegabytes(0.366), closeTo(402421.255766, 0.01));
+      expect(Tebibytes.toMegabytes(0.67), closeTo(736672.7906099, 0.01));
+      expect(Tebibytes.toMegabytes(0.25), closeTo(274877.906944, 0.01));
+    });
+
+    test('Convert known Tebibytes to Mebibytes', () {
+      expect(Tebibytes.toMebibytes(0.7), closeTo(734003.2, 0.01));
+      expect(Tebibytes.toMebibytes(0.25), closeTo(262144.0, 0.01));
+      expect(Tebibytes.toMebibytes(0.909), closeTo(953155.584, 0.01));
+    });
+
+    test('Convert known Tebibytes to Gigabytes', () {
+      expect(Tebibytes.toGigabytes(55.55), closeTo(61077.87092296, 0.01));
+      expect(Tebibytes.toGigabytes(812.5), closeTo(893353.197568, 0.01));
+      expect(Tebibytes.toGigabytes(333.0), closeTo(366137.3720494, 0.01));
+    });
+
+    test('Convert known Tebibytes to Gibibytes', () {
+      expect(Tebibytes.toGibibytes(71.3), closeTo(73011.2, 0.01));
+      expect(Tebibytes.toGibibytes(7.89), closeTo(8079.36, 0.01));
+      expect(Tebibytes.toGibibytes(123.4), closeTo(126361.6, 0.01));
+    });
+
+    test('Convert known Tebibytes to Terabytes', () {
+      expect(Tebibytes.toTerabytes(42.195), closeTo(46.39389313401, 0.01));
+      expect(Tebibytes.toTerabytes(6.7), closeTo(7.366727906099, 0.01));
+      expect(Tebibytes.toTerabytes(17.0), closeTo(18.69169767219, 0.01));
+    });
+
+    test('Convert known Tebibytes to Petabytes', () {
+      expect(Tebibytes.toPetabytes(6700.0), closeTo(7.366727906099, 0.01));
+      expect(Tebibytes.toPetabytes(3660.0), closeTo(4.02421255766, 0.01));
+      expect(Tebibytes.toPetabytes(7890.0), closeTo(8.675146743153, 0.01));
+    });
+
+    test('Convert known Tebibytes to Pebibytes', () {
+      expect(Tebibytes.toPebibytes(9090.0), closeTo(8.876953125, 0.01));
+      expect(Tebibytes.toPebibytes(7130.0), closeTo(6.962890625, 0.01));
+      expect(Tebibytes.toPebibytes(1100.0), closeTo(1.07421875, 0.01));
     });
 
     test('Convert known Terabits to Bits', () {
@@ -566,10 +2573,22 @@ void main() {
       expect(Terabits.toKilobits(0.00009), closeTo(90000.0, 0.01));
     });
 
+    test('Convert known Terabits to Kibibits', () {
+      expect(Terabits.toKibibits(0.0009), closeTo(878906.25, 0.01));
+      expect(Terabits.toKibibits(6.1e-6), closeTo(5957.031, 0.01));
+      expect(Terabits.toKibibits(12.0e-9), closeTo(11.71875, 0.01));
+    });
+
     test('Convert known Terabits to Megabits', () {
       expect(Terabits.toMegabits(0.09), closeTo(90000.0, 0.01));
       expect(Terabits.toMegabits(3.5e-4), closeTo(350.0, 0.01));
       expect(Terabits.toMegabits(0.0123), closeTo(12300.0, 0.01));
+    });
+
+    test('Convert known Terabits to Mebibits', () {
+      expect(Terabits.toMebibits(4.6e-3), closeTo(4386.9, 0.01));
+      expect(Terabits.toMebibits(0.00123), closeTo(1173.0194092, 0.01));
+      expect(Terabits.toMebibits(0.1234), closeTo(117683.4106445, 0.01));
     });
 
     test('Convert known Terabits to Gigabits', () {
@@ -578,10 +2597,46 @@ void main() {
       expect(Terabits.toGigabits(8.19), closeTo(8190.0, 0.01));
     });
 
+    test('Convert known Terabits to Gibibits', () {
+      expect(Terabits.toGibibits(812.5), closeTo(756699.5918751, 0.01));
+      expect(Terabits.toGibibits(333.0), closeTo(310130.417347, 0.01));
+      expect(Terabits.toGibibits(123.4), closeTo(114925.2057076, 0.01));
+    });
+
+    test('Convert known Terabits to Tebibits', () {
+      expect(Terabits.toTebibits(8.1), closeTo(7.366907084361, 0.01));
+      expect(Terabits.toTebibits(36.6), closeTo(33.28750608489, 0.01));
+      expect(Terabits.toTebibits(150.0), closeTo(136.4242052659, 0.01));
+    });
+
+    test('Convert known Terabits to Petabits', () {
+      expect(Terabits.toPetabits(5080.0), closeTo(5.08, 0.01));
+      expect(Terabits.toPetabits(7130.0), closeTo(7.13, 0.01));
+      expect(Terabits.toPetabits(3660.0), closeTo(3.66, 0.01));
+    });
+
+    test('Convert known Terabits to Pebibits', () {
+      expect(Terabits.toPebibits(7130.0), closeTo(6.332712132462, 0.01));
+      expect(Terabits.toPebibits(3660.0), closeTo(3.250733016102, 0.01));
+      expect(Terabits.toPebibits(1200.0), closeTo(1.06581410364, 0.01));
+    });
+
+    test('Convert known Terabits to Bytes', () {
+      expect(Terabits.toBytes(0.000005555), closeTo(694375.0, 0.01));
+      expect(Terabits.toBytes(0.00000333), closeTo(416250.0, 0.01));
+      expect(Terabits.toBytes(0.0000045), closeTo(562500.0, 0.01));
+    });
+
     test('Convert known Terabits to Kilobytes', () {
       expect(Terabits.toKilobytes(0.0009), closeTo(112500.0, 0.01));
       expect(Terabits.toKilobytes(3.14e-6), closeTo(392.5, 0.01));
       expect(Terabits.toKilobytes(0.001), closeTo(125000.0, 0.01));
+    });
+
+    test('Convert known Terabits to Kibibytes', () {
+      expect(Terabits.toKibibytes(0.001234), closeTo(150634.765625, 0.01));
+      expect(Terabits.toKibibytes(0.0042195), closeTo(515075.6835938, 0.01));
+      expect(Terabits.toKibibytes(0.0017), closeTo(207519.53125, 0.01));
     });
 
     test('Convert known Terabits to Megabytes', () {
@@ -590,10 +2645,22 @@ void main() {
       expect(Terabits.toMegabytes(0.007), closeTo(875.0, 0.01));
     });
 
+    test('Convert known Terabits to Mebibytes', () {
+      expect(Terabits.toMebibytes(0.9876), closeTo(117731.0943604, 0.01));
+      expect(Terabits.toMebibytes(3.33), closeTo(396966.9342041, 0.01));
+      expect(Terabits.toMebibytes(1.999), closeTo(238299.369812, 0.01));
+    });
+
     test('Convert known Terabits to Gigabytes', () {
       expect(Terabits.toGigabytes(0.009), closeTo(1.125, 0.01));
       expect(Terabits.toGigabytes(0.00123), closeTo(0.15375, 0.01));
       expect(Terabits.toGigabytes(8.1e-3), closeTo(1.0125, 0.01));
+    });
+
+    test('Convert known Terabits to Gibibytes', () {
+      expect(Terabits.toGibibytes(6.7), closeTo(779.9826562405, 0.01));
+      expect(Terabits.toGibibytes(19.99), closeTo(2327.14228332, 0.01));
+      expect(Terabits.toGibibytes(90.9), closeTo(10582.15275407, 0.01));
     });
 
     test('Convert known Terabits to Terabytes', () {
@@ -602,16 +2669,22 @@ void main() {
       expect(Terabits.toTerabytes(0.8), closeTo(0.1, 0.01));
     });
 
-    test('Convert known Terabits to Kibibits', () {
-      expect(Terabits.toKibibits(0.0009), closeTo(878906.25, 0.01));
-      expect(Terabits.toKibibits(6.1e-6), closeTo(5957.031, 0.01));
-      expect(Terabits.toKibibits(12e-9), closeTo(11.71875, 0.01));
+    test('Convert known Terabits to Tebibytes', () {
+      expect(Terabits.toTebibytes(50.8), closeTo(5.775291356258, 0.01));
+      expect(Terabits.toTebibytes(42.195), closeTo(4.797016117664, 0.01));
+      expect(Terabits.toTebibytes(36.6), closeTo(4.160938260611, 0.01));
     });
 
-    test('Convert known Terabits to Mebibits', () {
-      expect(Terabits.toMebibits(0.9), closeTo(858306.59999, 0.01));
-      expect(Terabits.toMebibits(4.6e-3), closeTo(4386.9, 0.01));
-      expect(Terabits.toMebibits(0.00123), closeTo(1173.0194092, 0.01));
+    test('Convert known Terabits to Petabytes', () {
+      expect(Terabits.toPetabytes(78900.0), closeTo(9.8625, 0.01));
+      expect(Terabits.toPetabytes(9876.0), closeTo(1.2345, 0.01));
+      expect(Terabits.toPetabytes(25000.0), closeTo(3.125, 0.01));
+    });
+
+    test('Convert known Terabits to Pebibytes', () {
+      expect(Terabits.toPebibytes(12340.0), closeTo(1.370015212387, 0.01));
+      expect(Terabits.toPebibytes(64000.0), closeTo(7.105427357601, 0.01));
+      expect(Terabits.toPebibytes(81250.0), closeTo(9.020562075079, 0.01));
     });
 
     test('Convert known Terabytes to Bits', () {
@@ -626,16 +2699,34 @@ void main() {
       expect(Terabytes.toKilobits(6.1e-5), closeTo(488000.0, 0.01));
     });
 
+    test('Convert known Terabytes to Kibibits', () {
+      expect(Terabytes.toKibibits(0.0009), closeTo(7031250.0, 0.01));
+      expect(Terabytes.toKibibits(1.23e-5), closeTo(96093.75, 0.01));
+      expect(Terabytes.toKibibits(0.0001), closeTo(781250.0, 0.01));
+    });
+
     test('Convert known Terabytes to Megabits', () {
       expect(Terabytes.toMegabits(0.005), closeTo(40000.0, 0.01));
       expect(Terabytes.toMegabits(0.000123), closeTo(984.0, 0.01));
       expect(Terabytes.toMegabits(0.00006), closeTo(480.0, 0.01));
     });
 
+    test('Convert known Terabytes to Mebibits', () {
+      expect(Terabytes.toMebibits(0.008), closeTo(61035.156, 0.01));
+      expect(Terabytes.toMebibits(2.0), closeTo(15258789.0625, 0.01));
+      expect(Terabytes.toMebibits(0.067), closeTo(511169.4335938, 0.01));
+    });
+
     test('Convert known Terabytes to Gigabits', () {
       expect(Terabytes.toGigabits(0.008), closeTo(64.0, 0.01));
-      expect(Terabytes.toGigabits(3e-7), closeTo(0.0024, 0.01));
+      expect(Terabytes.toGigabits(3.0e-7), closeTo(0.0024, 0.01));
       expect(Terabytes.toGigabits(0.00023), closeTo(1.84, 0.01));
+    });
+
+    test('Convert known Terabytes to Gibibits', () {
+      expect(Terabytes.toGibibits(3.3), closeTo(24586.91596985, 0.01));
+      expect(Terabytes.toGibibits(12.0), closeTo(89406.96716309, 0.01));
+      expect(Terabytes.toGibibits(2.5), closeTo(18626.45149231, 0.01));
     });
 
     test('Convert known Terabytes to Terabits', () {
@@ -644,16 +2735,52 @@ void main() {
       expect(Terabytes.toTerabits(800.0), closeTo(6400.0, 0.01));
     });
 
+    test('Convert known Terabytes to Tebibits', () {
+      expect(Terabytes.toTebibits(4.5), closeTo(32.74180926383, 0.01));
+      expect(Terabytes.toTebibits(3.3), closeTo(24.01066012681, 0.01));
+      expect(Terabytes.toTebibits(0.7), closeTo(5.093170329928, 0.01));
+    });
+
+    test('Convert known Terabytes to Petabits', () {
+      expect(Terabytes.toPetabits(1200.0), closeTo(9.6, 0.01));
+      expect(Terabytes.toPetabits(812.5), closeTo(6.5, 0.01));
+      expect(Terabytes.toPetabits(987.6), closeTo(7.9008, 0.01));
+    });
+
+    test('Convert known Terabytes to Pebibits', () {
+      expect(Terabytes.toPebibits(640.0), closeTo(4.547473508865, 0.01));
+      expect(Terabytes.toPebibits(1234.0), closeTo(8.76809735928, 0.01));
+      expect(Terabytes.toPebibits(199.9), closeTo(1.420374928784, 0.01));
+    });
+
+    test('Convert known Terabytes to Bytes', () {
+      expect(Terabytes.toBytes(7.13e-7), closeTo(713000.0, 0.01));
+      expect(Terabytes.toBytes(4.5e-7), closeTo(450000.0, 0.01));
+      expect(Terabytes.toBytes(2.5e-7), closeTo(250000.0, 0.01));
+    });
+
     test('Convert known Terabytes to Kilobytes', () {
       expect(Terabytes.toKilobytes(0.0009), closeTo(900000.0, 0.01));
       expect(Terabytes.toKilobytes(3.14e-7), closeTo(314.0, 0.01));
       expect(Terabytes.toKilobytes(0.00063), closeTo(630000.0, 0.01));
     });
 
+    test('Convert known Terabytes to Kibibytes', () {
+      expect(Terabytes.toKibibytes(0.0001999), closeTo(195214.84375, 0.01));
+      expect(Terabytes.toKibibytes(0.0001234), closeTo(120507.8125, 0.01));
+      expect(Terabytes.toKibibytes(0.000789), closeTo(770507.8125, 0.01));
+    });
+
     test('Convert known Terabytes to Megabytes', () {
       expect(Terabytes.toMegabytes(0.009), closeTo(9000.0, 0.01));
       expect(Terabytes.toMegabytes(0.234), closeTo(234000.0, 0.01));
-      expect(Terabytes.toMegabytes(2.0), closeTo(2e+6, 0.01));
+      expect(Terabytes.toMegabytes(2.0), closeTo(2.0e+6, 0.01));
+    });
+
+    test('Convert known Terabytes to Mebibytes', () {
+      expect(Terabytes.toMebibytes(0.25), closeTo(238418.5791016, 0.01));
+      expect(Terabytes.toMebibytes(0.11), closeTo(104904.1748047, 0.01));
+      expect(Terabytes.toMebibytes(0.909), closeTo(866889.9536133, 0.01));
     });
 
     test('Convert known Terabytes to Gigabytes', () {
@@ -662,16 +2789,28 @@ void main() {
       expect(Terabytes.toGigabytes(0.0123), closeTo(12.3, 0.01));
     });
 
-    test('Convert known Terabytes to Kibibits', () {
-      expect(Terabytes.toKibibits(0.0009), closeTo(7031250.0, 0.01));
-      expect(Terabytes.toKibibits(1.23e-5), closeTo(96093.75, 0.01));
-      expect(Terabytes.toKibibits(0.0001), closeTo(781250.0, 0.01));
+    test('Convert known Terabytes to Gibibytes', () {
+      expect(Terabytes.toGibibytes(123.4), closeTo(114925.2057076, 0.01));
+      expect(Terabytes.toGibibytes(98.76), closeTo(91977.41746902, 0.01));
+      expect(Terabytes.toGibibytes(8.1), closeTo(7543.712854385, 0.01));
     });
 
-    test('Convert known Terabytes to Mebibits', () {
-      expect(Terabytes.toMebibits(0.01), closeTo(76293.95, 0.01));
-      expect(Terabytes.toMebibits(0.008), closeTo(61035.156, 0.01));
-      expect(Terabytes.toMebibits(2.0), closeTo(15258789.0625, 0.01));
+    test('Convert known Terabytes to Tebibytes', () {
+      expect(Terabytes.toTebibytes(12.0), closeTo(10.91393642128, 0.01));
+      expect(Terabytes.toTebibytes(5.08), closeTo(4.620233085006, 0.01));
+      expect(Terabytes.toTebibytes(7.0), closeTo(6.36646291241, 0.01));
+    });
+
+    test('Convert known Terabytes to Petabytes', () {
+      expect(Terabytes.toPetabytes(9090.0), closeTo(9.09, 0.01));
+      expect(Terabytes.toPetabytes(2500.0), closeTo(2.5, 0.01));
+      expect(Terabytes.toPetabytes(3660.0), closeTo(3.66, 0.01));
+    });
+
+    test('Convert known Terabytes to Pebibytes', () {
+      expect(Terabytes.toPebibytes(4500.0), closeTo(3.996802888651, 0.01));
+      expect(Terabytes.toPebibytes(7130.0), closeTo(6.332712132462, 0.01));
+      expect(Terabytes.toPebibytes(5555.0), closeTo(4.933831121434, 0.01));
     });
   });
 }

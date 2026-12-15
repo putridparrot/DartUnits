@@ -9,6 +9,79 @@ import 'package:conversion_units/conversion_units.dart';
 
 void main() {
   group('Mass Tests', () {
+    test('Convert known Atomic Mass Units to Milligrams', () {
+      expect(AtomicMassUnits.toMilligrams(8.125e+20),
+          closeTo(1.349187993498, 0.01));
+      expect(
+          AtomicMassUnits.toMilligrams(7.13e+20), closeTo(1.18396435614, 0.01));
+      expect(
+          AtomicMassUnits.toMilligrams(2.5e+21), closeTo(4.1513476723, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Grams', () {
+      expect(AtomicMassUnits.toGrams(9.09e+23), closeTo(1.509430013648, 0.01));
+      expect(AtomicMassUnits.toGrams(2.5e+24), closeTo(4.1513476723, 0.01));
+      expect(AtomicMassUnits.toGrams(4.5e+24), closeTo(7.47242581014, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Kilograms', () {
+      expect(
+          AtomicMassUnits.toKilograms(7.0e+26), closeTo(1.162377348244, 0.01));
+      expect(
+          AtomicMassUnits.toKilograms(5.08e+27), closeTo(8.435538470114, 0.01));
+      expect(
+          AtomicMassUnits.toKilograms(1.1e+27), closeTo(1.826592975812, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Tonnes', () {
+      expect(AtomicMassUnits.toTonnes(3.3e+30), closeTo(5.479778927436, 0.01));
+      expect(AtomicMassUnits.toTonnes(7.0e+29), closeTo(1.162377348244, 0.01));
+      expect(AtomicMassUnits.toTonnes(3.66e+30), closeTo(6.077572992247, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Ounces', () {
+      expect(
+          AtomicMassUnits.toOunces(4.2195e+25), closeTo(2.471521150608, 0.01));
+      expect(
+          AtomicMassUnits.toOunces(5.555e+25), closeTo(3.253774141871, 0.01));
+      expect(AtomicMassUnits.toOunces(5.08e+25), closeTo(2.97554863019, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Pounds', () {
+      expect(AtomicMassUnits.toPounds(8.1e+26), closeTo(2.965298216602, 0.01));
+      expect(AtomicMassUnits.toPounds(3.66e+26), closeTo(1.339875490465, 0.01));
+      expect(AtomicMassUnits.toPounds(4.5e+26), closeTo(1.647387898112, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Stones', () {
+      expect(
+          AtomicMassUnits.toStones(1.999e+28), closeTo(5.227187949724, 0.01));
+      expect(AtomicMassUnits.toStones(5.08e+27), closeTo(1.328369924192, 0.01));
+      expect(AtomicMassUnits.toStones(2.5e+28), closeTo(6.537253563937, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Carats', () {
+      expect(AtomicMassUnits.toCarats(2.5e+23), closeTo(2.07567383615, 0.01));
+      expect(
+          AtomicMassUnits.toCarats(9.876e+23), closeTo(8.199741922327, 0.01));
+      expect(AtomicMassUnits.toCarats(1.2e+24), closeTo(9.96323441352, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to US Tons', () {
+      expect(AtomicMassUnits.toUSTons(7.13e+29), closeTo(1.305097301504, 0.01));
+      expect(AtomicMassUnits.toUSTons(2.5e+30), closeTo(4.576077494756, 0.01));
+      expect(AtomicMassUnits.toUSTons(3.33e+30), closeTo(6.095335223015, 0.01));
+    });
+
+    test('Convert known Atomic Mass Units to Imperial Tons', () {
+      expect(AtomicMassUnits.toImperialTons(9.876e+29),
+          closeTo(1.614047904936, 0.01));
+      expect(AtomicMassUnits.toImperialTons(9.09e+29),
+          closeTo(1.485590872405, 0.01));
+      expect(AtomicMassUnits.toImperialTons(5.555e+30),
+          closeTo(9.078610886918, 0.01));
+    });
+
     test('Convert known Carats to Milligrams', () {
       expect(Carats.toMilligrams(2.1), closeTo(420.0, 0.01));
       expect(Carats.toMilligrams(123.0), closeTo(24600.0, 0.01));
@@ -49,6 +122,25 @@ void main() {
       expect(Carats.toStones(9000.0), closeTo(0.2834515, 0.01));
       expect(Carats.toStones(123456.0), closeTo(3.88819843, 0.01));
       expect(Carats.toStones(80000.8), closeTo(2.519593906, 0.01));
+    });
+
+    test('Convert known Carats to US Tons', () {
+      expect(Carats.toUSTons(9.876e+6), closeTo(2.177285301338, 0.01));
+      expect(Carats.toUSTons(3.3e+7), closeTo(7.275254652101, 0.01));
+      expect(Carats.toUSTons(5.08e+6), closeTo(1.119948291899, 0.01));
+    });
+
+    test('Convert known Carats to Imperial Tons', () {
+      expect(Carats.toImperialTons(1.2e+7), closeTo(2.362095666267, 0.01));
+      expect(Carats.toImperialTons(5.08e+7), closeTo(9.999538320528, 0.01));
+      expect(Carats.toImperialTons(8.1e+6), closeTo(1.59441457473, 0.01));
+    });
+
+    test('Convert known Carats to Atomic Mass Units', () {
+      expect(
+          Carats.toAtomicMassUnits(4.2195e-18), closeTo(508208.458202, 0.01));
+      expect(Carats.toAtomicMassUnits(1.5e-18), closeTo(180664.22261, 0.01));
+      expect(Carats.toAtomicMassUnits(8.1e-18), closeTo(975586.8020941, 0.01));
     });
 
     test('Convert known Grams to Milligrams', () {
@@ -93,6 +185,88 @@ void main() {
       expect(Grams.toCarats(5000.0), closeTo(25000.0, 0.01));
     });
 
+    test('Convert known Grams to US Tons', () {
+      expect(Grams.toUSTons(7.89e+6), closeTo(8.697236243193, 0.01));
+      expect(Grams.toUSTons(1.5e+6), closeTo(1.653466966387, 0.01));
+      expect(Grams.toUSTons(4219500.0), closeTo(4.651202576445, 0.01));
+    });
+
+    test('Convert known Grams to Imperial Tons', () {
+      expect(Grams.toImperialTons(7.13e+6), closeTo(7.017392541867, 0.01));
+      expect(Grams.toImperialTons(1.234e+6), closeTo(1.214510855072, 0.01));
+      expect(Grams.toImperialTons(1.999e+6), closeTo(1.967428848695, 0.01));
+    });
+
+    test('Convert known Grams to Atomic Mass Units', () {
+      expect(Grams.toAtomicMassUnits(6.4e-19), closeTo(385417.0082347, 0.01));
+      expect(Grams.toAtomicMassUnits(3.33e-19), closeTo(200537.2870971, 0.01));
+      expect(Grams.toAtomicMassUnits(5.555e-19), closeTo(334529.9188662, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Milligrams', () {
+      expect(ImperialTons.toMilligrams(0.00017), closeTo(172727.974496, 0.01));
+      expect(ImperialTons.toMilligrams(0.00025), closeTo(254011.7272, 0.01));
+      expect(
+          ImperialTons.toMilligrams(0.000333), closeTo(338343.6206304, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Grams', () {
+      expect(ImperialTons.toGrams(0.64), closeTo(650270.021632, 0.01));
+      expect(ImperialTons.toGrams(0.713), closeTo(724441.4459744, 0.01));
+      expect(ImperialTons.toGrams(0.333), closeTo(338343.6206304, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Kilograms', () {
+      expect(ImperialTons.toKilograms(42.195), closeTo(42872.09931682, 0.01));
+      expect(ImperialTons.toKilograms(12.0), closeTo(12192.5629056, 0.01));
+      expect(ImperialTons.toKilograms(25.0), closeTo(25401.17272, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Tonnes', () {
+      expect(ImperialTons.toTonnes(90.9), closeTo(92.35866400992, 0.01));
+      expect(ImperialTons.toTonnes(36.6), closeTo(37.18731686208, 0.01));
+      expect(ImperialTons.toTonnes(2.5), closeTo(2.540117272, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Ounces', () {
+      expect(ImperialTons.toOunces(5.555), closeTo(199091.2, 0.01));
+      expect(ImperialTons.toOunces(9.09), closeTo(325785.6, 0.01));
+      expect(ImperialTons.toOunces(2.5), closeTo(89600.0, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Pounds', () {
+      expect(ImperialTons.toPounds(6.7), closeTo(15008.0, 0.01));
+      expect(ImperialTons.toPounds(36.6), closeTo(81984.0, 0.01));
+      expect(ImperialTons.toPounds(123.4), closeTo(276416.0, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Stones', () {
+      expect(ImperialTons.toStones(333.0), closeTo(53280.0, 0.01));
+      expect(ImperialTons.toStones(98.76), closeTo(15801.6, 0.01));
+      expect(ImperialTons.toStones(2.5), closeTo(400.0, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Carats', () {
+      expect(ImperialTons.toCarats(0.045), closeTo(228610.55448, 0.01));
+      expect(ImperialTons.toCarats(0.033), closeTo(167647.739952, 0.01));
+      expect(ImperialTons.toCarats(0.0713), closeTo(362220.7229872, 0.01));
+    });
+
+    test('Convert known Imperial Tons to US Tons', () {
+      expect(ImperialTons.toUSTons(123.4), closeTo(138.208, 0.01));
+      expect(ImperialTons.toUSTons(2.5), closeTo(2.8, 0.01));
+      expect(ImperialTons.toUSTons(1.1), closeTo(1.232, 0.01));
+    });
+
+    test('Convert known Imperial Tons to Atomic Mass Units', () {
+      expect(ImperialTons.toAtomicMassUnits(8.1e-25),
+          closeTo(495620.9772669, 0.01));
+      expect(ImperialTons.toAtomicMassUnits(6.7e-25),
+          closeTo(409958.0923072, 0.01));
+      expect(ImperialTons.toAtomicMassUnits(3.33e-25),
+          closeTo(203755.2906542, 0.01));
+    });
+
     test('Convert known Kilograms to Milligrams', () {
       expect(Kilograms.toMilligrams(0.9), closeTo(900000.0, 0.01));
       expect(Kilograms.toMilligrams(0.56), closeTo(560000.0, 0.01));
@@ -133,6 +307,27 @@ void main() {
       expect(Kilograms.toCarats(0.1), closeTo(500.0, 0.01));
       expect(Kilograms.toCarats(0.08), closeTo(400.0, 0.01));
       expect(Kilograms.toCarats(2.0), closeTo(10000.0, 0.01));
+    });
+
+    test('Convert known Kilograms to US Tons', () {
+      expect(Kilograms.toUSTons(1700.0), closeTo(1.873929228571, 0.01));
+      expect(Kilograms.toUSTons(6700.0), closeTo(7.385485783193, 0.01));
+      expect(Kilograms.toUSTons(8125.0), closeTo(8.956279401261, 0.01));
+    });
+
+    test('Convert known Kilograms to Imperial Tons', () {
+      expect(Kilograms.toImperialTons(4219.5), closeTo(4.152859443255, 0.01));
+      expect(Kilograms.toImperialTons(1700.0), closeTo(1.673151096939, 0.01));
+      expect(Kilograms.toImperialTons(1999.0), closeTo(1.967428848695, 0.01));
+    });
+
+    test('Convert known Kilograms to Atomic Mass Units', () {
+      expect(
+          Kilograms.toAtomicMassUnits(6.7e-22), closeTo(403483.4304957, 0.01));
+      expect(
+          Kilograms.toAtomicMassUnits(1.5e-21), closeTo(903321.1130501, 0.01));
+      expect(Kilograms.toAtomicMassUnits(9.876e-22),
+          closeTo(594746.6208322, 0.01));
     });
 
     test('Convert known Milligrams to Grams', () {
@@ -177,6 +372,27 @@ void main() {
       expect(Milligrams.toCarats(9090.0), closeTo(45.45, 0.01));
     });
 
+    test('Convert known Milligrams to US Tons', () {
+      expect(Milligrams.toUSTons(1.2e+9), closeTo(1.322773573109, 0.01));
+      expect(Milligrams.toUSTons(7.0e+9), closeTo(7.716179176471, 0.01));
+      expect(Milligrams.toUSTons(5.555e+9), closeTo(6.123339332185, 0.01));
+    });
+
+    test('Convert known Milligrams to Imperial Tons', () {
+      expect(Milligrams.toImperialTons(6.7e+9), closeTo(6.594183734994, 0.01));
+      expect(Milligrams.toImperialTons(5.08e+9), closeTo(4.999769160264, 0.01));
+      expect(Milligrams.toImperialTons(1.5e+9), closeTo(1.476309791417, 0.01));
+    });
+
+    test('Convert known Milligrams to Atomic Mass Units', () {
+      expect(Milligrams.toAtomicMassUnits(1.999e-16),
+          closeTo(120382.5936658, 0.01));
+      expect(Milligrams.toAtomicMassUnits(3.33e-16),
+          closeTo(200537.2870971, 0.01));
+      expect(Milligrams.toAtomicMassUnits(9.09e-16),
+          closeTo(547412.5945084, 0.01));
+    });
+
     test('Convert known Ounces to Milligrams', () {
       expect(Ounces.toMilligrams(0.2), closeTo(5669.9, 0.01));
       expect(Ounces.toMilligrams(12.0), closeTo(340194.2772, 0.01));
@@ -217,6 +433,25 @@ void main() {
       expect(Ounces.toCarats(0.0012), closeTo(0.170097139, 0.01));
       expect(Ounces.toCarats(4.0), closeTo(566.99, 0.01));
       expect(Ounces.toCarats(1.4), closeTo(198.447, 0.01));
+    });
+
+    test('Convert known Ounces to US Tons', () {
+      expect(Ounces.toUSTons(67000.0), closeTo(2.09375, 0.01));
+      expect(Ounces.toUSTons(78900.0), closeTo(2.465625, 0.01));
+      expect(Ounces.toUSTons(123400.0), closeTo(3.85625, 0.01));
+    });
+
+    test('Convert known Ounces to Imperial Tons', () {
+      expect(Ounces.toImperialTons(98760.0), closeTo(2.755580357143, 0.01));
+      expect(Ounces.toImperialTons(67000.0), closeTo(1.869419642857, 0.01));
+      expect(Ounces.toImperialTons(81250.0), closeTo(2.267020089286, 0.01));
+    });
+
+    test('Convert known Ounces to Atomic Mass Units', () {
+      expect(
+          Ounces.toAtomicMassUnits(8.125e-21), closeTo(138713.9150785, 0.01));
+      expect(Ounces.toAtomicMassUnits(7.89e-21), closeTo(134701.8818423, 0.01));
+      expect(Ounces.toAtomicMassUnits(4.5e-20), closeTo(768261.6835114, 0.01));
     });
 
     test('Convert known Pounds to Milligrams', () {
@@ -261,6 +496,25 @@ void main() {
       expect(Pounds.toCarats(0.9), closeTo(2041.17, 0.01));
     });
 
+    test('Convert known Pounds to US Tons', () {
+      expect(Pounds.toUSTons(7130.0), closeTo(3.565, 0.01));
+      expect(Pounds.toUSTons(4219.5), closeTo(2.10975, 0.01));
+      expect(Pounds.toUSTons(3300.0), closeTo(1.65, 0.01));
+    });
+
+    test('Convert known Pounds to Imperial Tons', () {
+      expect(Pounds.toImperialTons(2500.0), closeTo(1.116071428571, 0.01));
+      expect(Pounds.toImperialTons(19990.0), closeTo(8.924107142857, 0.01));
+      expect(Pounds.toImperialTons(9876.0), closeTo(4.408928571429, 0.01));
+    });
+
+    test('Convert known Pounds to Atomic Mass Units', () {
+      expect(Pounds.toAtomicMassUnits(2.5e-21), closeTo(682899.2742324, 0.01));
+      expect(
+          Pounds.toAtomicMassUnits(4.2195e-22), closeTo(115259.7395049, 0.01));
+      expect(Pounds.toAtomicMassUnits(1.5e-21), closeTo(409739.5645394, 0.01));
+    });
+
     test('Convert known Stones to Milligrams', () {
       expect(Stones.toMilligrams(0.009), closeTo(57152.63861, 0.01));
       expect(Stones.toMilligrams(0.002), closeTo(12700.586, 0.01));
@@ -303,6 +557,25 @@ void main() {
       expect(Stones.toCarats(2.1), closeTo(66677.25, 0.01));
     });
 
+    test('Convert known Stones to US Tons', () {
+      expect(Stones.toUSTons(1200.0), closeTo(8.4, 0.01));
+      expect(Stones.toUSTons(330.0), closeTo(2.31, 0.01));
+      expect(Stones.toUSTons(150.0), closeTo(1.05, 0.01));
+    });
+
+    test('Convert known Stones to Imperial Tons', () {
+      expect(Stones.toImperialTons(1500.0), closeTo(9.375, 0.01));
+      expect(Stones.toImperialTons(250.0), closeTo(1.5625, 0.01));
+      expect(Stones.toImperialTons(713.0), closeTo(4.45625, 0.01));
+    });
+
+    test('Convert known Stones to Atomic Mass Units', () {
+      expect(Stones.toAtomicMassUnits(1.7e-22), closeTo(650120.1090692, 0.01));
+      expect(Stones.toAtomicMassUnits(6.7e-23), closeTo(256223.807692, 0.01));
+      expect(
+          Stones.toAtomicMassUnits(5.555e-23), closeTo(212436.3062282, 0.01));
+    });
+
     test('Convert known Tonnes to Milligrams', () {
       expect(Tonnes.toMilligrams(0.009), closeTo(9000000.0, 0.01));
       expect(Tonnes.toMilligrams(0.00081), closeTo(810000.0, 0.01));
@@ -343,6 +616,84 @@ void main() {
       expect(Tonnes.toCarats(0.003), closeTo(15000.0, 0.01));
       expect(Tonnes.toCarats(0.09), closeTo(450000.0, 0.01));
       expect(Tonnes.toCarats(0.0012), closeTo(6000.0, 0.01));
+    });
+
+    test('Convert known Tonnes to US Tons', () {
+      expect(Tonnes.toUSTons(71.3), closeTo(78.59479646891, 0.01));
+      expect(Tonnes.toUSTons(19.99), closeTo(22.03520310538, 0.01));
+      expect(Tonnes.toUSTons(123.4), closeTo(136.0252157681, 0.01));
+    });
+
+    test('Convert known Tonnes to Imperial Tons', () {
+      expect(Tonnes.toImperialTons(42.195), closeTo(41.52859443255, 0.01));
+      expect(Tonnes.toImperialTons(55.55), closeTo(54.67267260879, 0.01));
+      expect(Tonnes.toImperialTons(12.0), closeTo(11.81047833133, 0.01));
+    });
+
+    test('Convert known Tonnes to Atomic Mass Units', () {
+      expect(Tonnes.toAtomicMassUnits(5.08e-25), closeTo(305924.7502863, 0.01));
+      expect(Tonnes.toAtomicMassUnits(3.3e-25), closeTo(198730.644871, 0.01));
+      expect(Tonnes.toAtomicMassUnits(7.0e-25), closeTo(421549.8527567, 0.01));
+    });
+
+    test('Convert known US Tons to Milligrams', () {
+      expect(USTons.toMilligrams(0.0008125), closeTo(737087.60125, 0.01));
+      expect(USTons.toMilligrams(0.0007), closeTo(635029.318, 0.01));
+      expect(USTons.toMilligrams(0.00012), closeTo(108862.1688, 0.01));
+    });
+
+    test('Convert known US Tons to Grams', () {
+      expect(USTons.toGrams(0.7), closeTo(635029.318, 0.01));
+      expect(USTons.toGrams(0.42195), closeTo(382786.601043, 0.01));
+      expect(USTons.toGrams(0.366), closeTo(332029.61484, 0.01));
+    });
+
+    test('Convert known US Tons to Kilograms', () {
+      expect(USTons.toKilograms(2.5), closeTo(2267.96185, 0.01));
+      expect(USTons.toKilograms(25.0), closeTo(22679.6185, 0.01));
+      expect(USTons.toKilograms(7.89), closeTo(7157.6875986, 0.01));
+    });
+
+    test('Convert known US Tons to Tonnes', () {
+      expect(USTons.toTonnes(6.7), closeTo(6.078137758, 0.01));
+      expect(USTons.toTonnes(36.6), closeTo(33.202961484, 0.01));
+      expect(USTons.toTonnes(19.99), closeTo(18.1346229526, 0.01));
+    });
+
+    test('Convert known US Tons to Ounces', () {
+      expect(USTons.toOunces(12.0), closeTo(384000.0, 0.01));
+      expect(USTons.toOunces(15.0), closeTo(480000.0, 0.01));
+      expect(USTons.toOunces(8.1), closeTo(259200.0, 0.01));
+    });
+
+    test('Convert known US Tons to Pounds', () {
+      expect(USTons.toPounds(6.7), closeTo(13400.0, 0.01));
+      expect(USTons.toPounds(36.6), closeTo(73200.0, 0.01));
+      expect(USTons.toPounds(71.3), closeTo(142600.0, 0.01));
+    });
+
+    test('Convert known US Tons to Stones', () {
+      expect(USTons.toStones(8.1), closeTo(1157.142857143, 0.01));
+      expect(USTons.toStones(0.7), closeTo(100.0, 0.01));
+      expect(USTons.toStones(19.99), closeTo(2855.714285714, 0.01));
+    });
+
+    test('Convert known US Tons to Carats', () {
+      expect(USTons.toCarats(0.15), closeTo(680388.555, 0.01));
+      expect(USTons.toCarats(0.1999), closeTo(906731.14763, 0.01));
+      expect(USTons.toCarats(0.0508), closeTo(230424.92396, 0.01));
+    });
+
+    test('Convert known US Tons to Imperial Tons', () {
+      expect(USTons.toImperialTons(6.7), closeTo(5.982142857143, 0.01));
+      expect(USTons.toImperialTons(812.5), closeTo(725.4464285714, 0.01));
+      expect(USTons.toImperialTons(55.55), closeTo(49.59821428571, 0.01));
+    });
+
+    test('Convert known US Tons to Atomic Mass Units', () {
+      expect(USTons.toAtomicMassUnits(1.1e-24), closeTo(600951.3613245, 0.01));
+      expect(USTons.toAtomicMassUnits(4.5e-25), closeTo(245843.7387237, 0.01));
+      expect(USTons.toAtomicMassUnits(2.5e-25), closeTo(136579.8548465, 0.01));
     });
   });
 }

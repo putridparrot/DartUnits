@@ -27,6 +27,18 @@ void main() {
       expect(Dynes.toKilogramforce(987654321.0), closeTo(1007.12712394, 0.01));
     });
 
+    test('Convert known Dynes to Pounds Force', () {
+      expect(Dynes.toPoundsForce(812500.0), closeTo(1.826572662685, 0.01));
+      expect(Dynes.toPoundsForce(4219500.0), closeTo(9.485813354092, 0.01));
+      expect(Dynes.toPoundsForce(1.1e+6), closeTo(2.472898374097, 0.01));
+    });
+
+    test('Convert known Dynes to Kilonewtons', () {
+      expect(Dynes.toKilonewtons(6.7e+8), closeTo(6.7, 0.01));
+      expect(Dynes.toKilonewtons(1.234e+8), closeTo(1.234, 0.01));
+      expect(Dynes.toKilonewtons(3.66e+8), closeTo(3.66, 0.01));
+    });
+
     test('Convert known Kilogram-force to Newtons', () {
       expect(Kilogramforce.toNewtons(16.0), closeTo(156.906, 0.01));
       expect(Kilogramforce.toNewtons(9.3), closeTo(91.2018, 0.01));
@@ -43,6 +55,48 @@ void main() {
       expect(Kilogramforce.toPoundals(2.0), closeTo(141.863, 0.01));
       expect(Kilogramforce.toPoundals(8.4), closeTo(595.826, 0.01));
       expect(Kilogramforce.toPoundals(0.9), closeTo(63.8385, 0.01));
+    });
+
+    test('Convert known Kilogram-force to Pounds Force', () {
+      expect(Kilogramforce.toPoundsForce(150.0), closeTo(330.6933932773, 0.01));
+      expect(Kilogramforce.toPoundsForce(3.3), closeTo(7.275254652101, 0.01));
+      expect(Kilogramforce.toPoundsForce(71.3), closeTo(157.1895929378, 0.01));
+    });
+
+    test('Convert known Kilogram-force to Kilonewtons', () {
+      expect(Kilogramforce.toKilonewtons(366.0), closeTo(3.5892339, 0.01));
+      expect(Kilogramforce.toKilonewtons(987.6), closeTo(9.68504754, 0.01));
+      expect(Kilogramforce.toKilonewtons(713.0), closeTo(6.99214145, 0.01));
+    });
+
+    test('Convert known Kilonewtons to Newtons', () {
+      expect(Kilonewtons.toNewtons(25.0), closeTo(25000.0, 0.01));
+      expect(Kilonewtons.toNewtons(12.0), closeTo(12000.0, 0.01));
+      expect(Kilonewtons.toNewtons(150.0), closeTo(150000.0, 0.01));
+    });
+
+    test('Convert known Kilonewtons to Dynes', () {
+      expect(Kilonewtons.toDynes(0.001234), closeTo(123400.0, 0.01));
+      expect(Kilonewtons.toDynes(0.00713), closeTo(713000.0, 0.01));
+      expect(Kilonewtons.toDynes(0.0025), closeTo(250000.0, 0.01));
+    });
+
+    test('Convert known Kilonewtons to Poundals', () {
+      expect(Kilonewtons.toPoundals(1.1), closeTo(7956.315236331, 0.01));
+      expect(Kilonewtons.toPoundals(123.4), closeTo(892553.9092393, 0.01));
+      expect(Kilonewtons.toPoundals(7.89), closeTo(57068.47928605, 0.01));
+    });
+
+    test('Convert known Kilonewtons to Kilogram-force', () {
+      expect(Kilonewtons.toKilogramforce(6.7), closeTo(683.2098626952, 0.01));
+      expect(Kilonewtons.toKilogramforce(64.0), closeTo(6526.183763059, 0.01));
+      expect(Kilonewtons.toKilogramforce(4.5), closeTo(458.8722958401, 0.01));
+    });
+
+    test('Convert known Kilonewtons to Pounds Force', () {
+      expect(Kilonewtons.toPoundsForce(55.55), closeTo(12488.13678919, 0.01));
+      expect(Kilonewtons.toPoundsForce(2.5), closeTo(562.0223577493, 0.01));
+      expect(Kilonewtons.toPoundsForce(123.4), closeTo(27741.4235785, 0.01));
     });
 
     test('Convert known Newtons to Dynes', () {
@@ -63,6 +117,18 @@ void main() {
       expect(Newtons.toKilogramforce(6.9), closeTo(0.703604, 0.01));
     });
 
+    test('Convert known Newtons to Pounds Force', () {
+      expect(Newtons.toPoundsForce(17.0), closeTo(3.821752032695, 0.01));
+      expect(Newtons.toPoundsForce(8.1), closeTo(1.820952439108, 0.01));
+      expect(Newtons.toPoundsForce(33.0), closeTo(7.41869512229, 0.01));
+    });
+
+    test('Convert known Newtons to Kilonewtons', () {
+      expect(Newtons.toKilonewtons(1200.0), closeTo(1.2, 0.01));
+      expect(Newtons.toKilonewtons(4219.5), closeTo(4.2195, 0.01));
+      expect(Newtons.toKilonewtons(5080.0), closeTo(5.08, 0.01));
+    });
+
     test('Convert known Poundals to Newtons', () {
       expect(Poundals.toNewtons(800.0), closeTo(110.604, 0.01));
       expect(Poundals.toNewtons(8.2), closeTo(1.13369, 0.01));
@@ -79,6 +145,48 @@ void main() {
       expect(Poundals.toKilogramforce(34.0), closeTo(0.479335, 0.01));
       expect(Poundals.toKilogramforce(101.1), closeTo(1.4253161, 0.01));
       expect(Poundals.toKilogramforce(9.5), closeTo(0.133932, 0.01));
+    });
+
+    test('Convert known Poundals to Pounds Force', () {
+      expect(Poundals.toPoundsForce(36.6), closeTo(1.137562776279, 0.01));
+      expect(Poundals.toPoundsForce(110.0), closeTo(3.418904518872, 0.01));
+      expect(Poundals.toPoundsForce(45.0), closeTo(1.398642757721, 0.01));
+    });
+
+    test('Convert known Poundals to Kilonewtons', () {
+      expect(Poundals.toKilonewtons(11000.0), closeTo(1.520804498136, 0.01));
+      expect(Poundals.toKilonewtons(50800.0), closeTo(7.023351682301, 0.01));
+      expect(Poundals.toKilonewtons(64000.0), closeTo(8.848317080064, 0.01));
+    });
+
+    test('Convert known Pounds Force to Newtons', () {
+      expect(PoundsForce.toNewtons(42.195), closeTo(187.6927110559, 0.01));
+      expect(PoundsForce.toNewtons(6.7), closeTo(29.80308482225, 0.01));
+      expect(PoundsForce.toNewtons(90.9), closeTo(404.3433448272, 0.01));
+    });
+
+    test('Convert known Pounds Force to Dynes', () {
+      expect(PoundsForce.toDynes(0.45), closeTo(200169.9726867, 0.01));
+      expect(PoundsForce.toDynes(0.9876), closeTo(439306.3667231, 0.01));
+      expect(PoundsForce.toDynes(1.7), closeTo(756197.6745943, 0.01));
+    });
+
+    test('Convert known Pounds Force to Poundals', () {
+      expect(PoundsForce.toPoundals(333.0), closeTo(10713.95816929, 0.01));
+      expect(PoundsForce.toPoundals(42.195), closeTo(1357.583978839, 0.01));
+      expect(PoundsForce.toPoundals(36.6), closeTo(1177.570177165, 0.01));
+    });
+
+    test('Convert known Pounds Force to Kilogram-force', () {
+      expect(PoundsForce.toKilogramforce(3.3), closeTo(1.496854821, 0.01));
+      expect(PoundsForce.toKilogramforce(36.6), closeTo(16.601480742, 0.01));
+      expect(PoundsForce.toKilogramforce(7.89), closeTo(3.5788437993, 0.01));
+    });
+
+    test('Convert known Pounds Force to Kilonewtons', () {
+      expect(PoundsForce.toKilonewtons(713.0), closeTo(3.171582011681, 0.01));
+      expect(PoundsForce.toKilonewtons(1200.0), closeTo(5.337865938313, 0.01));
+      expect(PoundsForce.toKilonewtons(812.5), closeTo(3.614180062399, 0.01));
     });
   });
 }

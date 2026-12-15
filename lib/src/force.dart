@@ -16,6 +16,12 @@ class Dynes {
 
   /// Converts the supplied Dynes value to Kilogram-force
   static double toKilogramforce(double value) => value / 980665.0;
+
+  /// Converts the supplied Dynes value to Pounds Force
+  static double toPoundsForce(double value) => value / 444822.16152605;
+
+  /// Converts the supplied Dynes value to Kilonewtons
+  static double toKilonewtons(double value) => value / 1.0e+8;
 }
 
 /// Kilogram-force conversion functions
@@ -30,6 +36,32 @@ class Kilogramforce {
 
   /// Converts the supplied Kilogram-force value to Poundals
   static double toPoundals(double value) => value * 70.93163528397;
+
+  /// Converts the supplied Kilogram-force value to Pounds Force
+  static double toPoundsForce(double value) => value / 0.45359237;
+
+  /// Converts the supplied Kilogram-force value to Kilonewtons
+  static double toKilonewtons(double value) => value * 0.00980665;
+}
+
+/// Kilonewtons conversion functions
+class Kilonewtons {
+  Kilonewtons._() {}
+
+  /// Converts the supplied Kilonewtons value to Newtons
+  static double toNewtons(double value) => value * 1000.0;
+
+  /// Converts the supplied Kilonewtons value to Dynes
+  static double toDynes(double value) => value * 1.0e+8;
+
+  /// Converts the supplied Kilonewtons value to Poundals
+  static double toPoundals(double value) => value / 0.000138254954376;
+
+  /// Converts the supplied Kilonewtons value to Kilogram-force
+  static double toKilogramforce(double value) => value / 0.00980665;
+
+  /// Converts the supplied Kilonewtons value to Pounds Force
+  static double toPoundsForce(double value) => value / 0.0044482216152605;
 }
 
 /// Newtons conversion functions
@@ -44,6 +76,12 @@ class Newtons {
 
   /// Converts the supplied Newtons value to Kilogram-force
   static double toKilogramforce(double value) => value / 9.80665;
+
+  /// Converts the supplied Newtons value to Pounds Force
+  static double toPoundsForce(double value) => value / 4.4482216152605;
+
+  /// Converts the supplied Newtons value to Kilonewtons
+  static double toKilonewtons(double value) => value / 1000.0;
 }
 
 /// Poundals conversion functions
@@ -58,4 +96,30 @@ class Poundals {
 
   /// Converts the supplied Poundals value to Kilogram-force
   static double toKilogramforce(double value) => value / 70.93163528397;
+
+  /// Converts the supplied Poundals value to Pounds Force
+  static double toPoundsForce(double value) => value / 32.174048556430446;
+
+  /// Converts the supplied Poundals value to Kilonewtons
+  static double toKilonewtons(double value) => value * 0.000138254954376;
+}
+
+/// Pounds Force conversion functions
+class PoundsForce {
+  PoundsForce._() {}
+
+  /// Converts the supplied Pounds Force value to Newtons
+  static double toNewtons(double value) => value * 4.4482216152605;
+
+  /// Converts the supplied Pounds Force value to Dynes
+  static double toDynes(double value) => value * 444822.16152605;
+
+  /// Converts the supplied Pounds Force value to Poundals
+  static double toPoundals(double value) => value * 32.174048556430446;
+
+  /// Converts the supplied Pounds Force value to Kilogram-force
+  static double toKilogramforce(double value) => value * 0.45359237;
+
+  /// Converts the supplied Pounds Force value to Kilonewtons
+  static double toKilonewtons(double value) => value * 0.0044482216152605;
 }

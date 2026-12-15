@@ -66,7 +66,7 @@ class Calories {
   static double toFootPounds(double value) => value * 3.08596;
 
   /// Converts the supplied Calories value to Electronvolts
-  static double toElectronvolts(double value) => value * 2.6131936951817e+19;
+  static double toElectronvolts(double value) => value * 2.6114473967543831e+19;
 }
 
 /// Electronvolts conversion functions
@@ -77,8 +77,7 @@ class Electronvolts {
   static double toKilojoules(double value) => value / 6241509744511500156928.00;
 
   /// Converts the supplied Electronvolts value to Kilocalories
-  static double toKilocalories(double value) =>
-      value / 26131952998320305078272.00;
+  static double toKilocalories(double value) => value / 2.6114473967543831e+22;
 
   /// Converts the supplied Electronvolts value to Joules
   static double toJoules(double value) => value / 6241509343300000000.0;
@@ -87,10 +86,10 @@ class Electronvolts {
   static double toBtu(double value) => value / 6585141385224143241216.0;
 
   /// Converts the supplied Electronvolts value to Calories
-  static double toCalories(double value) => value / 2.6131936951817e+19;
+  static double toCalories(double value) => value / 2.6114473967543831e+19;
 
   /// Converts the supplied Electronvolts value to US Therms
-  static double toUSTherms(double value) => value / 6.5835660010911e+26;
+  static double toUSTherms(double value) => value / 6.5835687377775102e+26;
 
   /// Converts the supplied Electronvolts value to Watt Hours
   static double toWattHours(double value) => value / 2.2469422907138e+22;
@@ -122,7 +121,7 @@ class FootPounds {
   static double toCalories(double value) => value / 3.08596;
 
   /// Converts the supplied Foot Pounds value to US Therms
-  static double toUSTherms(double value) => value / 77816937.099186;
+  static double toUSTherms(double value) => value / 77798350.530625661;
 
   /// Converts the supplied Foot Pounds value to Watt Hours
   static double toWattHours(double value) => value / 2655.22;
@@ -195,8 +194,7 @@ class Kilocalories {
   static double toFootPounds(double value) => value * 3085.96;
 
   /// Converts the supplied Kilocalories value to Electronvolts
-  static double toElectronvolts(double value) =>
-      value * 26131952998320305078272.00;
+  static double toElectronvolts(double value) => value * 2.6114473967543831e+22;
 }
 
 /// Kilojoules conversion functions
@@ -216,7 +214,7 @@ class Kilojoules {
   static double toCalories(double value) => value * 239.0057;
 
   /// Converts the supplied Kilojoules value to US Therms
-  static double toUSTherms(double value) => value / 105480.04;
+  static double toUSTherms(double value) => value / 105480.4;
 
   /// Converts the supplied Kilojoules value to Watt Hours
   static double toWattHours(double value) => value / 3.6;
@@ -269,7 +267,7 @@ class USTherms {
   USTherms._() {}
 
   /// Converts the supplied US Therms value to Kilojoules
-  static double toKilojoules(double value) => value * 105480.04;
+  static double toKilojoules(double value) => value * 105480.4;
 
   /// Converts the supplied US Therms value to Kilocalories
   static double toKilocalories(double value) => value * 25210.44007218;
@@ -290,10 +288,10 @@ class USTherms {
   static double toKilowattHours(double value) => value * 29.3001;
 
   /// Converts the supplied US Therms value to Foot Pounds
-  static double toFootPounds(double value) => value * 77816937.099186;
+  static double toFootPounds(double value) => value * 77798350.530625661;
 
   /// Converts the supplied US Therms value to Electronvolts
-  static double toElectronvolts(double value) => value * 6.5835660010911e+26;
+  static double toElectronvolts(double value) => value * 6.5835687377775102e+26;
 }
 
 /// Watt Hours conversion functions

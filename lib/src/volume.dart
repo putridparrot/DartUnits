@@ -54,7 +54,7 @@ class CubicFeet {
   static double toUSFluidOunces(double value) => value * 957.506;
 
   /// Converts the supplied Cubic Feet value to US Cups
-  static double toUSCups(double value) => value * 117.987;
+  static double toUSCups(double value) => value * 119.68831168831169;
 
   /// Converts the supplied Cubic Feet value to Cubic Metres
   static double toCubicMetres(double value) => value / 35.3147;
@@ -116,7 +116,7 @@ class CubicInches {
   static double toUSFluidOunces(double value) => value / 1.80469;
 
   /// Converts the supplied Cubic Inches value to US Cups
-  static double toUSCups(double value) => value / 14.6457;
+  static double toUSCups(double value) => value / 14.4375;
 
   /// Converts the supplied Cubic Inches value to Cubic Metres
   static double toCubicMetres(double value) => value / 61023.7;
@@ -178,7 +178,7 @@ class CubicMetres {
   static double toUSFluidOunces(double value) => value * 33814.0;
 
   /// Converts the supplied Cubic Metres value to US Cups
-  static double toUSCups(double value) => value * 4166.67;
+  static double toUSCups(double value) => value / 0.0002365882365;
 
   /// Converts the supplied Cubic Metres value to Cubic Feet
   static double toCubicFeet(double value) => value * 35.3147;
@@ -555,7 +555,7 @@ class OilBarrels {
   static double toUSFluidOunces(double value) => value * 5376.0;
 
   /// Converts the supplied Oil Barrels value to US Cups
-  static double toUSCups(double value) => value * 662.447;
+  static double toUSCups(double value) => value * 672.0;
 
   /// Converts the supplied Oil Barrels value to Cubic Metres
   static double toCubicMetres(double value) => value / 6.28981;
@@ -869,16 +869,16 @@ class USCups {
   static double toUSFluidOunces(double value) => value * 8.0;
 
   /// Converts the supplied US Cups value to Cubic Metres
-  static double toCubicMetres(double value) => value / 4166.67;
+  static double toCubicMetres(double value) => value * 0.0002365882365;
 
   /// Converts the supplied US Cups value to Cubic Feet
-  static double toCubicFeet(double value) => value / 117.987;
+  static double toCubicFeet(double value) => value / 119.68831168831169;
 
   /// Converts the supplied US Cups value to Cubic Inches
-  static double toCubicInches(double value) => value * 14.6457;
+  static double toCubicInches(double value) => value * 14.4375;
 
   /// Converts the supplied US Cups value to Oil Barrels
-  static double toOilBarrels(double value) => value / 662.447;
+  static double toOilBarrels(double value) => value / 672.0;
 }
 
 /// US Fluid Ounces conversion functions

@@ -33,6 +33,40 @@ void main() {
       expect(Atmospheres.toPsi(1.2), closeTo(17.6351, 0.01));
     });
 
+    test('Convert known Atmospheres to Kilopascals', () {
+      expect(Atmospheres.toKilopascals(25.0), closeTo(2533.125, 0.01));
+      expect(Atmospheres.toKilopascals(1.1), closeTo(111.4575, 0.01));
+      expect(Atmospheres.toKilopascals(12.0), closeTo(1215.9, 0.01));
+    });
+
+    test('Convert known Atmospheres to Hectopascals', () {
+      expect(Atmospheres.toHectopascals(4.5), closeTo(4559.625, 0.01));
+      expect(Atmospheres.toHectopascals(812.5), closeTo(823265.625, 0.01));
+      expect(Atmospheres.toHectopascals(2.5), closeTo(2533.125, 0.01));
+    });
+
+    test('Convert known Atmospheres to Megapascals', () {
+      expect(Atmospheres.toMegapascals(17.0), closeTo(1.722525, 0.01));
+      expect(Atmospheres.toMegapascals(36.6), closeTo(3.708495, 0.01));
+      expect(Atmospheres.toMegapascals(25.0), closeTo(2.533125, 0.01));
+    });
+
+    test('Convert known Atmospheres to Millimetres Of Mercury', () {
+      expect(Atmospheres.toMillimetresOfMercury(7.89),
+          closeTo(5996.399145715, 0.01));
+      expect(Atmospheres.toMillimetresOfMercury(17.0),
+          closeTo(12919.99815934, 0.01));
+      expect(Atmospheres.toMillimetresOfMercury(812.5),
+          closeTo(617499.9120271, 0.01));
+    });
+
+    test('Convert known Atmospheres to Inches Of Mercury', () {
+      expect(Atmospheres.toInchesOfMercury(6.7), closeTo(200.4724123843, 0.01));
+      expect(
+          Atmospheres.toInchesOfMercury(71.3), closeTo(2133.385522836, 0.01));
+      expect(Atmospheres.toInchesOfMercury(1.1), closeTo(32.91338113772, 0.01));
+    });
+
     test('Convert known Bars to Atmospheres', () {
       expect(Bars.toAtmospheres(800.0), closeTo(789.539, 0.01));
       expect(Bars.toAtmospheres(123.0), closeTo(121.392, 0.01));
@@ -55,6 +89,357 @@ void main() {
       expect(Bars.toPsi(8.1), closeTo(117.481, 0.01));
       expect(Bars.toPsi(1001.0), closeTo(14518.29290, 0.01));
       expect(Bars.toPsi(6.0), closeTo(87.0226, 0.01));
+    });
+
+    test('Convert known Bars to Kilopascals', () {
+      expect(Bars.toKilopascals(36.6), closeTo(3660.0, 0.01));
+      expect(Bars.toKilopascals(5.08), closeTo(508.0, 0.01));
+      expect(Bars.toKilopascals(6.7), closeTo(670.0, 0.01));
+    });
+
+    test('Convert known Bars to Hectopascals', () {
+      expect(Bars.toHectopascals(55.55), closeTo(55550.0, 0.01));
+      expect(Bars.toHectopascals(6.7), closeTo(6700.0, 0.01));
+      expect(Bars.toHectopascals(98.76), closeTo(98760.0, 0.01));
+    });
+
+    test('Convert known Bars to Megapascals', () {
+      expect(Bars.toMegapascals(19.99), closeTo(1.999, 0.01));
+      expect(Bars.toMegapascals(70.0), closeTo(7.0, 0.01));
+      expect(Bars.toMegapascals(45.0), closeTo(4.5, 0.01));
+    });
+
+    test('Convert known Bars to Millimetres Of Mercury', () {
+      expect(Bars.toMillimetresOfMercury(4.5), closeTo(3375.277091305, 0.01));
+      expect(Bars.toMillimetresOfMercury(90.9), closeTo(68180.59724437, 0.01));
+      expect(Bars.toMillimetresOfMercury(17.0), closeTo(12751.04678938, 0.01));
+    });
+
+    test('Convert known Bars to Inches Of Mercury', () {
+      expect(Bars.toInchesOfMercury(1.1), closeTo(32.48298163111, 0.01));
+      expect(Bars.toInchesOfMercury(42.195), closeTo(1246.017645386, 0.01));
+      expect(Bars.toInchesOfMercury(333.0), closeTo(9833.484439236, 0.01));
+    });
+
+    test('Convert known Hectopascals to Pascals', () {
+      expect(Hectopascals.toPascals(98.76), closeTo(9876.0, 0.01));
+      expect(Hectopascals.toPascals(19.99), closeTo(1999.0, 0.01));
+      expect(Hectopascals.toPascals(36.6), closeTo(3660.0, 0.01));
+    });
+
+    test('Convert known Hectopascals to Bars', () {
+      expect(Hectopascals.toBars(6400.0), closeTo(6.4, 0.01));
+      expect(Hectopascals.toBars(8125.0), closeTo(8.125, 0.01));
+      expect(Hectopascals.toBars(4500.0), closeTo(4.5, 0.01));
+    });
+
+    test('Convert known Hectopascals to Atmospheres', () {
+      expect(Hectopascals.toAtmospheres(3660.0), closeTo(3.612139156181, 0.01));
+      expect(Hectopascals.toAtmospheres(6700.0), closeTo(6.612385886997, 0.01));
+      expect(Hectopascals.toAtmospheres(1200.0), closeTo(1.184307920059, 0.01));
+    });
+
+    test('Convert known Hectopascals to Torrs', () {
+      expect(Hectopascals.toTorrs(333.0), closeTo(249.7705403405, 0.01));
+      expect(Hectopascals.toTorrs(98.76), closeTo(74.07609178386, 0.01));
+      expect(Hectopascals.toTorrs(36.6), closeTo(27.45225758697, 0.01));
+    });
+
+    test('Convert known Hectopascals to Psi', () {
+      expect(Hectopascals.toPsi(150.0), closeTo(2.175566065953, 0.01));
+      expect(Hectopascals.toPsi(250.0), closeTo(3.625943443255, 0.01));
+      expect(Hectopascals.toPsi(123.4), closeTo(1.789765683591, 0.01));
+    });
+
+    test('Convert known Hectopascals to Kilopascals', () {
+      expect(Hectopascals.toKilopascals(25.0), closeTo(2.5, 0.01));
+      expect(Hectopascals.toKilopascals(70.0), closeTo(7.0, 0.01));
+      expect(Hectopascals.toKilopascals(333.0), closeTo(33.3, 0.01));
+    });
+
+    test('Convert known Hectopascals to Megapascals', () {
+      expect(Hectopascals.toMegapascals(71300.0), closeTo(7.13, 0.01));
+      expect(Hectopascals.toMegapascals(78900.0), closeTo(7.89, 0.01));
+      expect(Hectopascals.toMegapascals(33300.0), closeTo(3.33, 0.01));
+    });
+
+    test('Convert known Hectopascals to Millimetres Of Mercury', () {
+      expect(Hectopascals.toMillimetresOfMercury(12.0),
+          closeTo(9.000738910148, 0.01));
+      expect(Hectopascals.toMillimetresOfMercury(333.0),
+          closeTo(249.7705047566, 0.01));
+      expect(Hectopascals.toMillimetresOfMercury(98.76),
+          closeTo(74.07608123052, 0.01));
+    });
+
+    test('Convert known Hectopascals to Inches Of Mercury', () {
+      expect(
+          Hectopascals.toInchesOfMercury(199.9), closeTo(5.903043661872, 0.01));
+      expect(Hectopascals.toInchesOfMercury(42.195),
+          closeTo(1.246017645386, 0.01));
+      expect(
+          Hectopascals.toInchesOfMercury(50.8), closeTo(1.500123151691, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Pascals', () {
+      expect(InchesOfMercury.toPascals(25.0), closeTo(84659.71600853, 0.01));
+      expect(InchesOfMercury.toPascals(3.3), closeTo(11175.08251313, 0.01));
+      expect(InchesOfMercury.toPascals(17.0), closeTo(57568.6068858, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Bars', () {
+      expect(InchesOfMercury.toBars(170.0), closeTo(5.75686068858, 0.01));
+      expect(InchesOfMercury.toBars(42.195), closeTo(1.428886686792, 0.01));
+      expect(InchesOfMercury.toBars(199.9), closeTo(6.769390892042, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Atmospheres', () {
+      expect(
+          InchesOfMercury.toAtmospheres(78.9), closeTo(2.636921428304, 0.01));
+      expect(
+          InchesOfMercury.toAtmospheres(45.0), closeTo(1.503947582683, 0.01));
+      expect(
+          InchesOfMercury.toAtmospheres(55.55), closeTo(1.856539738179, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Torrs', () {
+      expect(InchesOfMercury.toTorrs(4.5), closeTo(114.3000162839, 0.01));
+      expect(InchesOfMercury.toTorrs(90.9), closeTo(2308.860328935, 0.01));
+      expect(InchesOfMercury.toTorrs(812.5), closeTo(20637.50294015, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Psi', () {
+      expect(InchesOfMercury.toPsi(36.6), closeTo(17.97624179741, 0.01));
+      expect(InchesOfMercury.toPsi(42.195), closeTo(20.72424925251, 0.01));
+      expect(InchesOfMercury.toPsi(55.55), closeTo(27.28361289198, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Kilopascals', () {
+      expect(InchesOfMercury.toKilopascals(2.5), closeTo(8.465971600853, 0.01));
+      expect(
+          InchesOfMercury.toKilopascals(150.0), closeTo(507.9582960512, 0.01));
+      expect(
+          InchesOfMercury.toKilopascals(98.76), closeTo(334.4397421201, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Hectopascals', () {
+      expect(InchesOfMercury.toHectopascals(42.195),
+          closeTo(1428.886686792, 0.01));
+      expect(
+          InchesOfMercury.toHectopascals(71.3), closeTo(2414.495100563, 0.01));
+      expect(
+          InchesOfMercury.toHectopascals(25.0), closeTo(846.5971600853, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Megapascals', () {
+      expect(
+          InchesOfMercury.toMegapascals(366.0), closeTo(1.239418242365, 0.01));
+      expect(
+          InchesOfMercury.toMegapascals(555.5), closeTo(1.881138889709, 0.01));
+      expect(
+          InchesOfMercury.toMegapascals(987.6), closeTo(3.344397421201, 0.01));
+    });
+
+    test('Convert known Inches Of Mercury to Millimetres Of Mercury', () {
+      expect(
+          InchesOfMercury.toMillimetresOfMercury(64.0), closeTo(1625.6, 0.01));
+      expect(InchesOfMercury.toMillimetresOfMercury(0.7), closeTo(17.78, 0.01));
+      expect(
+          InchesOfMercury.toMillimetresOfMercury(25.0), closeTo(635.0, 0.01));
+    });
+
+    test('Convert known Kilopascals to Pascals', () {
+      expect(Kilopascals.toPascals(98.76), closeTo(98760.0, 0.01));
+      expect(Kilopascals.toPascals(8.1), closeTo(8100.0, 0.01));
+      expect(Kilopascals.toPascals(90.9), closeTo(90900.0, 0.01));
+    });
+
+    test('Convert known Kilopascals to Bars', () {
+      expect(Kilopascals.toBars(333.0), closeTo(3.33, 0.01));
+      expect(Kilopascals.toBars(640.0), closeTo(6.4, 0.01));
+      expect(Kilopascals.toBars(150.0), closeTo(1.5, 0.01));
+    });
+
+    test('Convert known Kilopascals to Atmospheres', () {
+      expect(Kilopascals.toAtmospheres(700.0), closeTo(6.908462867012, 0.01));
+      expect(Kilopascals.toAtmospheres(120.0), closeTo(1.184307920059, 0.01));
+      expect(Kilopascals.toAtmospheres(150.0), closeTo(1.480384900074, 0.01));
+    });
+
+    test('Convert known Kilopascals to Torrs', () {
+      expect(Kilopascals.toTorrs(3.3), closeTo(24.75203552924, 0.01));
+      expect(Kilopascals.toTorrs(98.76), closeTo(740.7609178386, 0.01));
+      expect(Kilopascals.toTorrs(55.55), closeTo(416.6592647422, 0.01));
+    });
+
+    test('Convert known Kilopascals to Psi', () {
+      expect(Kilopascals.toPsi(71.3), closeTo(10.34119070016, 0.01));
+      expect(Kilopascals.toPsi(25.0), closeTo(3.625943443255, 0.01));
+      expect(Kilopascals.toPsi(150.0), closeTo(21.75566065953, 0.01));
+    });
+
+    test('Convert known Kilopascals to Hectopascals', () {
+      expect(Kilopascals.toHectopascals(36.6), closeTo(366.0, 0.01));
+      expect(Kilopascals.toHectopascals(7.89), closeTo(78.9, 0.01));
+      expect(Kilopascals.toHectopascals(123.4), closeTo(1234.0, 0.01));
+    });
+
+    test('Convert known Kilopascals to Megapascals', () {
+      expect(Kilopascals.toMegapascals(3300.0), closeTo(3.3, 0.01));
+      expect(Kilopascals.toMegapascals(6400.0), closeTo(6.4, 0.01));
+      expect(Kilopascals.toMegapascals(7000.0), closeTo(7.0, 0.01));
+    });
+
+    test('Convert known Kilopascals to Millimetres Of Mercury', () {
+      expect(Kilopascals.toMillimetresOfMercury(55.55),
+          closeTo(416.6592053823, 0.01));
+      expect(Kilopascals.toMillimetresOfMercury(19.99),
+          closeTo(149.9373090115, 0.01));
+      expect(Kilopascals.toMillimetresOfMercury(812.5),
+          closeTo(6094.250303746, 0.01));
+    });
+
+    test('Convert known Kilopascals to Inches Of Mercury', () {
+      expect(
+          Kilopascals.toInchesOfMercury(12.0), closeTo(3.543597996121, 0.01));
+      expect(
+          Kilopascals.toInchesOfMercury(333.0), closeTo(98.33484439236, 0.01));
+      expect(
+          Kilopascals.toInchesOfMercury(25.0), closeTo(7.382495825253, 0.01));
+    });
+
+    test('Convert known Megapascals to Pascals', () {
+      expect(Megapascals.toPascals(0.67), closeTo(670000.0, 0.01));
+      expect(Megapascals.toPascals(0.8125), closeTo(812500.0, 0.01));
+      expect(Megapascals.toPascals(0.9876), closeTo(987600.0, 0.01));
+    });
+
+    test('Convert known Megapascals to Bars', () {
+      expect(Megapascals.toBars(123.4), closeTo(1234.0, 0.01));
+      expect(Megapascals.toBars(333.0), closeTo(3330.0, 0.01));
+      expect(Megapascals.toBars(64.0), closeTo(640.0, 0.01));
+    });
+
+    test('Convert known Megapascals to Atmospheres', () {
+      expect(Megapascals.toAtmospheres(64.0), closeTo(631.6308906982, 0.01));
+      expect(Megapascals.toAtmospheres(6.7), closeTo(66.12385886997, 0.01));
+      expect(Megapascals.toAtmospheres(12.0), closeTo(118.4307920059, 0.01));
+    });
+
+    test('Convert known Megapascals to Torrs', () {
+      expect(Megapascals.toTorrs(123.4), closeTo(925576.1164569, 0.01));
+      expect(Megapascals.toTorrs(4.5), closeTo(33752.77572169, 0.01));
+      expect(Megapascals.toTorrs(3.3), closeTo(24752.03552924, 0.01));
+    });
+
+    test('Convert known Megapascals to Psi', () {
+      expect(Megapascals.toPsi(1.1), closeTo(159.5415115032, 0.01));
+      expect(Megapascals.toPsi(17.0), closeTo(2465.641541414, 0.01));
+      expect(Megapascals.toPsi(98.76), closeTo(14323.92697824, 0.01));
+    });
+
+    test('Convert known Megapascals to Kilopascals', () {
+      expect(Megapascals.toKilopascals(64.0), closeTo(64000.0, 0.01));
+      expect(Megapascals.toKilopascals(333.0), closeTo(333000.0, 0.01));
+      expect(Megapascals.toKilopascals(8.1), closeTo(8100.0, 0.01));
+    });
+
+    test('Convert known Megapascals to Hectopascals', () {
+      expect(Megapascals.toHectopascals(12.34), closeTo(123400.0, 0.01));
+      expect(Megapascals.toHectopascals(90.9), closeTo(909000.0, 0.01));
+      expect(Megapascals.toHectopascals(3.3), closeTo(33000.0, 0.01));
+    });
+
+    test('Convert known Megapascals to Millimetres Of Mercury', () {
+      expect(Megapascals.toMillimetresOfMercury(123.4),
+          closeTo(925575.9845935, 0.01));
+      expect(Megapascals.toMillimetresOfMercury(17.0),
+          closeTo(127510.4678938, 0.01));
+      expect(Megapascals.toMillimetresOfMercury(8.1),
+          closeTo(60754.9876435, 0.01));
+    });
+
+    test('Convert known Megapascals to Inches Of Mercury', () {
+      expect(
+          Megapascals.toInchesOfMercury(5.08), closeTo(1500.123151691, 0.01));
+      expect(Megapascals.toInchesOfMercury(8.1), closeTo(2391.928647382, 0.01));
+      expect(
+          Megapascals.toInchesOfMercury(123.4), closeTo(36439.99939345, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Pascals', () {
+      expect(MillimetresOfMercury.toPascals(42.195),
+          closeTo(5625.538136976, 0.01));
+      expect(
+          MillimetresOfMercury.toPascals(123.4), closeTo(16451.98260701, 0.01));
+      expect(
+          MillimetresOfMercury.toPascals(19.99), closeTo(2665.114524426, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Bars', () {
+      expect(
+          MillimetresOfMercury.toBars(5555.0), closeTo(7.406058620903, 0.01));
+      expect(
+          MillimetresOfMercury.toBars(1999.0), closeTo(2.665114524426, 0.01));
+      expect(MillimetresOfMercury.toBars(3330.0), closeTo(4.43963550092, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Atmospheres', () {
+      expect(MillimetresOfMercury.toAtmospheres(5555.0),
+          closeTo(7.309211567632, 0.01));
+      expect(MillimetresOfMercury.toAtmospheres(2500.0),
+          closeTo(3.28947415285, 0.01));
+      expect(MillimetresOfMercury.toAtmospheres(6700.0),
+          closeTo(8.815790729637, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Torrs', () {
+      expect(MillimetresOfMercury.toTorrs(90.9), closeTo(90.90001295019, 0.01));
+      expect(
+          MillimetresOfMercury.toTorrs(333.0), closeTo(333.0000474413, 0.01));
+      expect(MillimetresOfMercury.toTorrs(25.0), closeTo(25.00000356166, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Psi', () {
+      expect(MillimetresOfMercury.toPsi(123.4), closeTo(2.386158338498, 0.01));
+      expect(MillimetresOfMercury.toPsi(250.0), closeTo(4.834194364866, 0.01));
+      expect(MillimetresOfMercury.toPsi(70.0), closeTo(1.353574422162, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Kilopascals', () {
+      expect(MillimetresOfMercury.toKilopascals(150.0),
+          closeTo(19.99835811225, 0.01));
+      expect(MillimetresOfMercury.toKilopascals(8.1),
+          closeTo(1.079911338062, 0.01));
+      expect(MillimetresOfMercury.toKilopascals(812.5),
+          closeTo(108.3244397747, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Hectopascals', () {
+      expect(MillimetresOfMercury.toHectopascals(19.99),
+          closeTo(26.65114524426, 0.01));
+      expect(MillimetresOfMercury.toHectopascals(55.55),
+          closeTo(74.06058620903, 0.01));
+      expect(MillimetresOfMercury.toHectopascals(3.3),
+          closeTo(4.399638784695, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Megapascals', () {
+      expect(MillimetresOfMercury.toMegapascals(33000.0),
+          closeTo(4.399638784695, 0.01));
+      expect(MillimetresOfMercury.toMegapascals(25000.0),
+          closeTo(3.333059685375, 0.01));
+      expect(MillimetresOfMercury.toMegapascals(19990.0),
+          closeTo(2.665114524426, 0.01));
+    });
+
+    test('Convert known Millimetres Of Mercury to Inches Of Mercury', () {
+      expect(MillimetresOfMercury.toInchesOfMercury(250.0),
+          closeTo(9.842519685039, 0.01));
+      expect(MillimetresOfMercury.toInchesOfMercury(81.0),
+          closeTo(3.188976377953, 0.01));
+      expect(MillimetresOfMercury.toInchesOfMercury(78.9),
+          closeTo(3.106299212598, 0.01));
     });
 
     test('Convert known Pascals to Atmospheres', () {
@@ -81,6 +466,39 @@ void main() {
       expect(Pascals.toPsi(1000.0), closeTo(0.145038, 0.01));
     });
 
+    test('Convert known Pascals to Kilopascals', () {
+      expect(Pascals.toKilopascals(7130.0), closeTo(7.13, 0.01));
+      expect(Pascals.toKilopascals(1100.0), closeTo(1.1, 0.01));
+      expect(Pascals.toKilopascals(1999.0), closeTo(1.999, 0.01));
+    });
+
+    test('Convert known Pascals to Hectopascals', () {
+      expect(Pascals.toHectopascals(250.0), closeTo(2.5, 0.01));
+      expect(Pascals.toHectopascals(508.0), closeTo(5.08, 0.01));
+      expect(Pascals.toHectopascals(812.5), closeTo(8.125, 0.01));
+    });
+
+    test('Convert known Pascals to Megapascals', () {
+      expect(Pascals.toMegapascals(2.5e+6), closeTo(2.5, 0.01));
+      expect(Pascals.toMegapascals(5.08e+6), closeTo(5.08, 0.01));
+      expect(Pascals.toMegapascals(3.66e+6), closeTo(3.66, 0.01));
+    });
+
+    test('Convert known Pascals to Millimetres Of Mercury', () {
+      expect(
+          Pascals.toMillimetresOfMercury(909.0), closeTo(6.818059724437, 0.01));
+      expect(
+          Pascals.toMillimetresOfMercury(366.0), closeTo(2.745225367595, 0.01));
+      expect(
+          Pascals.toMillimetresOfMercury(333.0), closeTo(2.497705047566, 0.01));
+    });
+
+    test('Convert known Pascals to Inches Of Mercury', () {
+      expect(Pascals.toInchesOfMercury(3660.0), closeTo(1.080797388817, 0.01));
+      expect(Pascals.toInchesOfMercury(5555.0), closeTo(1.640390572371, 0.01));
+      expect(Pascals.toInchesOfMercury(15000.0), closeTo(4.429497495152, 0.01));
+    });
+
     test('Convert known Psi to Bars', () {
       expect(Psi.toBars(900.0), closeTo(62.0528, 0.01));
       expect(Psi.toBars(134.0), closeTo(9.23897, 0.01));
@@ -105,6 +523,36 @@ void main() {
       expect(Psi.toTorrs(0.5), closeTo(25.8575, 0.01));
     });
 
+    test('Convert known Psi to Kilopascals', () {
+      expect(Psi.toKilopascals(3.3), closeTo(22.75269906746, 0.01));
+      expect(Psi.toKilopascals(17.0), closeTo(117.2108739839, 0.01));
+      expect(Psi.toKilopascals(25.0), closeTo(172.3689323292, 0.01));
+    });
+
+    test('Convert known Psi to Hectopascals', () {
+      expect(Psi.toHectopascals(2.5), closeTo(172.3689323292, 0.01));
+      expect(Psi.toHectopascals(19.99), closeTo(1378.261982904, 0.01));
+      expect(Psi.toHectopascals(17.0), closeTo(1172.108739839, 0.01));
+    });
+
+    test('Convert known Psi to Megapascals', () {
+      expect(Psi.toMegapascals(1234.0), closeTo(8.50813049977, 0.01));
+      expect(Psi.toMegapascals(670.0), closeTo(4.619487386423, 0.01));
+      expect(Psi.toMegapascals(555.5), closeTo(3.830037676355, 0.01));
+    });
+
+    test('Convert known Psi to Millimetres Of Mercury', () {
+      expect(Psi.toMillimetresOfMercury(812.5), closeTo(42018.37672815, 0.01));
+      expect(Psi.toMillimetresOfMercury(36.6), closeTo(1892.766262462, 0.01));
+      expect(Psi.toMillimetresOfMercury(17.0), closeTo(879.1537284658, 0.01));
+    });
+
+    test('Convert known Psi to Inches Of Mercury', () {
+      expect(Psi.toInchesOfMercury(55.55), closeTo(113.100948625, 0.01));
+      expect(Psi.toInchesOfMercury(98.76), closeTo(201.0774020919, 0.01));
+      expect(Psi.toInchesOfMercury(17.0), closeTo(34.6123515144, 0.01));
+    });
+
     test('Convert known Torrs to Bars', () {
       expect(Torrs.toBars(100.0), closeTo(0.133322, 0.01));
       expect(Torrs.toBars(9000.1), closeTo(11.9991465, 0.01));
@@ -127,6 +575,36 @@ void main() {
       expect(Torrs.toPsi(4500.0), closeTo(87.01549, 0.01));
       expect(Torrs.toPsi(1234.0), closeTo(23.86158, 0.01));
       expect(Torrs.toPsi(900.0), closeTo(17.4031, 0.01));
+    });
+
+    test('Convert known Torrs to Kilopascals', () {
+      expect(Torrs.toKilopascals(71.3), closeTo(9.505884868421, 0.01));
+      expect(Torrs.toKilopascals(98.76), closeTo(13.16691710526, 0.01));
+      expect(Torrs.toKilopascals(50.8), closeTo(6.772776315789, 0.01));
+    });
+
+    test('Convert known Torrs to Hectopascals', () {
+      expect(Torrs.toHectopascals(98.76), closeTo(131.6691710526, 0.01));
+      expect(Torrs.toHectopascals(3.3), closeTo(4.399638157895, 0.01));
+      expect(Torrs.toHectopascals(7.89), closeTo(10.51913486842, 0.01));
+    });
+
+    test('Convert known Torrs to Megapascals', () {
+      expect(Torrs.toMegapascals(70000.0), closeTo(9.332565789474, 0.01));
+      expect(Torrs.toMegapascals(12340.0), closeTo(1.645198026316, 0.01));
+      expect(Torrs.toMegapascals(11000.0), closeTo(1.466546052632, 0.01));
+    });
+
+    test('Convert known Torrs to Millimetres Of Mercury', () {
+      expect(Torrs.toMillimetresOfMercury(8.1), closeTo(8.099998846023, 0.01));
+      expect(Torrs.toMillimetresOfMercury(7.0), closeTo(6.999999002736, 0.01));
+      expect(Torrs.toMillimetresOfMercury(4.5), closeTo(4.499999358902, 0.01));
+    });
+
+    test('Convert known Torrs to Inches Of Mercury', () {
+      expect(Torrs.toInchesOfMercury(250.0), closeTo(9.842518282812, 0.01));
+      expect(Torrs.toInchesOfMercury(812.5), closeTo(31.98818441914, 0.01));
+      expect(Torrs.toInchesOfMercury(45.0), closeTo(1.771653290906, 0.01));
     });
   });
 }

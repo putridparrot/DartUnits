@@ -17,7 +17,7 @@ void main() {
 
     test('Convert known Gigahertz to Kilohertz', () {
       expect(Gigahertz.toKilohertz(0.009), closeTo(9000.0, 0.01));
-      expect(Gigahertz.toKilohertz(1e-5), closeTo(10.0, 0.01));
+      expect(Gigahertz.toKilohertz(1.0e-5), closeTo(10.0, 0.01));
       expect(Gigahertz.toKilohertz(0.000065), closeTo(65.0, 0.01));
     });
 
@@ -41,7 +41,7 @@ void main() {
 
     test('Convert known Hertz to Gigahertz', () {
       expect(Hertz.toGigahertz(100900900.0), closeTo(0.1009009, 0.01));
-      expect(Hertz.toGigahertz(9.0), closeTo(9e-9, 0.01));
+      expect(Hertz.toGigahertz(9.0), closeTo(9.0e-9, 0.01));
       expect(Hertz.toGigahertz(90909090.0), closeTo(0.09090909, 0.01));
     });
 

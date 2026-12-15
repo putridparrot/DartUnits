@@ -9,16 +9,16 @@ class Centuries {
   Centuries._() {}
 
   /// Converts the supplied Centuries value to Nanoseconds
-  static double toNanoseconds(double value) => value * 3.154e+18;
+  static double toNanoseconds(double value) => value * 3.1536e+18;
 
   /// Converts the supplied Centuries value to Microseconds
-  static double toMicroseconds(double value) => value * 3.154e+15;
+  static double toMicroseconds(double value) => value * 3153600000000000.0;
 
   /// Converts the supplied Centuries value to Milliseconds
-  static double toMilliseconds(double value) => value * 3.154e+12;
+  static double toMilliseconds(double value) => value * 3153600000000.0;
 
   /// Converts the supplied Centuries value to Seconds
-  static double toSeconds(double value) => value * 3.154e+9;
+  static double toSeconds(double value) => value * 3153600000.0;
 
   /// Converts the supplied Centuries value to Minutes
   static double toMinutes(double value) => value * 5.256e+7;
@@ -30,7 +30,7 @@ class Centuries {
   static double toDays(double value) => value * 36500.0;
 
   /// Converts the supplied Centuries value to Weeks
-  static double toWeeks(double value) => value * 5214.29;
+  static double toWeeks(double value) => value * 5214.2857142857143;
 
   /// Converts the supplied Centuries value to Months
   static double toMonths(double value) => value * 1200.0;
@@ -68,7 +68,7 @@ class Days {
   static double toWeeks(double value) => value / 7.0;
 
   /// Converts the supplied Days value to Months
-  static double toMonths(double value) => value / 30.4167;
+  static double toMonths(double value) => value / 30.416666666666667;
 
   /// Converts the supplied Days value to Years
   static double toYears(double value) => value / 365.0;
@@ -85,16 +85,16 @@ class Decades {
   Decades._() {}
 
   /// Converts the supplied Decades value to Nanoseconds
-  static double toNanoseconds(double value) => value * 3.154e+17;
+  static double toNanoseconds(double value) => value * 315360000000000000.0;
 
   /// Converts the supplied Decades value to Microseconds
-  static double toMicroseconds(double value) => value * 3.154e+14;
+  static double toMicroseconds(double value) => value * 315360000000000.0;
 
   /// Converts the supplied Decades value to Milliseconds
-  static double toMilliseconds(double value) => value * 3.154e+11;
+  static double toMilliseconds(double value) => value * 315360000000.0;
 
   /// Converts the supplied Decades value to Seconds
-  static double toSeconds(double value) => value * 3.154e+8;
+  static double toSeconds(double value) => value * 315360000.0;
 
   /// Converts the supplied Decades value to Minutes
   static double toMinutes(double value) => value * 5.256e+6;
@@ -106,7 +106,7 @@ class Decades {
   static double toDays(double value) => value * 3650.0;
 
   /// Converts the supplied Decades value to Weeks
-  static double toWeeks(double value) => value * 521.429;
+  static double toWeeks(double value) => value * 521.42857142857143;
 
   /// Converts the supplied Decades value to Months
   static double toMonths(double value) => value * 120.0;
@@ -144,7 +144,7 @@ class Hours {
   static double toWeeks(double value) => value / 168.0;
 
   /// Converts the supplied Hours value to Months
-  static double toMonths(double value) => value / 730.001;
+  static double toMonths(double value) => value / 730.0;
 
   /// Converts the supplied Hours value to Years
   static double toYears(double value) => value / 8760.0;
@@ -167,10 +167,10 @@ class Microseconds {
   static double toMilliseconds(double value) => value / 1000.0;
 
   /// Converts the supplied Microseconds value to Seconds
-  static double toSeconds(double value) => value / 1e+6;
+  static double toSeconds(double value) => value / 1.0e+6;
 
   /// Converts the supplied Microseconds value to Minutes
-  static double toMinutes(double value) => value / 6e+7;
+  static double toMinutes(double value) => value / 6.0e+7;
 
   /// Converts the supplied Microseconds value to Hours
   static double toHours(double value) => value / 3.6e+9;
@@ -182,16 +182,16 @@ class Microseconds {
   static double toWeeks(double value) => value / 6.048e+11;
 
   /// Converts the supplied Microseconds value to Months
-  static double toMonths(double value) => value / 2629746000000.0;
+  static double toMonths(double value) => value / 2.628e+12;
 
   /// Converts the supplied Microseconds value to Years
-  static double toYears(double value) => value / 3.154e+13;
+  static double toYears(double value) => value / 31536000000000.0;
 
   /// Converts the supplied Microseconds value to Decades
-  static double toDecades(double value) => value / 3.154e+14;
+  static double toDecades(double value) => value / 315360000000000.0;
 
   /// Converts the supplied Microseconds value to Centuries
-  static double toCenturies(double value) => value / 3.154e+15;
+  static double toCenturies(double value) => value / 3153600000000000.0;
 }
 
 /// Milliseconds conversion functions
@@ -199,7 +199,7 @@ class Milliseconds {
   Milliseconds._() {}
 
   /// Converts the supplied Milliseconds value to Nanoseconds
-  static double toNanoseconds(double value) => value * 1e+6;
+  static double toNanoseconds(double value) => value * 1.0e+6;
 
   /// Converts the supplied Milliseconds value to Microseconds
   static double toMicroseconds(double value) => value * 1000.0;
@@ -220,16 +220,16 @@ class Milliseconds {
   static double toWeeks(double value) => value / 6.048e+8;
 
   /// Converts the supplied Milliseconds value to Months
-  static double toMonths(double value) => value / 2629746000.0;
+  static double toMonths(double value) => value / 2.628e+9;
 
   /// Converts the supplied Milliseconds value to Years
-  static double toYears(double value) => value / 31556952000.0;
+  static double toYears(double value) => value / 31536000000.0;
 
   /// Converts the supplied Milliseconds value to Decades
-  static double toDecades(double value) => value / 3.154e+11;
+  static double toDecades(double value) => value / 315360000000.0;
 
   /// Converts the supplied Milliseconds value to Centuries
-  static double toCenturies(double value) => value / 3.154e+12;
+  static double toCenturies(double value) => value / 3153600000000.0;
 }
 
 /// Minutes conversion functions
@@ -237,10 +237,10 @@ class Minutes {
   Minutes._() {}
 
   /// Converts the supplied Minutes value to Nanoseconds
-  static double toNanoseconds(double value) => value * 6e+10;
+  static double toNanoseconds(double value) => value * 6.0e+10;
 
   /// Converts the supplied Minutes value to Microseconds
-  static double toMicroseconds(double value) => value * 6e+7;
+  static double toMicroseconds(double value) => value * 6.0e+7;
 
   /// Converts the supplied Minutes value to Milliseconds
   static double toMilliseconds(double value) => value * 60000.0;
@@ -275,13 +275,13 @@ class Months {
   Months._() {}
 
   /// Converts the supplied Months value to Nanoseconds
-  static double toNanoseconds(double value) => value * 2629746000000000.0;
+  static double toNanoseconds(double value) => value * 2.628e+15;
 
   /// Converts the supplied Months value to Microseconds
-  static double toMicroseconds(double value) => value * 2629746000000.0;
+  static double toMicroseconds(double value) => value * 2.628e+12;
 
   /// Converts the supplied Months value to Milliseconds
-  static double toMilliseconds(double value) => value * 2629746000.0;
+  static double toMilliseconds(double value) => value * 2.628e+9;
 
   /// Converts the supplied Months value to Seconds
   static double toSeconds(double value) => value * 2.628e+6;
@@ -290,13 +290,13 @@ class Months {
   static double toMinutes(double value) => value * 43800.0;
 
   /// Converts the supplied Months value to Hours
-  static double toHours(double value) => value * 730.001;
+  static double toHours(double value) => value * 730.0;
 
   /// Converts the supplied Months value to Days
-  static double toDays(double value) => value * 30.4167;
+  static double toDays(double value) => value * 30.416666666666667;
 
   /// Converts the supplied Months value to Weeks
-  static double toWeeks(double value) => value * 4.34524;
+  static double toWeeks(double value) => value * 4.3452380952380952;
 
   /// Converts the supplied Months value to Years
   static double toYears(double value) => value / 12.0;
@@ -316,13 +316,13 @@ class Nanoseconds {
   static double toMicroseconds(double value) => value / 1000.0;
 
   /// Converts the supplied Nanoseconds value to Milliseconds
-  static double toMilliseconds(double value) => value / 1e+6;
+  static double toMilliseconds(double value) => value / 1.0e+6;
 
   /// Converts the supplied Nanoseconds value to Seconds
-  static double toSeconds(double value) => value / 1e+9;
+  static double toSeconds(double value) => value / 1.0e+9;
 
   /// Converts the supplied Nanoseconds value to Minutes
-  static double toMinutes(double value) => value / 6e+10;
+  static double toMinutes(double value) => value / 6.0e+10;
 
   /// Converts the supplied Nanoseconds value to Hours
   static double toHours(double value) => value / 3.6e+12;
@@ -334,16 +334,16 @@ class Nanoseconds {
   static double toWeeks(double value) => value / 6.048e+14;
 
   /// Converts the supplied Nanoseconds value to Months
-  static double toMonths(double value) => value / 2629746000000000.0;
+  static double toMonths(double value) => value / 2.628e+15;
 
   /// Converts the supplied Nanoseconds value to Years
-  static double toYears(double value) => value / 3.154e+16;
+  static double toYears(double value) => value / 31536000000000000.0;
 
   /// Converts the supplied Nanoseconds value to Decades
-  static double toDecades(double value) => value / 3.154e+17;
+  static double toDecades(double value) => value / 315360000000000000.0;
 
   /// Converts the supplied Nanoseconds value to Centuries
-  static double toCenturies(double value) => value / 3.154e+18;
+  static double toCenturies(double value) => value / 3.1536e+18;
 }
 
 /// Seconds conversion functions
@@ -351,10 +351,10 @@ class Seconds {
   Seconds._() {}
 
   /// Converts the supplied Seconds value to Nanoseconds
-  static double toNanoseconds(double value) => value * 1e+9;
+  static double toNanoseconds(double value) => value * 1.0e+9;
 
   /// Converts the supplied Seconds value to Microseconds
-  static double toMicroseconds(double value) => value * 1e+6;
+  static double toMicroseconds(double value) => value * 1.0e+6;
 
   /// Converts the supplied Seconds value to Milliseconds
   static double toMilliseconds(double value) => value * 1000.0;
@@ -378,10 +378,10 @@ class Seconds {
   static double toYears(double value) => value / 3.1536e+7;
 
   /// Converts the supplied Seconds value to Decades
-  static double toDecades(double value) => value / 3.154e+8;
+  static double toDecades(double value) => value / 315360000.0;
 
   /// Converts the supplied Seconds value to Centuries
-  static double toCenturies(double value) => value / 3.154e+9;
+  static double toCenturies(double value) => value / 3153600000.0;
 }
 
 /// Weeks conversion functions
@@ -410,16 +410,16 @@ class Weeks {
   static double toDays(double value) => value * 7.0;
 
   /// Converts the supplied Weeks value to Months
-  static double toMonths(double value) => value / 4.34524;
+  static double toMonths(double value) => value / 4.3452380952380952;
 
   /// Converts the supplied Weeks value to Years
-  static double toYears(double value) => value / 52.143;
+  static double toYears(double value) => value / 52.142857142857143;
 
   /// Converts the supplied Weeks value to Decades
-  static double toDecades(double value) => value / 521.429;
+  static double toDecades(double value) => value / 521.42857142857143;
 
   /// Converts the supplied Weeks value to Centuries
-  static double toCenturies(double value) => value / 5214.29;
+  static double toCenturies(double value) => value / 5214.2857142857143;
 }
 
 /// Years conversion functions
@@ -427,13 +427,13 @@ class Years {
   Years._() {}
 
   /// Converts the supplied Years value to Nanoseconds
-  static double toNanoseconds(double value) => value * 3.154e+16;
+  static double toNanoseconds(double value) => value * 31536000000000000.0;
 
   /// Converts the supplied Years value to Microseconds
-  static double toMicroseconds(double value) => value * 3.154e+13;
+  static double toMicroseconds(double value) => value * 31536000000000.0;
 
   /// Converts the supplied Years value to Milliseconds
-  static double toMilliseconds(double value) => value * 31556952000.0;
+  static double toMilliseconds(double value) => value * 31536000000.0;
 
   /// Converts the supplied Years value to Seconds
   static double toSeconds(double value) => value * 3.1536e+7;
@@ -448,7 +448,7 @@ class Years {
   static double toDays(double value) => value * 365.0;
 
   /// Converts the supplied Years value to Weeks
-  static double toWeeks(double value) => value * 52.143;
+  static double toWeeks(double value) => value * 52.142857142857143;
 
   /// Converts the supplied Years value to Months
   static double toMonths(double value) => value * 12.0;

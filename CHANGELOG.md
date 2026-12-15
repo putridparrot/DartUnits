@@ -29,3 +29,9 @@ Added power, mechanical horse power and metric horse power
 ## 0.1.8
 
 Add Reaumur to temperature
+
+## 0.2.0
+
+Add acceleration, density, flow rate and torque, and more units in existing categories
+
+Correct some conversions, mainly US cups. See the README for the results that changed
