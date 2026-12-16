@@ -1,0 +1,16 @@
+name: Publish
+
+# Uses the automated publishing settings on pub.dev, which name this repository and the tag pattern v{{version}}
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+
+jobs:
+  publish:
+    permissions:
+      contents: read
+      id-token: write # Sign in to pub.dev
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@v1
+    with:
+      use-flutter: false
